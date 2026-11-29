@@ -226,7 +226,7 @@
         }
       ],
       "title": "AP Fast 9",
-      "updated": "2026-11-26 03:52:22.756Z",
+      "updated": "2026-11-28 22:32:38.708Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Cassiopeia",
@@ -473,7 +473,7 @@
         }
       ],
       "title": "Mamawood",
-      "updated": "2026-11-27 05:40:06.624Z",
+      "updated": "2026-11-28 22:32:38.683Z",
       "levelUpUnits": []
     },
     {
@@ -743,7 +743,7 @@
         }
       ],
       "title": "Adaptor Reroll",
-      "updated": "2026-11-26 03:52:22.869Z",
+      "updated": "2026-11-28 22:32:38.899Z",
       "levelUpUnits": []
     },
     {
@@ -1002,7 +1002,7 @@
         }
       ],
       "title": "Tee-moo",
-      "updated": "2026-11-26 03:52:22.834Z",
+      "updated": "2026-11-28 22:32:38.766Z",
       "levelUpUnits": []
     },
     {
@@ -1270,7 +1270,7 @@
         }
       ],
       "title": "Solar Blossom",
-      "updated": "2026-11-26 03:52:22.826Z",
+      "updated": "2026-11-28 22:32:38.720Z",
       "levelUpUnits": []
     },
     {
@@ -1593,7 +1593,7 @@
         }
       ],
       "title": "Draven Ezreal 9",
-      "updated": "2026-11-26 03:52:22.866Z",
+      "updated": "2026-11-28 22:32:38.658Z",
       "levelUpUnits": []
     },
     {
@@ -1846,7 +1846,7 @@
         }
       ],
       "title": "Azir Rammus",
-      "updated": "2026-11-26 03:52:23.174Z",
+      "updated": "2026-11-28 22:32:38.693Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Lux18_Base",
@@ -2098,7 +2098,7 @@
         }
       ],
       "title": "Riftbeast Reroll",
-      "updated": "2026-11-26 03:52:22.916Z",
+      "updated": "2026-11-28 22:32:38.968Z",
       "levelUpUnits": []
     },
     {
@@ -2364,7 +2364,7 @@
         }
       ],
       "title": "Tempo Riftbeast",
-      "updated": "2026-11-26 03:52:23.184Z",
+      "updated": "2026-11-28 22:32:39.023Z",
       "levelUpUnits": []
     },
     {
@@ -2661,13 +2661,259 @@
         }
       ],
       "title": "Zyra Juggernaut",
-      "updated": "2026-11-26 03:52:22.901Z",
+      "updated": "2026-11-28 22:32:39.003Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Kennen",
           "items": [],
           "predecessors": [
             "TFT_Flex_Lv9"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ]
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_18_Cassiopeia",
+          "items": [
+            "DA_Artifact_Dawncore",
+            "DA_Artifact_BlightingJewel",
+            "DA_Item_Artifact_TalismanOfAscension"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_Ascension",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_18_FloraFatalisAugment",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SpiritOfRedemption",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ItsMeBaby",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_WovenMagic",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_FlowingTears",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CookingPot",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Very BIS dependent. Can play from Coven Cashout. Can also play for Ornn 3 to potentially farm Artifacts. Always play 6 Defender. Duo carry on 8 is any 4 or 5 cost AP carry. Titans on fiddle because we have no other use for bow.",
+      "carousel": [
+        {
+          "apiName": "DA_SpearOfShojin"
+        },
+        {
+          "apiName": "DA_HextechGunblade"
+        },
+        {
+          "apiName": "DA_Component_ChainVest"
+        },
+        {
+          "apiName": "DA_Component_NeedlesslyLargeRod"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-18-defender-cassio",
+      "created": "2026-08-22 19:48:10.923Z",
+      "difficulty": "EASY",
+      "displayIndex": 10,
+      "earlyComp": [
+        {
+          "apiName": "DA_Karma18",
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Leona",
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Ornn",
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_LeBlanc",
+          "items": [],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_18_Leona",
+          "boardIndex": 2,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Ornn",
+          "boardIndex": 1,
+          "items": [],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Shen",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Cassiopeia",
+          "boardIndex": 27,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_HextechGunblade",
+            "DA_ArchangelsStaff"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Fiddlesticks18",
+          "boardIndex": 4,
+          "items": [
+            "DA_TitansResolve",
+            "DA_AdaptiveHelm",
+            "DA_Crownguard"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Rammus",
+          "boardIndex": 5,
+          "items": [
+            "DA_IonicSpark",
+            "DA_SunfireCape",
+            "DA_SteadfastHeart"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Lillia",
+          "boardIndex": 0,
+          "items": [
+            "DA_ThiefsGloves"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "xyl2tqxirk27vaa",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_18_Cassiopeia",
+        "cost": 3
+      },
+      "mainItem": {
+        "apiName": "DA_18_EmblemDefender"
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_18_Rengar",
+          "items": [
+            "DA_18_EmblemDefender",
+            "DA_GuinsoosRageblade",
+            "DA_TitansResolve"
+          ],
+          "predecessors": [
+            "DA_18_Leona"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Defender Cassiopeia Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_HeroicGrabBag",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlus",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 18,
+      "sticker": 2,
+      "style": "3-Cost Reroll",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with a strong AP opener, preferably around Invokers. Karma is an example shown but you can also play Invokers or Coven lose streak."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "If lose streaking with Coven, try to kill some units each fight to preserve HP. If win streaking, push standard winstreak tempo (6 @ 3-2, 7 @ 3-5) and save econ."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Cash out / roll on level 7 for Cassio 2 / Fiddle 2. Then econ up and slow roll above 50g for 3* units. Then level to 8 for a duo carry."
+        }
+      ],
+      "title": "Defender Cassio",
+      "updated": "2026-11-28 22:32:42.319Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_18_Soraka",
+          "boardIndex": 25,
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv8",
+            "TFT_Flex_Lv8"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_18_Alune",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv8"
           ],
           "stars": 1,
           "trait": null
@@ -2752,7 +2998,7 @@
       "compSlug": "set-18-warwick-rr",
       "created": "2026-07-30 12:09:45.920Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 10,
+      "displayIndex": 11,
       "earlyComp": [
         {
           "apiName": "DA_18_Kobuko",
@@ -2907,7 +3153,7 @@
         }
       ],
       "title": "Warwick Ravager",
-      "updated": "2026-11-26 03:52:22.910Z",
+      "updated": "2026-11-28 22:32:39.021Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Kennen",
@@ -3007,7 +3253,7 @@
       "compSlug": "set-18-ahri-morgana",
       "created": "2026-08-27 22:41:15.752Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 11,
+      "displayIndex": 12,
       "earlyComp": [
         {
           "apiName": "DA_18_Rakan",
@@ -3180,7 +3426,7 @@
         }
       ],
       "title": "Ahri Morgana",
-      "updated": "2026-11-26 03:52:22.909Z",
+      "updated": "2026-11-28 22:32:39.123Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Ashe",
@@ -3279,7 +3525,7 @@
       "compSlug": "set-18-primal-hunters",
       "created": "2026-07-30 11:57:48.415Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 12,
+      "displayIndex": 13,
       "earlyComp": [
         {
           "apiName": "DA_18_Yorick",
@@ -3436,7 +3682,7 @@
         }
       ],
       "title": "Primal Sivir",
-      "updated": "2026-11-26 03:52:22.907Z",
+      "updated": "2026-11-28 22:32:38.718Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Ashe",
@@ -3522,7 +3768,7 @@
       "compSlug": "set-18-elderwood-executioners",
       "created": "2026-07-30 02:05:01.633Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 13,
+      "displayIndex": 14,
       "earlyComp": [
         {
           "apiName": "DA_18_Ornn",
@@ -3733,7 +3979,7 @@
         }
       ],
       "title": "Elderwood Executioners",
-      "updated": "2026-11-26 03:52:23.168Z",
+      "updated": "2026-11-28 22:32:39.064Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Taric18",
@@ -3829,7 +4075,7 @@
       "compSlug": "set-18-aphelios-nidalee",
       "created": "2026-09-08 02:41:42.464Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 14,
+      "displayIndex": 15,
       "earlyComp": [
         {
           "apiName": "DA_18_Camille",
@@ -4020,7 +4266,7 @@
         }
       ],
       "title": "Aphelios Nidalee",
-      "updated": "2026-11-26 03:52:23.073Z",
+      "updated": "2026-11-28 22:32:39.021Z",
       "levelUpUnits": []
     },
     {
@@ -4107,7 +4353,7 @@
       "compSlug": "set-18-soraka-flex",
       "created": "2026-08-05 14:46:49.350Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 15,
+      "displayIndex": 16,
       "earlyComp": [
         {
           "apiName": "DA_18_Rakan",
@@ -4296,254 +4542,8 @@
         }
       ],
       "title": "Malphite AP Flex",
-      "updated": "2026-11-26 03:52:23.170Z",
+      "updated": "2026-11-28 22:32:38.985Z",
       "levelUpUnits": []
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_18_Cassiopeia",
-          "items": [
-            "DA_Artifact_Dawncore",
-            "DA_Artifact_BlightingJewel",
-            "DA_Item_Artifact_TalismanOfAscension"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_Ascension",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_18_FloraFatalisAugment",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SpiritOfRedemption",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ItsMeBaby",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_WovenMagic",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlusPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_FlowingTears",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CookingPot",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Very BIS dependent. Can play from Coven Cashout. Can also play for Ornn 3 to potentially farm Artifacts. Always play 6 Defender. Duo carry on 8 is any 4 or 5 cost AP carry. Titans on fiddle because we have no other use for bow.",
-      "carousel": [
-        {
-          "apiName": "DA_SpearOfShojin"
-        },
-        {
-          "apiName": "DA_HextechGunblade"
-        },
-        {
-          "apiName": "DA_Component_ChainVest"
-        },
-        {
-          "apiName": "DA_Component_NeedlesslyLargeRod"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-18-defender-cassio",
-      "created": "2026-08-22 19:48:10.923Z",
-      "difficulty": "EASY",
-      "displayIndex": 16,
-      "earlyComp": [
-        {
-          "apiName": "DA_Karma18",
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Leona",
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Ornn",
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_LeBlanc",
-          "items": [],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_18_Leona",
-          "boardIndex": 2,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Ornn",
-          "boardIndex": 1,
-          "items": [],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Shen",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Cassiopeia",
-          "boardIndex": 27,
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_HextechGunblade",
-            "DA_ArchangelsStaff"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Fiddlesticks18",
-          "boardIndex": 4,
-          "items": [
-            "DA_TitansResolve",
-            "DA_AdaptiveHelm",
-            "DA_Crownguard"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Rammus",
-          "boardIndex": 5,
-          "items": [
-            "DA_IonicSpark",
-            "DA_SunfireCape",
-            "DA_SteadfastHeart"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Lillia",
-          "boardIndex": 0,
-          "items": [
-            "DA_ThiefsGloves"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "xyl2tqxirk27vaa",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_18_Cassiopeia",
-        "cost": 3
-      },
-      "mainItem": {
-        "apiName": "DA_18_EmblemDefender"
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_18_Rengar",
-          "items": [
-            "DA_18_EmblemDefender",
-            "DA_GuinsoosRageblade",
-            "DA_TitansResolve"
-          ],
-          "predecessors": [
-            "DA_18_Leona"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "metaTitle": "Defender Cassiopeia Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_HeroicGrabBag",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlus",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 18,
-      "sticker": 0,
-      "style": "3-Cost Reroll",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with a strong AP opener, preferably around Invokers. Karma is an example shown but you can also play Invokers or Coven lose streak."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "If lose streaking with Coven, try to kill some units each fight to preserve HP. If win streaking, push standard winstreak tempo (6 @ 3-2, 7 @ 3-5) and save econ."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Cash out / roll on level 7 for Cassio 2 / Fiddle 2. Then econ up and slow roll above 50g for 3* units. Then level to 8 for a duo carry."
-        }
-      ],
-      "title": "Defender Cassio",
-      "updated": "2026-11-26 03:52:23.192Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_18_Soraka",
-          "boardIndex": 25,
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv8",
-            "TFT_Flex_Lv8"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_18_Alune",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv8"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ]
     },
     {
       "altBuilds": [
@@ -4786,7 +4786,7 @@
         }
       ],
       "title": "Caitlyn Hunters",
-      "updated": "2026-11-26 03:52:23.136Z",
+      "updated": "2026-11-28 22:32:39.126Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Amumu18",
@@ -5028,7 +5028,7 @@
         }
       ],
       "title": "Solar Xayah",
-      "updated": "2026-11-26 03:52:23.181Z",
+      "updated": "2026-11-28 22:32:39.113Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Diana",
@@ -5279,7 +5279,7 @@
         }
       ],
       "title": "Eclipse Kayle",
-      "updated": "2026-11-26 03:52:23.189Z",
+      "updated": "2026-11-28 22:32:38.750Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Alune",
@@ -5553,7 +5553,7 @@
         }
       ],
       "title": "Solar Melee",
-      "updated": "2026-11-26 03:52:23.179Z",
+      "updated": "2026-11-28 22:32:39.117Z",
       "levelUpUnits": []
     },
     {
@@ -5796,7 +5796,7 @@
         }
       ],
       "title": "Ashe Juggernauts",
-      "updated": "2026-11-26 03:52:23.186Z",
+      "updated": "2026-11-28 22:32:39.122Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Kennen",
@@ -6054,7 +6054,7 @@
         }
       ],
       "title": "Invoker Nidalee",
-      "updated": "2026-11-26 03:52:23.192Z",
+      "updated": "2026-11-28 22:32:39.025Z",
       "levelUpUnits": []
     },
     {
@@ -6326,7 +6326,7 @@
         }
       ],
       "title": "Lunarwood Kha'zix",
-      "updated": "2026-11-26 03:52:23.006Z",
+      "updated": "2026-11-28 22:32:39.022Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Sentinel18",
@@ -6581,7 +6581,7 @@
         }
       ],
       "title": "Fae Tristana",
-      "updated": "2026-11-26 03:52:23.179Z",
+      "updated": "2026-11-28 22:32:39.102Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Ashe",
@@ -6827,7 +6827,7 @@
         }
       ],
       "title": "Sprykin Veigar",
-      "updated": "2026-11-26 03:52:23.185Z",
+      "updated": "2026-11-28 22:32:39.133Z",
       "levelUpUnits": []
     },
     {
@@ -7071,7 +7071,7 @@
         }
       ],
       "title": "Invoker Morgana",
-      "updated": "2026-11-26 03:52:22.811Z",
+      "updated": "2026-11-28 22:32:39.008Z",
       "levelUpUnits": []
     },
     {
@@ -7354,7 +7354,7 @@
         }
       ],
       "title": "Elderwood Veigar",
-      "updated": "2026-11-26 03:52:23.137Z",
+      "updated": "2026-11-28 22:32:38.779Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Kobuko",
@@ -7599,7 +7599,7 @@
         }
       ],
       "title": "Solar Eclipse",
-      "updated": "2026-11-26 03:52:23.185Z",
+      "updated": "2026-11-28 22:32:39.054Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Alune",
@@ -7863,7 +7863,7 @@
         }
       ],
       "title": "Inferno Fast 9",
-      "updated": "2026-11-26 03:52:23.184Z",
+      "updated": "2026-11-28 22:32:38.779Z",
       "levelUpUnits": []
     },
     {
@@ -8140,7 +8140,7 @@
         }
       ],
       "title": "Aphelios Elderwood",
-      "updated": "2026-11-26 03:52:23.150Z",
+      "updated": "2026-11-28 22:32:39.014Z",
       "levelUpUnits": []
     },
     {
@@ -8355,7 +8355,7 @@
         }
       ],
       "title": "Coven Elise",
-      "updated": "2026-11-26 03:52:23.194Z",
+      "updated": "2026-11-28 22:32:39.130Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Morgana",
@@ -8604,7 +8604,7 @@
         }
       ],
       "title": "Ravager Rengar",
-      "updated": "2026-11-26 03:52:23.177Z",
+      "updated": "2026-11-28 22:32:39.065Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Malphite",
@@ -8851,7 +8851,7 @@
         }
       ],
       "title": "Mama Faek",
-      "updated": "2026-11-26 03:52:23.188Z",
+      "updated": "2026-11-28 22:32:39.128Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Zyra",
@@ -9065,7 +9065,7 @@
         }
       ],
       "title": "Moo-nara",
-      "updated": "2026-11-26 03:52:23.192Z",
+      "updated": "2026-11-28 22:32:39.083Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Kennen",
@@ -9317,7 +9317,7 @@
         }
       ],
       "title": "Unrivaled Reroll",
-      "updated": "2026-11-26 03:52:23.188Z",
+      "updated": "2026-11-28 22:32:38.977Z",
       "levelUpUnits": []
     },
     {
@@ -9563,7 +9563,7 @@
         }
       ],
       "title": "Solar Kayle",
-      "updated": "2026-11-26 03:52:23.183Z",
+      "updated": "2026-11-28 22:32:39.020Z",
       "levelUpUnits": []
     },
     {
@@ -9820,7 +9820,7 @@
         }
       ],
       "title": "Aphelios Vanguards",
-      "updated": "2026-11-26 03:52:23.134Z",
+      "updated": "2026-11-28 22:32:39.015Z",
       "levelUpUnits": []
     },
     {
@@ -10068,7 +10068,7 @@
         }
       ],
       "title": "Ashe Fast 9 ",
-      "updated": "2026-11-26 03:52:23.190Z",
+      "updated": "2026-11-28 22:32:39.056Z",
       "levelUpUnits": []
     },
     {
@@ -10333,7 +10333,7 @@
         }
       ],
       "title": "Draven Dragon 9",
-      "updated": "2026-11-26 03:52:23.189Z",
+      "updated": "2026-11-28 22:32:38.720Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Alune",
@@ -10634,7 +10634,7 @@
         }
       ],
       "title": "Ahri Zyra",
-      "updated": "2026-11-26 03:52:22.880Z",
+      "updated": "2026-11-28 22:32:38.763Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Alune",
@@ -10831,7 +10831,7 @@
         }
       ],
       "title": "Sprykin Teemo",
-      "updated": "2026-11-26 03:52:22.842Z",
+      "updated": "2026-11-28 22:32:38.744Z",
       "levelUpUnits": []
     },
     {
@@ -11065,7 +11065,7 @@
         }
       ],
       "title": "Tristana Rengar",
-      "updated": "2026-11-26 03:52:23.186Z",
+      "updated": "2026-11-28 22:32:39.024Z",
       "levelUpUnits": []
     },
     {
@@ -11294,7 +11294,7 @@
         }
       ],
       "title": "10 Riftbeast",
-      "updated": "2026-11-26 03:52:22.895Z",
+      "updated": "2026-11-28 22:32:38.767Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Rakan",
@@ -11595,7 +11595,7 @@
         }
       ],
       "title": "Yi Rengar",
-      "updated": "2026-11-26 03:52:22.848Z",
+      "updated": "2026-11-28 22:32:38.773Z",
       "levelUpUnits": []
     },
     {
@@ -11816,7 +11816,7 @@
         }
       ],
       "title": "Primal Flex",
-      "updated": "2026-11-26 03:52:23.173Z",
+      "updated": "2026-11-28 22:32:38.745Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Maokai",
@@ -12072,7 +12072,7 @@
         }
       ],
       "title": "Ezreal Ahri",
-      "updated": "2026-11-26 03:52:23.191Z",
+      "updated": "2026-11-28 22:32:39.015Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Kennen",
@@ -12286,7 +12286,7 @@
         }
       ],
       "title": "Azir Reroll",
-      "updated": "2026-11-26 03:52:22.905Z",
+      "updated": "2026-11-28 22:32:38.665Z",
       "levelUpUnits": []
     },
     {
@@ -12531,7 +12531,7 @@
         }
       ],
       "title": "Blackthorn Malphite",
-      "updated": "2026-11-26 03:52:23.173Z",
+      "updated": "2026-11-28 22:32:39.125Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Fiddlesticks18",
@@ -12760,7 +12760,7 @@
         }
       ],
       "title": "Solar Mama",
-      "updated": "2026-11-26 03:52:22.875Z",
+      "updated": "2026-11-28 22:32:38.741Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Zyra",
@@ -13056,7 +13056,7 @@
         }
       ],
       "title": "Primal Jungle",
-      "updated": "2026-11-26 03:52:23.192Z",
+      "updated": "2026-11-28 22:32:38.770Z",
       "levelUpUnits": []
     },
     {
@@ -13273,7 +13273,7 @@
         }
       ],
       "title": "Spellweaver Ahri",
-      "updated": "2026-11-26 03:52:22.908Z",
+      "updated": "2026-11-28 22:32:38.751Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Lux18_Base",
@@ -13543,7 +13543,7 @@
         }
       ],
       "title": "Fae Ezreal",
-      "updated": "2026-11-26 03:52:23.186Z",
+      "updated": "2026-11-28 22:32:39.004Z",
       "levelUpUnits": []
     },
     {
@@ -13799,7 +13799,7 @@
         }
       ],
       "title": "Spirit Blossom",
-      "updated": "2026-11-26 03:52:22.911Z",
+      "updated": "2026-11-28 22:32:39.055Z",
       "levelUpUnits": []
     },
     {
@@ -14026,7 +14026,7 @@
         }
       ],
       "title": "Afaelios",
-      "updated": "2026-11-26 03:52:23.131Z",
+      "updated": "2026-11-28 22:32:39.118Z",
       "levelUpUnits": [
         {
           "apiName": "DA_18_Alune",
@@ -14300,7 +14300,7 @@
         }
       ],
       "title": "Aphelios Rapidfire",
-      "updated": "2026-11-26 03:52:23.182Z",
+      "updated": "2026-11-28 22:32:39.114Z",
       "levelUpUnits": []
     }
   ]
