@@ -1058,12 +1058,11 @@
           "trait": null
         },
         {
-          "apiName": "DA_Locke19",
+          "apiName": "DA_Alistar19",
           "items": [
-            "DA_Renegade19_Emblem"
+            "DA_Artifact_HorizonFocus"
           ],
-          "stars": 2,
-          "trait": null
+          "stars": 2
         }
       ],
       "anomaliedChampions": [],
@@ -1162,8 +1161,32 @@
       ],
       "finalComp": [
         {
+          "apiName": "TFT19_Demonvision_InfernalIdol",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Bard19",
           "boardIndex": 21,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Swain19",
+          "boardIndex": 4,
           "items": [],
           "stars": 2,
           "trait": null
@@ -1180,10 +1203,7 @@
         {
           "apiName": "DA_Mel19",
           "boardIndex": 25,
-          "items": [
-            "DA_VoidStaff",
-            "DA_Morellonomicon"
-          ],
+          "items": [],
           "stars": 2,
           "trait": null
         },
@@ -1217,27 +1237,6 @@
           ],
           "stars": 2,
           "trait": null
-        },
-        {
-          "apiName": "DA_Galio19",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Swain19",
-          "boardIndex": 4,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "TFT19_Demonvision_InfernalIdol",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 2,
-          "trait": null
         }
       ],
       "id": "if68z1xlxcjte49",
@@ -1247,6 +1246,12 @@
         "cost": 4
       },
       "maxCap": [
+        {
+          "apiName": "DA_Aurora19",
+          "items": [],
+          "predecessors": [],
+          "stars": 2
+        },
         {
           "apiName": "DA_Elise19",
           "items": [],
@@ -1326,17 +1331,8 @@
         }
       ],
       "title": "Backstage Access",
-      "updated": "2026-12-10 21:06:29.556Z",
+      "updated": "2026-12-12 08:58:52.440Z",
       "levelUpUnits": [
-        {
-          "apiName": "DA_Graves19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        },
         {
           "apiName": "DA_Rell19",
           "items": [],
@@ -4129,7 +4125,7 @@
       "set": 19,
       "sticker": 2,
       "style": "2-Cost Reroll",
-      "tier": "B",
+      "tier": "A",
       "tips": [
         {
           "stage": "Stage 2",
@@ -4145,7 +4141,7 @@
         }
       ],
       "title": "Ashe Lulu",
-      "updated": "2026-12-10 21:06:29.617Z",
+      "updated": "2026-12-12 01:05:52.997Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yorick19",
