@@ -1594,7 +1594,7 @@
       "set": 19,
       "sticker": 3,
       "style": "Fast 9",
-      "tier": "A",
+      "tier": "B",
       "tips": [
         {
           "stage": "Stage 2",
@@ -1610,7 +1610,7 @@
         }
       ],
       "title": "Goth Baddie",
-      "updated": "2026-12-15 16:10:33.088Z",
+      "updated": "2026-12-16 16:17:25.070Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1790,7 +1790,7 @@
       "set": 19,
       "sticker": 3,
       "style": "1-Cost Reroll",
-      "tier": "A",
+      "tier": "B",
       "tips": [
         {
           "stage": "Stage 2",
@@ -1806,7 +1806,7 @@
         }
       ],
       "title": "Hyperpop Reroll",
-      "updated": "2026-12-15 16:10:35.010Z",
+      "updated": "2026-12-16 16:16:55.560Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -2314,9 +2314,9 @@
       "overlayAugments": [],
       "rank": "",
       "set": 19,
-      "sticker": 0,
+      "sticker": 3,
       "style": "4-Cost Fast 8",
-      "tier": "A",
+      "tier": "B",
       "tips": [
         {
           "stage": "Stage 2",
@@ -2332,7 +2332,7 @@
         }
       ],
       "title": "Jazz Jhin",
-      "updated": "2026-12-15 16:10:41.941Z",
+      "updated": "2026-12-16 16:15:48.942Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -9451,9 +9451,9 @@
       ],
       "rank": "",
       "set": 19,
-      "sticker": 0,
+      "sticker": 2,
       "style": "4-Cost Fast 8",
-      "tier": "B",
+      "tier": "A",
       "tips": [
         {
           "stage": "Stage 2",
@@ -9469,7 +9469,7 @@
         }
       ],
       "title": "PentaKayle",
-      "updated": "2026-12-15 21:28:39.561Z",
+      "updated": "2026-12-16 16:15:05.199Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
