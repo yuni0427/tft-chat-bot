@@ -5,6 +5,243 @@
     {
       "altBuilds": [
         {
+          "apiName": "DA_Jax19",
+          "items": [
+            "DA_Artifact_Dawncore",
+            "DA_Artifact_LichBane"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_PortableForge",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_LivingForge",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ForgedInStrength",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBag",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SubmitToThePit",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_StatsOnStats",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_StatsOnStatsII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BoxingLessons",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Play when you have good items for Jax or good econ augment. Also good with Star Attraction Vi guarantee on 4-6 for 2 EDM spike. Swiftstriker is not important. You only need one of Kennen or Lillia 3star for Superstar Seraphine.",
+      "carousel": [
+        {
+          "apiName": "DA_SpearOfShojin"
+        },
+        {
+          "apiName": "DA_TitansResolve"
+        },
+        {
+          "apiName": "DA_Bloodthirster"
+        },
+        {
+          "apiName": "DA_Component_GiantsBelt"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-jaxdd",
+      "created": "2026-11-20 16:38:34.544Z",
+      "difficulty": "EASY",
+      "displayIndex": 0,
+      "earlyComp": [
+        {
+          "apiName": "DA_Kennen19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yunara19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Annie19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jax19",
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_TitansResolve",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Kennen19",
+          "boardIndex": 6,
+          "items": [],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lillia19",
+          "boardIndex": 5,
+          "items": [],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jax19",
+          "boardIndex": 7,
+          "items": [
+            "DA_TitansResolve",
+            "DA_Bloodthirster",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nasus19",
+          "boardIndex": 1,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Seraphine19_Indie",
+          "boardIndex": 21,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "boardIndex": 15,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Vi19",
+          "boardIndex": 4,
+          "items": [
+            "DA_ThiefsGloves"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "lli0lax4cx3j2wl",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Jax19",
+        "cost": 2
+      },
+      "mainItem": {
+        "apiName": "DA_Bodyguard19_Emblem"
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Zeri19",
+          "boardIndex": 27,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin"
+          ],
+          "predecessors": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Tibbers19",
+          "items": [],
+          "predecessors": [
+            "DA_Kennen19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Bodyguard Jax EDM Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_FrontlineFoundation",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 0,
+      "style": "2-Cost Reroll",
+      "tier": "S",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Roll 4 times before carousel to unlock Seraphine. Prioritize BIS on Jax items. You can also play around early Annie to unlock Tibbers."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "If Lillia or Kennen 3 is too hard to get, abandon Seraphine's 4th 3* and get to 6 Bodyguard ASAP. Look for Vi for 2 EDM. Cap with Zeri."
+        }
+      ],
+      "title": "JAXDD",
+      "updated": "2026-12-18 03:33:48.118Z",
+      "levelUpUnits": []
+    },
+    {
+      "altBuilds": [
+        {
           "apiName": "DA_Kayle19",
           "items": [
             "DA_Artifact_StatikkShiv"
@@ -74,7 +311,7 @@
       "compSlug": "set-19-jazz-pentakill",
       "created": "2026-11-20 15:46:43.534Z",
       "difficulty": "EASY",
-      "displayIndex": 0,
+      "displayIndex": 1,
       "earlyComp": [
         {
           "apiName": "DA_Kobuko19",
@@ -267,7 +504,7 @@
         }
       ],
       "title": "Swiftstriker Kayle",
-      "updated": "2026-12-16 16:57:40.575Z",
+      "updated": "2026-12-18 03:33:48.142Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -302,243 +539,6 @@
           "trait": null
         }
       ]
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Jax19",
-          "items": [
-            "DA_Artifact_Dawncore",
-            "DA_Artifact_LichBane"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_PortableForge",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_LivingForge",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ForgedInStrength",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBag",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SubmitToThePit",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_StatsOnStats",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_StatsOnStatsII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BoxingLessons",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Play when you have good items for Jax or good econ augment. Also good with Star Attraction Vi guarantee on 4-6 for 2 EDM spike. Swiftstriker is not important. You only need one of Kennen or Lillia 3star for Superstar Seraphine.",
-      "carousel": [
-        {
-          "apiName": "DA_SpearOfShojin"
-        },
-        {
-          "apiName": "DA_TitansResolve"
-        },
-        {
-          "apiName": "DA_Bloodthirster"
-        },
-        {
-          "apiName": "DA_Component_GiantsBelt"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-jaxdd",
-      "created": "2026-11-20 16:38:34.544Z",
-      "difficulty": "EASY",
-      "displayIndex": 1,
-      "earlyComp": [
-        {
-          "apiName": "DA_Kennen19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yunara19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Annie19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jax19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_TitansResolve",
-            "DA_Bloodthirster"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Kennen19",
-          "boardIndex": 6,
-          "items": [],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lillia19",
-          "boardIndex": 5,
-          "items": [],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jax19",
-          "boardIndex": 7,
-          "items": [
-            "DA_TitansResolve",
-            "DA_Bloodthirster",
-            "DA_SpearOfShojin"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Nasus19",
-          "boardIndex": 1,
-          "items": [
-            "DA_WarmogsArmor",
-            "DA_SpiritVisage",
-            "DA_Crownguard"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Seraphine19_Indie",
-          "boardIndex": 21,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff",
-            "DA_SpearOfShojin"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "boardIndex": 15,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Vi19",
-          "boardIndex": 4,
-          "items": [
-            "DA_ThiefsGloves"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "lli0lax4cx3j2wl",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Jax19",
-        "cost": 2
-      },
-      "mainItem": {
-        "apiName": "DA_Bodyguard19_Emblem"
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Zeri19",
-          "boardIndex": 27,
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin"
-          ],
-          "predecessors": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Tibbers19",
-          "items": [],
-          "predecessors": [
-            "DA_Kennen19"
-          ],
-          "stars": 2
-        }
-      ],
-      "metaTitle": "Bodyguard Jax EDM Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_FrontlineFoundation",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "2-Cost Reroll",
-      "tier": "S",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Roll 4 times before carousel to unlock Seraphine. Prioritize BIS on Jax items. You can also play around early Annie to unlock Tibbers."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "If Lillia or Kennen 3 is too hard to get, abandon Seraphine's 4th 3* and get to 6 Bodyguard ASAP. Look for Vi for 2 EDM. Cap with Zeri."
-        }
-      ],
-      "title": "JAXDD",
-      "updated": "2026-12-17 05:49:03.429Z",
-      "levelUpUnits": []
     },
     {
       "altBuilds": [
@@ -793,7 +793,7 @@
         }
       ],
       "title": "Vayne Graves",
-      "updated": "2026-12-16 16:57:13.437Z",
+      "updated": "2026-12-18 03:33:48.143Z",
       "levelUpUnits": [
         {
           "apiName": "DA_TwistedFate19",
@@ -1119,13 +1119,249 @@
         }
       ],
       "title": "Backstage Access",
-      "updated": "2026-12-16 16:57:40.623Z",
+      "updated": "2026-12-17 16:41:26.633Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
           "items": [],
           "predecessors": [
             "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ]
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ECON",
+        "ITEMS",
+        "EMBLEM"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_GlassCannon_Gold",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Staffsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CasterApprentice",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CyberneticUplink_Gold",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CommerceCore",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_WandOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CryMeARiver",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HoldTheLine",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Play this board if you hit yuumi copies instead of Mel. Make sure to hold 1star Illaoi and Lucian. You can drop Smeech on 9 if you don't have good items for him after he farms his first emblem for Mundo or Nidalee/Rakan.",
+      "carousel": [
+        {
+          "apiName": "DA_JeweledGauntlet"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Component_TearOfTheGoddess"
+        },
+        {
+          "apiName": "DA_Component_RecurveBow"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-ahri-yuumi",
+      "created": "2026-12-01 23:09:15.704Z",
+      "difficulty": "EASY",
+      "displayIndex": 4,
+      "earlyComp": [
+        {
+          "apiName": "DA_Taric19",
+          "items": [],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Zoe19",
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Renekton19",
+          "items": [],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Annie19",
+          "items": [],
+          "stars": 2
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Illaoi19",
+          "boardIndex": 21,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "boardIndex": 22,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 24,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "boardIndex": 20,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yuumi19",
+          "boardIndex": 26,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_19_Ahri",
+          "boardIndex": 27,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_RabadonsDeathcap",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Garen19",
+          "boardIndex": 4,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SteraksGage",
+            "DA_SteraksGage"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Smeech19",
+          "boardIndex": 25,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "kms42vp2wtwcp57",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_19_Ahri",
+        "cost": 4
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_DrMundo19",
+          "items": [],
+          "predecessors": [
+            "DA_Smeech19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "K/DA Ahri Yuumi",
+      "metadata": {},
+      "overlayAugments": [],
+      "rank": "",
+      "set": 19,
+      "sticker": 2,
+      "style": "4-Cost Fast 8",
+      "tier": "A",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with any upgraded AP opener and slam items for Ahri / Mel. If good Ahri or Mel collab, it may be worth fielding for Sona later."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add more Arcanists and frontline as you level up. This comp doesn't need any 1 or 2 costs end game so you can slam flexibly and sell them later."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner and Yuumi 2. Once stable, push 9 for Smeech. "
+        }
+      ],
+      "title": "Ahri Yuumi",
+      "updated": "2026-12-18 03:33:48.144Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_DrMundo19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv10"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nidalee19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv10"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Rakan19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv10"
           ],
           "stars": 2,
           "trait": null
@@ -1206,7 +1442,7 @@
       "compSlug": "set-19-samira-qiyana",
       "created": "2026-11-26 21:38:35.080Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 4,
+      "displayIndex": 5,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -1372,7 +1608,7 @@
         }
       ],
       "title": "Renegade Reroll",
-      "updated": "2026-12-17 05:49:31.274Z",
+      "updated": "2026-12-17 16:40:06.509Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -1467,7 +1703,7 @@
       "compSlug": "set-19-ashe-lulu",
       "created": "2026-12-03 15:12:19.826Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 5,
+      "displayIndex": 6,
       "earlyComp": [
         {
           "apiName": "DA_Annie19",
@@ -1600,7 +1836,7 @@
         }
       ],
       "title": "Ashe Lulu",
-      "updated": "2026-12-17 05:49:25.988Z",
+      "updated": "2026-12-18 03:33:51.752Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yorick19",
@@ -1630,6 +1866,478 @@
           "trait": null
         }
       ]
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_Kaisa19",
+          "items": [
+            "DA_Artifact_TitanicHydra",
+            "DA_Artifact_GamblersBlade",
+            "DA_IllBeats19_Emblem"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordSmith1",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ChampDeliveryPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_FocusedFire",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SoloPlate",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_LegionOfThrees",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Keep the Decibel levels balanced between AD / HP because there are diminishing returns maxing either stat. Outside of Braum, the frontline is flexible. Twisted Fate gives free anti-heal but if you can't reach him, build your own anti-heal item.",
+      "carousel": [
+        {
+          "apiName": "DA_InfinityEdge"
+        },
+        {
+          "apiName": "DA_Component_BFSword"
+        },
+        {
+          "apiName": "DA_Component_TearOfTheGoddess"
+        },
+        {
+          "apiName": "DA_Component_RecurveBow"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-draven-kaisa",
+      "created": "2026-11-21 02:09:56.947Z",
+      "difficulty": "MEDIUM",
+      "displayIndex": 7,
+      "earlyComp": [
+        {
+          "apiName": "DA_Gnar19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Olaf19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Taric19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Draven19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "TFT19_Demonvision_InfernalIdol",
+          "boardIndex": 17,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Olaf19",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Illaoi19",
+          "boardIndex": 1,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Swain19",
+          "boardIndex": 2,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Braum19",
+          "boardIndex": 4,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_ProtectorsVow"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Draven19",
+          "boardIndex": 26,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin",
+            "DA_Deathblade"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Kaisa19",
+          "boardIndex": 25,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_KrakensFury",
+            "DA_LastWhisper"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Vayne19",
+          "boardIndex": 21,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_TwistedFate19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "v5fps1ybm8gsuh0",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Draven19",
+        "cost": 3
+      },
+      "mainItem": {
+        "apiName": "DA_IllBeats19_Emblem"
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Gnar19",
+          "items": [],
+          "predecessors": [
+            "DA_Vayne19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Gragas19",
+          "items": [],
+          "predecessors": [
+            "DA_Swain19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yorick19",
+          "items": [],
+          "predecessors": [
+            "DA_Illaoi19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Trickshot K/DA Draven Kai'Sa Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_HeroicGrabBagPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_MagicRoll",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 2,
+      "style": "3-Cost Reroll",
+      "tier": "A",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play for win streak. Slam every item for Draven / Kai'Sa. Generally, gold chance drop % is bait but if you're guaranteed to win, you can greed."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add more Trickshot and Juggernaut frontline as you go. Try to focus on itemizing 1 of Draven / Viego first + tank before working on the other carry."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Kai'Sa 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot."
+        }
+      ],
+      "title": "Draven Kai'Sa",
+      "updated": "2026-12-18 06:48:48.153Z",
+      "levelUpUnits": []
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_SpeedyDoubleKill",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Pentakill19_GatheringStorm",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ClutteredMind",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BodyguardTraining",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ComebackStory",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BaronsLair",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_ChoreographerCrown",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CalculatedLoss",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Shield tank items = Garen Maintank, Pure tank items = Yorick Tank. Hard prio rageblade +eon +healing as your morde build, best played from highroll to unlock rakan.",
+      "carousel": [
+        {
+          "apiName": "DA_GuinsoosRageblade"
+        },
+        {
+          "apiName": "DA_Component_NeedlesslyLargeRod"
+        },
+        {
+          "apiName": "DA_Component_RecurveBow"
+        },
+        {
+          "apiName": "DA_Component_BFSword"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-chordekaiser",
+      "created": "2026-12-16 20:05:57.700Z",
+      "difficulty": "HARD",
+      "displayIndex": 8,
+      "earlyComp": [
+        {
+          "apiName": "DA_Olaf19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Gnar19",
+          "items": [
+            "DA_GuinsoosRageblade"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Annie19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Karthus19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Olaf19",
+          "boardIndex": 6,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Garen19",
+          "boardIndex": 2,
+          "items": [
+            "DA_Crownguard",
+            "DA_SteraksGage",
+            "DA_ProtectorsVow"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Mordekaiser19",
+          "boardIndex": 14,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_GuinsoosRageblade",
+            "DA_Bloodthirster"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nidalee19",
+          "boardIndex": 21,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yorick19",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Karthus19",
+          "boardIndex": 24,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Viego19",
+          "boardIndex": 4,
+          "items": [
+            "DA_ThiefsGloves"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Mel19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "vng43ec6vnhisyz",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Mordekaiser19",
+        "cost": 5
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Rakan19",
+          "items": [],
+          "predecessors": [
+            "DA_Nidalee19"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Yone19",
+          "items": [],
+          "predecessors": [
+            "DA_Nidalee19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Pentakill Mordekaiser Nidalee",
+      "metadata": {},
+      "overlayAugments": [],
+      "rank": "",
+      "set": 19,
+      "sticker": 1,
+      "style": "4-Cost Fast 8",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with upgraded Pentakill and slam items on for Morde. Gnar  can hold rageblade and viego can hold melee items. Without rageblade opener you will be weak so consider losestreak without it."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Make sure you hold every copy up to 2star for the pentakill units, we need 9 star levels for Morde. "
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll for Mordekaiser unlock and 4 cost frontliners. Once stable, go 9 for 5 costs / Choreographers."
+        }
+      ],
+      "title": "Chordekaiser ",
+      "updated": "2026-12-18 03:33:51.275Z",
+      "levelUpUnits": []
     },
     {
       "altBuilds": [
@@ -1705,7 +2413,7 @@
       "compSlug": "set-19-goth-baddie",
       "created": "2026-11-20 00:21:34.689Z",
       "difficulty": "HARD",
-      "displayIndex": 6,
+      "displayIndex": 9,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -1870,7 +2578,7 @@
         }
       ],
       "title": "Goth Baddie",
-      "updated": "2026-12-16 16:39:51.842Z",
+      "updated": "2026-12-18 03:33:48.159Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1965,7 +2673,7 @@
       "compSlug": "set-19-beach-rock",
       "created": "2026-11-19 00:09:03.851Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 7,
+      "displayIndex": 11,
       "earlyComp": [
         {
           "apiName": "DA_Taric19",
@@ -2168,7 +2876,7 @@
         }
       ],
       "title": "Beach Beats",
-      "updated": "2026-12-16 16:58:13.492Z",
+      "updated": "2026-12-18 03:33:51.752Z",
       "levelUpUnits": []
     },
     {
@@ -2245,7 +2953,7 @@
       "compSlug": "set-19-jhin-flex",
       "created": "2026-11-20 00:11:14.435Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 8,
+      "displayIndex": 12,
       "earlyComp": [
         {
           "apiName": "DA_Lillia19",
@@ -2379,7 +3087,7 @@
         }
       ],
       "title": "Jazz Jhin",
-      "updated": "2026-12-16 16:58:01.759Z",
+      "updated": "2026-12-18 03:33:48.161Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -2464,7 +3172,7 @@
       "compSlug": "set-19-hyperpop-reroll",
       "created": "2026-11-18 23:34:57.820Z",
       "difficulty": "EASY",
-      "displayIndex": 9,
+      "displayIndex": 13,
       "earlyComp": [
         {
           "apiName": "DA_Ziggs19",
@@ -2584,7 +3292,7 @@
         }
       ],
       "title": "Hyperpop Reroll",
-      "updated": "2026-12-16 16:58:16.770Z",
+      "updated": "2026-12-18 03:33:54.266Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -2686,7 +3394,7 @@
       "compSlug": "set-19-kda-reroll",
       "created": "2026-11-18 23:43:12.551Z",
       "difficulty": "EASY",
-      "displayIndex": 11,
+      "displayIndex": 14,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -2844,7 +3552,7 @@
         }
       ],
       "title": "K/DA RE/ROLL",
-      "updated": "2026-12-16 16:57:15.232Z",
+      "updated": "2026-12-18 03:33:48.151Z",
       "levelUpUnits": [
         {
           "apiName": "DA_AkaliKDA19",
@@ -2856,263 +3564,6 @@
           "trait": null
         }
       ]
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Kaisa19",
-          "items": [
-            "DA_Artifact_TitanicHydra",
-            "DA_Artifact_GamblersBlade"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_Swordsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordSmith1",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordOverflow",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ChampDeliveryPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_FocusedFire",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SoloPlate",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_LegionOfThrees",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Keep the Decibel levels balanced between AD / HP because there are diminishing returns maxing either stat. Outside of Braum, the frontline is flexible. Twisted Fate gives free anti-heal but if you can't reach him, build your own anti-heal item.",
-      "carousel": [
-        {
-          "apiName": "DA_InfinityEdge"
-        },
-        {
-          "apiName": "DA_Component_BFSword"
-        },
-        {
-          "apiName": "DA_Component_TearOfTheGoddess"
-        },
-        {
-          "apiName": "DA_Component_RecurveBow"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-draven-kaisa",
-      "created": "2026-11-21 02:09:56.947Z",
-      "difficulty": "MEDIUM",
-      "displayIndex": 11,
-      "earlyComp": [
-        {
-          "apiName": "DA_Gnar19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Taric19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Olaf19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Draven19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "TFT19_Demonvision_InfernalIdol",
-          "boardIndex": 17,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Olaf19",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Illaoi19",
-          "boardIndex": 1,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Swain19",
-          "boardIndex": 2,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Braum19",
-          "boardIndex": 4,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_ProtectorsVow"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Draven19",
-          "boardIndex": 26,
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin",
-            "DA_Deathblade"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Kaisa19",
-          "boardIndex": 25,
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_KrakensFury",
-            "DA_LastWhisper"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Vayne19",
-          "boardIndex": 21,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_TwistedFate19",
-          "boardIndex": 27,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "v5fps1ybm8gsuh0",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Draven19",
-        "cost": 3
-      },
-      "mainItem": {
-        "apiName": "DA_IllBeats19_Emblem"
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Gnar19",
-          "items": [],
-          "predecessors": [
-            "DA_Vayne19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Gragas19",
-          "items": [],
-          "predecessors": [
-            "DA_Swain19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yorick19",
-          "items": [],
-          "predecessors": [
-            "DA_Illaoi19"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "metaTitle": "Trickshot K/DA Draven Kai'Sa Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_HeroicGrabBagPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlusPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_MagicRoll",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 2,
-      "style": "3-Cost Reroll",
-      "tier": "A",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Play for win streak. Slam every item for Draven / Kai'Sa. Generally, gold chance drop % is bait but if you're guaranteed to win, you can greed."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Add more Trickshot and Juggernaut frontline as you go. Try to focus on itemizing 1 of Draven / Viego first + tank before working on the other carry."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Aim to have Kai'Sa 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot."
-        }
-      ],
-      "title": "Draven Kai'Sa",
-      "updated": "2026-12-16 19:01:38.162Z",
-      "levelUpUnits": []
     },
     {
       "altBuilds": [],
@@ -3177,7 +3628,7 @@
       "compSlug": "set-19-ionic-spark",
       "created": "2026-11-18 23:49:51.521Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 12,
+      "displayIndex": 15,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -3401,7 +3852,7 @@
         }
       ],
       "title": "Ionic Spark",
-      "updated": "2026-12-16 16:57:40.622Z",
+      "updated": "2026-12-18 03:33:48.168Z",
       "levelUpUnits": []
     },
     {
@@ -3467,7 +3918,7 @@
       "compSlug": "set-19-ionic-spazz",
       "created": "2026-11-26 01:05:15.948Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 13,
+      "displayIndex": 15,
       "earlyComp": [
         {
           "apiName": "DA_Annie19",
@@ -3643,7 +4094,7 @@
       ],
       "rank": "",
       "set": 19,
-      "sticker": 0,
+      "sticker": 2,
       "style": "4-Cost Fast 8",
       "tier": "B",
       "tips": [
@@ -3661,7 +4112,7 @@
         }
       ],
       "title": "Jazz Jinx Yuumi",
-      "updated": "2026-12-16 16:58:29.336Z",
+      "updated": "2026-12-18 03:33:32.144Z",
       "levelUpUnits": []
     },
     {
@@ -3744,7 +4195,7 @@
       "compSlug": "set-19-malzahar-prodigy",
       "created": "2026-11-18 23:39:25.602Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 15,
+      "displayIndex": 16,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -3946,7 +4397,7 @@
         }
       ],
       "title": "Malzahar Prodigy",
-      "updated": "2026-12-16 16:57:40.621Z",
+      "updated": "2026-12-18 03:34:03.680Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yuumi19",
@@ -3955,6 +4406,536 @@
             "TFT_Flex_Lv9"
           ],
           "stars": 2
+        }
+      ]
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_Xayah19",
+          "items": [
+            "DA_BlueBuff",
+            "DA_InfinityEdge",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BodyguardTraining",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_EpicRolldown",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AugmentedPower",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BoosterPackPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CarveAPath",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_PromisedProtection",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "This is assuming you don't get early Xayah so getting to 4 Gu Feng is hard. If you get extra swords and can unlock Thresh, play towards Classical package > Illbeats. If you get extra bows / emblem, you can play Jinx + Miss Fortune for 4 Hitmaker.",
+      "carousel": [
+        {
+          "apiName": "DA_InfinityEdge"
+        },
+        {
+          "apiName": "DA_Component_TearOfTheGoddess"
+        },
+        {
+          "apiName": "DA_Component_GiantsBelt"
+        },
+        {
+          "apiName": "DA_Component_ChainVest"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-xayah-flex",
+      "created": "2026-12-08 23:09:36.430Z",
+      "difficulty": "HARD",
+      "displayIndex": 17,
+      "earlyComp": [
+        {
+          "apiName": "DA_Gnar19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jax19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nasus19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Samira19",
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_InfinityEdge"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Illaoi19",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 4,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Wukong19",
+          "boardIndex": 2,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_ProtectorsVow",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "boardIndex": 22,
+          "items": [
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Rell19",
+          "boardIndex": 5,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Xayah19",
+          "boardIndex": 21,
+          "items": [
+            "DA_BlueBuff",
+            "DA_InfinityEdge",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yone19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Smeech19",
+          "boardIndex": 26,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yuumi19",
+          "boardIndex": 24,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_SpearOfShojin",
+            "DA_VoidStaff"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "vydtuy4mk26kcfk",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Xayah19",
+        "cost": 4
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Thresh19",
+          "items": [],
+          "predecessors": [
+            "DA_Illaoi19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jhin19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_Deathblade"
+          ],
+          "predecessors": [
+            "DA_Yuumi19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jinx19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_KrakensFury"
+          ],
+          "predecessors": [
+            "DA_Yuumi19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Jazz Xayah Flex",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_Heavenscale19_TheImmortalJourney",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_HitmakerCirclet",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_HitmakerCrown",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 2,
+      "style": "4-Cost Fast 8",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play around early AD win streak opener around Sword items. Ideally start getting Thresh unlocked so you can flex Jhin + Thresh if needed."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Play standard leveling curve (6 @ 3-2, 7 @ 3-5). Field Xayah ASAP if you find her early to start stacking damage for Wukong."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2. If you play 4 Gu Feng, take Scroll of Prayer to be safe. Go 9 for Smeech."
+        }
+      ],
+      "title": "Xayah Flex",
+      "updated": "2026-12-18 03:33:57.828Z",
+      "levelUpUnits": []
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_Senna19",
+          "items": [
+            "DA_Artifact_GoldCollector",
+            "DA_Artifact_SilvermereDawn",
+            "DA_Artifact_Fishbones"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "EMBLEM",
+        "ECON",
+        "ITEMS"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_TrueDamage19_PainIntoPassion",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_LegionOfThrees",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_FocusedFire",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_GlassCannon_Gold",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CarveAPath",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_TrueDamageCrown",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Play as a winstreak comp unless you're really weak early, once you roll for your board you should be on the A side. Also don't go for big cashouts, anything 100+ is good enough to take for extra econ.",
+      "carousel": [
+        {
+          "apiName": "DA_SpearOfShojin"
+        },
+        {
+          "apiName": "DA_InfinityEdge"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Component_SparringGloves"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-sad-senna",
+      "created": "2026-12-05 22:50:05.632Z",
+      "difficulty": "HARD",
+      "displayIndex": 18,
+      "earlyComp": [
+        {
+          "apiName": "DA_Kennen19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lillia19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Qiyana19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Senna19",
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_InfinityEdge"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Kennen19",
+          "boardIndex": 22,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ekko19",
+          "boardIndex": 21,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Amumu19",
+          "boardIndex": 4,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Senna19",
+          "boardIndex": 27,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yone19",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Xayah19",
+          "boardIndex": 26,
+          "items": [
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yasuo19",
+          "boardIndex": 19,
+          "items": [
+            "DA_SteraksGage",
+            "DA_InfinityEdge",
+            "DA_HandOfJustice"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Akali_TrueDamage19",
+          "boardIndex": 25,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_Morellonomicon"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "3342pzz9zflrwfb",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Senna19",
+        "cost": 3
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Qiyana19",
+          "items": [],
+          "predecessors": [
+            "DA_Akali_TrueDamage19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_MissFortune19",
+          "items": [],
+          "predecessors": [
+            "DA_Xayah19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "True Damage Senna Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers+",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 0,
+      "style": "3-Cost Reroll",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Get 3 True Damage online ASAP. It's better to A-side win streak but you can also play for B-side lose streak if you have no slams / upgrades."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "If A-Side, maintain win streak and play standard. If you are lose streaking heavily, level to 7 at 3-5 and roll for upgrades. Then cash out and flip to A-side."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Senna 2 with upgraded tank 2* latest by 4-1. Cash out ASAP, everyone wants to be strong now. You can chase more 3* or level for 5 costs."
+        }
+      ],
+      "title": "Sad Senna",
+      "updated": "2026-12-18 03:33:48.159Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_KSante19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Rell19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
         }
       ]
     },
@@ -4042,7 +5023,7 @@
       "compSlug": "set-19-slayer-viego",
       "created": "2026-11-19 01:09:28.905Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 15,
+      "displayIndex": 19,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -4225,7 +5206,7 @@
         }
       ],
       "title": "Slayer Viego",
-      "updated": "2026-12-16 16:57:16.176Z",
+      "updated": "2026-12-18 03:33:55.548Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -4251,835 +5232,6 @@
         },
         {
           "apiName": "DA_Rakan19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ]
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Senna19",
-          "items": [
-            "DA_Artifact_GoldCollector",
-            "DA_Artifact_SilvermereDawn",
-            "DA_Artifact_Fishbones"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "EMBLEM",
-        "ECON",
-        "ITEMS"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_TrueDamage19_PainIntoPassion",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlusPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Swordsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_LegionOfThrees",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_FocusedFire",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_GlassCannon_Gold",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CarveAPath",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_TrueDamageCrown",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Play as a winstreak comp unless you're really weak early, once you roll for your board you should be on the A side. Also don't go for big cashouts, anything 100+ is good enough to take for extra econ.",
-      "carousel": [
-        {
-          "apiName": "DA_SpearOfShojin"
-        },
-        {
-          "apiName": "DA_InfinityEdge"
-        },
-        {
-          "apiName": "DA_GargoyleStoneplate"
-        },
-        {
-          "apiName": "DA_Component_SparringGloves"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-sad-senna",
-      "created": "2026-12-05 22:50:05.632Z",
-      "difficulty": "HARD",
-      "displayIndex": 17,
-      "earlyComp": [
-        {
-          "apiName": "DA_Kennen19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lillia19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Qiyana19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Senna19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Kennen19",
-          "boardIndex": 22,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ekko19",
-          "boardIndex": 21,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Amumu19",
-          "boardIndex": 4,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_Crownguard"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Senna19",
-          "boardIndex": 27,
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yone19",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Xayah19",
-          "boardIndex": 26,
-          "items": [
-            "DA_LastWhisper"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yasuo19",
-          "boardIndex": 19,
-          "items": [
-            "DA_SteraksGage",
-            "DA_InfinityEdge",
-            "DA_HandOfJustice"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Akali_TrueDamage19",
-          "boardIndex": 25,
-          "items": [
-            "DA_EdgeOfNight",
-            "DA_Morellonomicon"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "3342pzz9zflrwfb",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Senna19",
-        "cost": 3
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Qiyana19",
-          "items": [],
-          "predecessors": [
-            "DA_Akali_TrueDamage19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_MissFortune19",
-          "items": [],
-          "predecessors": [
-            "DA_Xayah19"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "metaTitle": "True Damage Senna Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers+",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "3-Cost Reroll",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Get 3 True Damage online ASAP. It's better to A-side win streak but you can also play for B-side lose streak if you have no slams / upgrades."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "If A-Side, maintain win streak and play standard. If you are lose streaking heavily, level to 7 at 3-5 and roll for upgrades. Then cash out and flip to A-side."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Aim to have Senna 2 with upgraded tank 2* latest by 4-1. Cash out ASAP, everyone wants to be strong now. You can chase more 3* or level for 5 costs."
-        }
-      ],
-      "title": "Sad Senna",
-      "updated": "2026-12-16 16:57:23.740Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_KSante19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Rell19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ]
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Xayah19",
-          "items": [
-            "DA_BlueBuff",
-            "DA_InfinityEdge",
-            "DA_StrikersFlail"
-          ],
-          "stars": 2
-        }
-      ],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BodyguardTraining",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_EpicRolldown",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AugmentedPower",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BoosterPackPlusPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordOverflow",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CarveAPath",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_PromisedProtection",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "This is assuming you don't get early Xayah so getting to 4 Gu Feng is hard. If you get extra swords and can unlock Thresh, play towards Classical package > Illbeats. If you get extra bows / emblem, you can play Jinx + Miss Fortune for 4 Hitmaker.",
-      "carousel": [
-        {
-          "apiName": "DA_InfinityEdge"
-        },
-        {
-          "apiName": "DA_Component_TearOfTheGoddess"
-        },
-        {
-          "apiName": "DA_Component_GiantsBelt"
-        },
-        {
-          "apiName": "DA_Component_ChainVest"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-xayah-flex",
-      "created": "2026-12-08 23:09:36.430Z",
-      "difficulty": "HARD",
-      "displayIndex": 17,
-      "earlyComp": [
-        {
-          "apiName": "DA_Gnar19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jax19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Nasus19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Samira19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Illaoi19",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lucian19",
-          "boardIndex": 27,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Galio19",
-          "boardIndex": 4,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yone19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Wukong19",
-          "boardIndex": 2,
-          "items": [
-            "DA_WarmogsArmor",
-            "DA_BrambleVest",
-            "DA_DragonsClaw"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Xayah19",
-          "boardIndex": 21,
-          "items": [
-            "DA_LastWhisper",
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yuumi19",
-          "boardIndex": 22,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_SpearOfShojin",
-            "DA_VoidStaff"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Rell19",
-          "boardIndex": 5,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Smeech19",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "id": "vydtuy4mk26kcfk",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Xayah19",
-        "cost": 4
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Thresh19",
-          "items": [],
-          "predecessors": [
-            "DA_Illaoi19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jhin19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_Deathblade"
-          ],
-          "predecessors": [
-            "DA_Yuumi19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jinx19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_KrakensFury"
-          ],
-          "predecessors": [
-            "DA_Yuumi19"
-          ],
-          "stars": 2
-        }
-      ],
-      "metaTitle": "Jazz Xayah Flex",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_Heavenscale19_TheImmortalJourney",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Swordsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordOverflow",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_HitmakerCirclet",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_HitmakerCrown",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "4-Cost Fast 8",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Play around early AD win streak opener around Sword items. Ideally start getting Thresh unlocked so you can flex Jhin + Thresh if needed."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Play standard leveling curve (6 @ 3-2, 7 @ 3-5). Field Xayah ASAP if you find her early to start stacking damage for Wukong."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2. If you play 4 Gu Feng, take Scroll of Prayer to be safe. Go 9 for Smeech."
-        }
-      ],
-      "title": "Xayah Flex",
-      "updated": "2026-12-17 01:09:53.935Z",
-      "levelUpUnits": []
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Aphelios19",
-          "items": [
-            "DA_Artifact_GoldCollector"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "items": [
-            "DA_Frontman19_Emblem"
-          ],
-          "stars": 2
-        }
-      ],
-      "anomaliedChampions": [
-        {
-          "apiName": "DA_Yone19"
-        },
-        {
-          "apiName": "DA_Aphelios19"
-        }
-      ],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "EMBLEM",
-        "ECON"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_19_HeartsteelCirclet",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_HeartsteelCrown",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityI",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Augment19_Heartsteel_BigSolo",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CyberneticImplants_Gold",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BuriedTreasuresIII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BodyguardTraining",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ZZRotAugment",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Only Recommended with Hearthsteel Emblem. Bias Alune + Yone. Swap Yone Bias to Aphelios 2 lategame if you have items for him.",
-      "carousel": [
-        {
-          "apiName": "DA_InfinityEdge"
-        },
-        {
-          "apiName": "DA_GargoyleStoneplate"
-        },
-        {
-          "apiName": "DA_Component_SparringGloves"
-        },
-        {
-          "apiName": "DA_Component_BFSword"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-heartsteel",
-      "created": "2026-11-19 00:01:45.383Z",
-      "difficulty": "EASY",
-      "displayIndex": 19,
-      "earlyComp": [
-        {
-          "apiName": "DA_Elise19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Sett19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Kayn19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_GuinsoosRageblade"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ezreal19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Kayn19",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Sett19",
-          "boardIndex": 21,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Neeko19",
-          "boardIndex": 22,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 20,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yone19",
-          "boardIndex": 26,
-          "items": [
-            "DA_InfinityEdge",
-            "DA_HandOfJustice",
-            "DA_EdgeOfNight"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "boardIndex": 4,
-          "items": [
-            "DA_Heartsteel19_Emblem",
-            "DA_WarmogsArmor",
-            "DA_GargoyleStoneplate"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Aphelios19",
-          "boardIndex": 27,
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_KrakensFury",
-            "DA_LastWhisper"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_DrMundo19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Alune19",
-          "boardIndex": 25,
-          "items": [
-            "DA_BlueBuff",
-            "DA_VoidStaff",
-            "DA_Morellonomicon"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "tm70nrm5i2stb2d",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Yone19",
-        "cost": 4
-      },
-      "mainItem": {
-        "apiName": "DA_Heartsteel19_Emblem"
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Ezreal19",
-          "items": [],
-          "predecessors": [
-            "DA_Aphelios19"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "metaTitle": "Heartsteel Aphelios Alune",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_19_HeartsteelPrismaticTour",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_HeartsteelPrismaticTourPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityIII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Augment19_Manager_StakeholderMeeting",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Augment19_Manager_ManagementTrack",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Augment19_Manager_StakeholderMeetingLate",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_TheTraitTree",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_TheTraitTreePlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BranchingOut",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BranchingOutPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Omelas",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 2,
-      "style": "4-Cost Fast 8",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Slam all items -- this comp can pretty much use everything."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Flex in other frontline traits such as Frontman and Bodyguards while pushing levels. If ahead, you can unlock Alune early on 7."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. "
-        }
-      ],
-      "title": "Heartsteel",
-      "updated": "2026-12-16 16:58:27.058Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_DrMundo19",
-          "boardIndex": 24,
           "items": [],
           "predecessors": [
             "TFT_Flex_Lv9"
@@ -5152,7 +5304,7 @@
       "compSlug": "set-19-sad-sax",
       "created": "2026-11-27 22:13:44.555Z",
       "difficulty": "EASY",
-      "displayIndex": 23,
+      "displayIndex": 24,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -5290,7 +5442,7 @@
         }
       ],
       "title": "Sad Sax",
-      "updated": "2026-12-16 16:58:27.066Z",
+      "updated": "2026-12-18 03:34:02.399Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -5307,269 +5459,6 @@
             "TFT_Flex_Lv9"
           ],
           "stars": 2
-        }
-      ]
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Ezreal19",
-          "items": [
-            "DA_Artifact_GoldCollector",
-            "DA_Artifact_Dawncore",
-            "DA_Artifact_SilvermereDawn"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "anomaliedChampions": [
-        {
-          "apiName": "DA_Ezreal19"
-        }
-      ],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_CarveAPath",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_DeadlierBlades",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_PrismaticTicket",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_KeepingTempo",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Swordsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordOverflow",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Augment19_Heartsteel_SmallSquad",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Nasus is the default tank, but you can also play for Galio / Ksante 3 main tank. Ezreal 3 is the main carry but ideally you have both Ezreal / Lucian fully itemized end game. Always end the game on 4 Encore.",
-      "carousel": [
-        {
-          "apiName": "DA_BlueBuff"
-        },
-        {
-          "apiName": "DA_InfinityEdge"
-        },
-        {
-          "apiName": "DA_GargoyleStoneplate"
-        },
-        {
-          "apiName": "DA_Component_BFSword"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-lucian-ez",
-      "created": "2026-11-21 01:57:00.096Z",
-      "difficulty": "MEDIUM",
-      "displayIndex": 25,
-      "earlyComp": [
-        {
-          "apiName": "DA_Elise19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Kayn19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Sett19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ezreal19",
-          "items": [
-            "DA_BlueBuff",
-            "DA_InfinityEdge"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Sett19",
-          "boardIndex": 17,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ezreal19",
-          "boardIndex": 21,
-          "items": [
-            "DA_InfinityEdge",
-            "DA_BlueBuff",
-            "DA_StrikersFlail"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lucian19",
-          "boardIndex": 22,
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_RedBuff",
-            "DA_LastWhisper"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Nasus19",
-          "boardIndex": 3,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_WarmogsArmor"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Galio19",
-          "boardIndex": 16,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 18,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jhin19",
-          "boardIndex": 26,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yuumi19",
-          "boardIndex": 27,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "id": "hcgw0nthvt09poh",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Ezreal19",
-        "cost": 2
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Neeko19",
-          "items": [],
-          "predecessors": [
-            "DA_Yuumi19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Varus19",
-          "items": [],
-          "predecessors": [
-            "DA_Yuumi19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Taliyah19",
-          "items": [],
-          "predecessors": [
-            "DA_Yuumi19"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "metaTitle": "Encore Ezreal Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_Expedition",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "2-Cost Reroll",
-      "tier": "C",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with a win streak Ezreal start and itemize him ASAP. If you play 3 Heartsteel, bias Ezreal. Tank Sett 2 early."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Finish your 3* then push levels for more 4 Encore. Leftover utility / AD on Lucian. Any 4 Encore will do, but Jhin / Yuumi are best."
-        }
-      ],
-      "title": "Encore Ezreal",
-      "updated": "2026-12-16 16:58:45.066Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_MissFortune19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Rell19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
         }
       ]
     },
@@ -5783,8 +5672,271 @@
         }
       ],
       "title": "True Damage Cashout",
-      "updated": "2026-12-16 16:57:13.930Z",
+      "updated": "2026-12-18 03:33:50.039Z",
       "levelUpUnits": []
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_Ezreal19",
+          "items": [
+            "DA_Artifact_GoldCollector",
+            "DA_Artifact_Dawncore",
+            "DA_Artifact_SilvermereDawn"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [
+        {
+          "apiName": "DA_Ezreal19"
+        }
+      ],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_CarveAPath",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_DeadlierBlades",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_PrismaticTicket",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_KeepingTempo",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Augment19_Heartsteel_SmallSquad",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Nasus is the default tank, but you can also play for Galio / Ksante 3 main tank. Ezreal 3 is the main carry but ideally you have both Ezreal / Lucian fully itemized end game. Always end the game on 4 Encore.",
+      "carousel": [
+        {
+          "apiName": "DA_BlueBuff"
+        },
+        {
+          "apiName": "DA_InfinityEdge"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Component_BFSword"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-lucian-ez",
+      "created": "2026-11-21 01:57:00.096Z",
+      "difficulty": "MEDIUM",
+      "displayIndex": 27,
+      "earlyComp": [
+        {
+          "apiName": "DA_Elise19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Kayn19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Sett19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "items": [
+            "DA_BlueBuff",
+            "DA_InfinityEdge"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Sett19",
+          "boardIndex": 17,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "boardIndex": 21,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_BlueBuff",
+            "DA_StrikersFlail"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "boardIndex": 22,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_RedBuff",
+            "DA_LastWhisper"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nasus19",
+          "boardIndex": 3,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 16,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 18,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jhin19",
+          "boardIndex": 26,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yuumi19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "hcgw0nthvt09poh",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Ezreal19",
+        "cost": 2
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Neeko19",
+          "items": [],
+          "predecessors": [
+            "DA_Yuumi19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Varus19",
+          "items": [],
+          "predecessors": [
+            "DA_Yuumi19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Taliyah19",
+          "items": [],
+          "predecessors": [
+            "DA_Yuumi19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Encore Ezreal Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_Expedition",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 0,
+      "style": "2-Cost Reroll",
+      "tier": "C",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with a win streak Ezreal start and itemize him ASAP. If you play 3 Heartsteel, bias Ezreal. Tank Sett 2 early."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Finish your 3* then push levels for more 4 Encore. Leftover utility / AD on Lucian. Any 4 Encore will do, but Jhin / Yuumi are best."
+        }
+      ],
+      "title": "Encore Ezreal",
+      "updated": "2026-12-18 03:34:15.841Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_MissFortune19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Rell19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ]
     },
     {
       "altBuilds": [],
@@ -5849,7 +6001,7 @@
       "compSlug": "set-19-firestarter",
       "created": "2026-11-19 00:26:04.102Z",
       "difficulty": "EASY",
-      "displayIndex": 27,
+      "displayIndex": 28,
       "earlyComp": [
         {
           "apiName": "DA_Lillia19",
@@ -6046,7 +6198,7 @@
         }
       ],
       "title": "FIRE/STARTER",
-      "updated": "2026-12-16 16:58:36.180Z",
+      "updated": "2026-12-18 03:34:15.522Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -6168,7 +6320,7 @@
       "compSlug": "set-19-kaynarina",
       "created": "2026-11-19 02:41:41.281Z",
       "difficulty": "EASY",
-      "displayIndex": 28,
+      "displayIndex": 29,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -6334,7 +6486,7 @@
         }
       ],
       "title": "Kaynarina",
-      "updated": "2026-12-16 16:58:45.377Z",
+      "updated": "2026-12-18 03:34:17.766Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Aphelios19",
@@ -6419,7 +6571,7 @@
       "compSlug": "set-19-rock-idol",
       "created": "2026-11-19 00:55:24.756Z",
       "difficulty": "EASY",
-      "displayIndex": 29,
+      "displayIndex": 30,
       "earlyComp": [
         {
           "apiName": "DA_Olaf19",
@@ -6617,7 +6769,7 @@
         }
       ],
       "title": "Rock Idol",
-      "updated": "2026-12-16 16:58:42.783Z",
+      "updated": "2026-12-18 03:34:31.053Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nunu19",
@@ -6706,7 +6858,7 @@
       "compSlug": "set-19-jugg-karthus",
       "created": "2026-11-26 01:25:20.080Z",
       "difficulty": "EASY",
-      "displayIndex": 30,
+      "displayIndex": 31,
       "earlyComp": [
         {
           "apiName": "DA_Gnar19",
@@ -6857,7 +7009,7 @@
         }
       ],
       "title": "Karthus Juggs",
-      "updated": "2026-12-16 16:58:34.901Z",
+      "updated": "2026-12-18 03:34:00.108Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Graves19",
@@ -6868,6 +7020,254 @@
           "stars": 2
         }
       ]
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_Heavenscale19_TheImmortalJourney",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BodyguardTraining",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_EpicRolldown",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AdvancedLoanPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AugmentedPower",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BoosterPackPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordOverflow",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Only play with early Xayah (before Stage 3 carousel) with reasonable AD items + can make interest gold to unlock Janna too. Only take Beast Scroll for Level 11 if very confident 1 or fewer people can out cap you on 9. Position Janna to tornado enemy carry on other side.",
+      "carousel": [
+        {
+          "apiName": "DA_SpearOfShojin"
+        },
+        {
+          "apiName": "DA_InfinityEdge"
+        },
+        {
+          "apiName": "DA_Component_GiantsBelt"
+        },
+        {
+          "apiName": "DA_Component_ChainVest"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-gu-feng",
+      "created": "2026-11-18 23:54:24.936Z",
+      "difficulty": "HARD",
+      "displayIndex": 32,
+      "earlyComp": [
+        {
+          "apiName": "DA_Elise19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Sett19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 0,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Alune19",
+          "boardIndex": 25,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "boardIndex": 1,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Wukong19",
+          "boardIndex": 4,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_BrambleVest",
+            "DA_DragonsClaw"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Xayah19",
+          "boardIndex": 27,
+          "items": [
+            "DA_LastWhisper",
+            "DA_InfinityEdge",
+            "DA_BlueBuff"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_DrMundo19",
+          "boardIndex": 2,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_MissFortune19",
+          "boardIndex": 21,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Janna19",
+          "boardIndex": 26,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_LeeSin19",
+          "boardIndex": 3,
+          "items": [
+            "DA_SteraksGage",
+            "DA_EdgeOfNight",
+            "DA_Heavenscale19_DangerousItem"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "36bfi4wzz53hiu2",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Xayah19",
+        "cost": 4
+      },
+      "mainItem": {
+        "apiName": "DA_Heavenscale19_DangerousItem"
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Malzahar19",
+          "items": [],
+          "predecessors": [
+            "DA_Alune19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Alistar19",
+          "items": [],
+          "predecessors": [
+            "DA_Leona19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Rell19",
+          "items": [],
+          "predecessors": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Gu Feng Xayah",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordSmith1",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Augment19_Manager_ManagementTrack",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 9,
+      "style": "Fast 9",
+      "tier": "X",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Do not angle for this composition unless you hit an early Xayah and are ahead / win streaking. If lose streaking, avoid this line."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Field Xayah ASAP to start stacking damage for Wukong / interest for Janna. If very rich, you can unlock Alune early on 7."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2 then push 9. If the lobby is very high cap, take Scroll of Prayer to be safe."
+        }
+      ],
+      "title": "BEAST Gu Feng",
+      "updated": "2026-12-18 03:34:04.316Z",
+      "levelUpUnits": []
     },
     {
       "altBuilds": [],
@@ -6932,7 +7332,7 @@
       "compSlug": "set-19-sona-max-cap",
       "created": "2026-12-03 04:36:48.014Z",
       "difficulty": "HARD",
-      "displayIndex": 31,
+      "displayIndex": 33,
       "earlyComp": [
         {
           "apiName": "DA_Kobuko19",
@@ -7110,251 +7510,7 @@
         }
       ],
       "title": "Sona Max Cap",
-      "updated": "2026-12-16 19:03:37.576Z",
-      "levelUpUnits": []
-    },
-    {
-      "altBuilds": [],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_Heavenscale19_TheImmortalJourney",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BodyguardTraining",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_EpicRolldown",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AdvancedLoanPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AugmentedPower",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BoosterPackPlusPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordOverflow",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Only play with early Xayah (before Stage 3 carousel) with reasonable AD items + can make interest gold to unlock Janna too. Only take Beast Scroll for Level 11 if very confident 1 or fewer people can out cap you on 9. Position Janna to tornado enemy carry on other side.",
-      "carousel": [
-        {
-          "apiName": "DA_SpearOfShojin"
-        },
-        {
-          "apiName": "DA_InfinityEdge"
-        },
-        {
-          "apiName": "DA_Component_GiantsBelt"
-        },
-        {
-          "apiName": "DA_Component_ChainVest"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-gu-feng",
-      "created": "2026-11-18 23:54:24.936Z",
-      "difficulty": "HARD",
-      "displayIndex": 32,
-      "earlyComp": [
-        {
-          "apiName": "DA_Elise19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Sett19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lucian19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ezreal19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 0,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Alune19",
-          "boardIndex": 25,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "boardIndex": 1,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Wukong19",
-          "boardIndex": 4,
-          "items": [
-            "DA_WarmogsArmor",
-            "DA_BrambleVest",
-            "DA_DragonsClaw"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Xayah19",
-          "boardIndex": 27,
-          "items": [
-            "DA_LastWhisper",
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_DrMundo19",
-          "boardIndex": 2,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_MissFortune19",
-          "boardIndex": 21,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Janna19",
-          "boardIndex": 26,
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_Morellonomicon"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_LeeSin19",
-          "boardIndex": 3,
-          "items": [
-            "DA_SteraksGage",
-            "DA_EdgeOfNight",
-            "DA_Heavenscale19_DangerousItem"
-          ],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "36bfi4wzz53hiu2",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Xayah19",
-        "cost": 4
-      },
-      "mainItem": {
-        "apiName": "DA_Heavenscale19_DangerousItem"
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Rell19",
-          "items": [],
-          "predecessors": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Malzahar19",
-          "items": [],
-          "predecessors": [
-            "DA_Alune19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Alistar19",
-          "items": [],
-          "predecessors": [
-            "DA_Leona19"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "metaTitle": "Gu Feng Xayah",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_Swordsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SwordSmith1",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 9,
-      "style": "Fast 9",
-      "tier": "X",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Do not angle for this composition unless you hit an early Xayah and are ahead / win streaking. If lose streaking, avoid this line."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Field Xayah ASAP to start stacking damage for Wukong / interest for Janna. If very rich, you can unlock Alune early on 7."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2 then push 9. If the lobby is very high cap, take Scroll of Prayer to be safe."
-        }
-      ],
-      "title": "BEAST Gu Feng",
-      "updated": "2026-12-16 16:58:11.914Z",
+      "updated": "2026-12-18 03:34:32.330Z",
       "levelUpUnits": []
     },
     {
@@ -7420,7 +7576,7 @@
       "compSlug": "set-19-lifeguard-on-duty-renekton",
       "created": "2026-11-23 02:17:14.009Z",
       "difficulty": "EASY",
-      "displayIndex": 33,
+      "displayIndex": 35,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -7572,235 +7728,7 @@
         }
       ],
       "title": "Lifeguard on Duty Renekton",
-      "updated": "2026-12-16 16:58:45.375Z",
-      "levelUpUnits": []
-    },
-    {
-      "altBuilds": [],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "HERO",
-        "ITEMS",
-        "ECON"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_Lillia19_HeroAugment",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_MissedConnections",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ConstructACompanion",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Ascension",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ChaliceOfPowerAugment",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CryMeARiver",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityIII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SeraphimsStaff",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Seraphine is optional carry but she can accelerate your econ heavily. Can also chase Evelynn 3* or Kai'Sa 3* as an alternative duo carry. ",
-      "carousel": [
-        {
-          "apiName": "DA_Bloodthirster"
-        },
-        {
-          "apiName": "DA_ArchangelsStaff"
-        },
-        {
-          "apiName": "DA_TitansResolve"
-        },
-        {
-          "apiName": "DA_Component_NeedlesslyLargeRod"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-dancin-n-prancin-lillia",
-      "created": "2026-11-21 00:37:43.159Z",
-      "difficulty": "EASY",
-      "displayIndex": 34,
-      "earlyComp": [
-        {
-          "apiName": "DA_Lillia19",
-          "items": [
-            "DA_ArchangelsStaff",
-            "DA_Bloodthirster",
-            "DA_TitansResolve"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Neeko19",
-          "items": [],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Seraphine19_Indie",
-          "items": [],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Kennen19",
-          "items": [],
-          "stars": 2
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Lillia19",
-          "boardIndex": 0,
-          "items": [
-            "DA_Bloodthirster",
-            "DA_TitansResolve",
-            "DA_ArchangelsStaff"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Neeko19",
-          "boardIndex": 21,
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_JeweledGauntlet"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Gragas19",
-          "boardIndex": 1,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_Crownguard"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ekko19",
-          "boardIndex": 2,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Evelynn19",
-          "boardIndex": 6,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Seraphine19_Indie",
-          "boardIndex": 22,
-          "items": [
-            "DA_VoidStaff",
-            "DA_Morellonomicon",
-            "DA_KDA19_Emblem"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_19_Ahri",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "d0xbb8d9x2i5knh",
-      "isPublic": true,
-      "mainAugment": {
-        "apiName": "DA_Lillia19_HeroAugment",
-        "disabled": false
-      },
-      "mainChampion": {
-        "apiName": "DA_Lillia19",
-        "cost": 1
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_AkaliKDA19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_EdgeOfNight"
-          ],
-          "predecessors": [],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "metaTitle": "Dancin' n' Prancin' Lillia Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_PartialAscension",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityI",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_KDACirclet",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 10,
-      "style": "1-Cost Reroll",
-      "tier": "X",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Roll 4 times before Stage 2 carousel to unlock Seraphine and field her. Slam items on Lillia for win streak. Don't spend any gold into EXP."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Slow roll above 50g on level 5 for your K/DA units and Seraphine. Once you finish 1 cost 3*, level to 6 and roll for the 2 costs."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Finish your 4th 3* and start leveling for more frontline. Rush for 15 K/DA and frontline units. Akali 2 with items cap your board."
-        }
-      ],
-      "title": "Dancin N Prancin Lillia",
-      "updated": "2026-12-16 16:58:09.622Z",
+      "updated": "2026-12-18 03:34:16.481Z",
       "levelUpUnits": []
     },
     {
@@ -7876,7 +7804,7 @@
       "compSlug": "set-19-hes-electric-kennen",
       "created": "2026-11-21 00:19:07.655Z",
       "difficulty": "EASY",
-      "displayIndex": 35,
+      "displayIndex": 36,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -8068,7 +7996,235 @@
         }
       ],
       "title": "He's Electric Kennen",
-      "updated": "2026-12-16 16:58:07.344Z",
+      "updated": "2026-12-18 03:34:08.240Z",
+      "levelUpUnits": []
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_Lillia19_HeroAugment",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_MissedConnections",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ConstructACompanion",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Ascension",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ChaliceOfPowerAugment",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CryMeARiver",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityIII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SeraphimsStaff",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Seraphine is optional carry but she can accelerate your econ heavily. Can also chase Evelynn 3* or Kai'Sa 3* as an alternative duo carry. ",
+      "carousel": [
+        {
+          "apiName": "DA_Bloodthirster"
+        },
+        {
+          "apiName": "DA_ArchangelsStaff"
+        },
+        {
+          "apiName": "DA_TitansResolve"
+        },
+        {
+          "apiName": "DA_Component_NeedlesslyLargeRod"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-dancin-n-prancin-lillia",
+      "created": "2026-11-21 00:37:43.159Z",
+      "difficulty": "EASY",
+      "displayIndex": 37,
+      "earlyComp": [
+        {
+          "apiName": "DA_Lillia19",
+          "items": [
+            "DA_ArchangelsStaff",
+            "DA_Bloodthirster",
+            "DA_TitansResolve"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Neeko19",
+          "items": [],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Seraphine19_Indie",
+          "items": [],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Kennen19",
+          "items": [],
+          "stars": 2
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Lillia19",
+          "boardIndex": 0,
+          "items": [
+            "DA_Bloodthirster",
+            "DA_TitansResolve",
+            "DA_ArchangelsStaff"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Neeko19",
+          "boardIndex": 21,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Gragas19",
+          "boardIndex": 1,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ekko19",
+          "boardIndex": 2,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Evelynn19",
+          "boardIndex": 6,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Seraphine19_Indie",
+          "boardIndex": 22,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon",
+            "DA_KDA19_Emblem"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "boardIndex": 3,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_19_Ahri",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "d0xbb8d9x2i5knh",
+      "isPublic": true,
+      "mainAugment": {
+        "apiName": "DA_Lillia19_HeroAugment",
+        "disabled": false
+      },
+      "mainChampion": {
+        "apiName": "DA_Lillia19",
+        "cost": 1
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_AkaliKDA19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_EdgeOfNight"
+          ],
+          "predecessors": [],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Dancin' n' Prancin' Lillia Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_PartialAscension",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityI",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_KDACirclet",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 11,
+      "style": "1-Cost Reroll",
+      "tier": "X",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Roll 4 times before Stage 2 carousel to unlock Seraphine and field her. Slam items on Lillia for win streak. Don't spend any gold into EXP."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Slow roll above 50g on level 5 for your K/DA units and Seraphine. Once you finish 1 cost 3*, level to 6 and roll for the 2 costs."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Finish your 4th 3* and start leveling for more frontline. Rush for 15 K/DA and frontline units. Akali 2 with items cap your board."
+        }
+      ],
+      "title": "Dancin N Prancin Lillia",
+      "updated": "2026-12-18 03:34:32.333Z",
       "levelUpUnits": []
     },
     {
@@ -8134,7 +8290,7 @@
       "compSlug": "set-19-axe-crescendo-olaf",
       "created": "2026-11-21 00:24:55.973Z",
       "difficulty": "EASY",
-      "displayIndex": 36,
+      "displayIndex": 38,
       "earlyComp": [
         {
           "apiName": "DA_Gnar19",
@@ -8266,7 +8422,7 @@
         }
       ],
       "title": "Axe Crescendo Olaf",
-      "updated": "2026-12-16 16:58:12.230Z",
+      "updated": "2026-12-18 03:34:31.052Z",
       "levelUpUnits": []
     },
     {
@@ -8349,7 +8505,7 @@
       "compSlug": "set-19-punch-line-sett",
       "created": "2026-11-21 00:35:27.284Z",
       "difficulty": "EASY",
-      "displayIndex": 37,
+      "displayIndex": 39,
       "earlyComp": [
         {
           "apiName": "DA_Kayn19",
@@ -8496,7 +8652,7 @@
         }
       ],
       "title": "Punch Line Sett",
-      "updated": "2026-12-16 16:58:29.337Z",
+      "updated": "2026-12-18 03:34:32.334Z",
       "levelUpUnits": []
     },
     {
@@ -8562,7 +8718,7 @@
       "compSlug": "set-19-bite-marks-elise",
       "created": "2026-11-21 00:32:05.193Z",
       "difficulty": "EASY",
-      "displayIndex": 38,
+      "displayIndex": 40,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -8728,7 +8884,7 @@
         }
       ],
       "title": "Bite Marks Elise",
-      "updated": "2026-12-16 16:58:09.623Z",
+      "updated": "2026-12-18 03:34:17.763Z",
       "levelUpUnits": []
     },
     {
@@ -8804,7 +8960,7 @@
       "compSlug": "set-19-tibbers-i-cant-see-the-stage-annie",
       "created": "2026-11-23 02:26:30.461Z",
       "difficulty": "EASY",
-      "displayIndex": 39,
+      "displayIndex": 40,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -8961,7 +9117,7 @@
         }
       ],
       "title": "Tibbers, I Can't See the Stage Annie",
-      "updated": "2026-12-16 16:58:06.704Z",
+      "updated": "2026-12-17 16:41:26.633Z",
       "levelUpUnits": []
     },
     {
@@ -9229,7 +9385,7 @@
         }
       ],
       "title": "PentaKayle",
-      "updated": "2026-12-16 20:05:54.596Z",
+      "updated": "2026-12-17 16:41:26.630Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -9242,6 +9398,309 @@
         },
         {
           "apiName": "DA_Rakan19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ]
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_Aphelios19",
+          "items": [
+            "DA_Artifact_GoldCollector"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "items": [
+            "DA_Frontman19_Emblem"
+          ],
+          "stars": 2
+        }
+      ],
+      "anomaliedChampions": [
+        {
+          "apiName": "DA_Yone19"
+        },
+        {
+          "apiName": "DA_Aphelios19"
+        }
+      ],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "EMBLEM",
+        "ECON"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_19_HeartsteelCirclet",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_HeartsteelCrown",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityI",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Augment19_Heartsteel_BigSolo",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CyberneticImplants_Gold",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BuriedTreasuresIII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BodyguardTraining",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ZZRotAugment",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Only Recommended with Hearthsteel Emblem. Bias Alune + Yone. Swap Yone Bias to Aphelios 2 lategame if you have items for him.",
+      "carousel": [
+        {
+          "apiName": "DA_InfinityEdge"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Component_SparringGloves"
+        },
+        {
+          "apiName": "DA_Component_BFSword"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-heartsteel",
+      "created": "2026-11-19 00:01:45.383Z",
+      "difficulty": "EASY",
+      "displayIndex": 1001,
+      "earlyComp": [
+        {
+          "apiName": "DA_Elise19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Sett19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Kayn19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_GuinsoosRageblade"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Kayn19",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Sett19",
+          "boardIndex": 21,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Neeko19",
+          "boardIndex": 22,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 20,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yone19",
+          "boardIndex": 26,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_HandOfJustice",
+            "DA_EdgeOfNight"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "boardIndex": 4,
+          "items": [
+            "DA_Heartsteel19_Emblem",
+            "DA_WarmogsArmor",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Aphelios19",
+          "boardIndex": 27,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_KrakensFury",
+            "DA_LastWhisper"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_DrMundo19",
+          "boardIndex": 24,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Alune19",
+          "boardIndex": 25,
+          "items": [
+            "DA_BlueBuff",
+            "DA_VoidStaff",
+            "DA_Morellonomicon"
+          ],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "tm70nrm5i2stb2d",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Yone19",
+        "cost": 4
+      },
+      "mainItem": {
+        "apiName": "DA_Heartsteel19_Emblem"
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Ezreal19",
+          "items": [],
+          "predecessors": [
+            "DA_Aphelios19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "Heartsteel Aphelios Alune",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_19_HeartsteelPrismaticTour",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_HeartsteelPrismaticTourPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityIII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Augment19_Manager_StakeholderMeeting",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Augment19_Manager_ManagementTrack",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Augment19_Manager_StakeholderMeetingLate",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheTraitTree",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheTraitTreePlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BranchingOut",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BranchingOutPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Omelas",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 2,
+      "style": "4-Cost Fast 8",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Slam all items -- this comp can pretty much use everything."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Flex in other frontline traits such as Frontman and Bodyguards while pushing levels. If ahead, you can unlock Alune early on 7."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. "
+        }
+      ],
+      "title": "Heartsteel",
+      "updated": "2026-12-18 03:34:15.845Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_DrMundo19",
+          "boardIndex": 24,
           "items": [],
           "predecessors": [
             "TFT_Flex_Lv9"
@@ -9494,7 +9953,7 @@
         }
       ],
       "title": "Ashe Strikers",
-      "updated": "2026-12-16 16:57:40.619Z",
+      "updated": "2026-12-17 16:41:26.625Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -9759,7 +10218,7 @@
         }
       ],
       "title": "DIEGO",
-      "updated": "2026-12-16 16:58:37.462Z",
+      "updated": "2026-12-18 03:33:51.909Z",
       "levelUpUnits": [
         {
           "apiName": "DA_19_Ahri",
@@ -10021,7 +10480,7 @@
         }
       ],
       "title": "Trickshot Juggs",
-      "updated": "2026-12-16 16:57:40.622Z",
+      "updated": "2026-12-17 16:41:26.625Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -10268,262 +10727,8 @@
         }
       ],
       "title": "Goth Vladdies",
-      "updated": "2026-12-16 16:58:01.441Z",
+      "updated": "2026-12-18 03:33:48.163Z",
       "levelUpUnits": []
-    },
-    {
-      "altBuilds": [],
-      "anomaliedChampions": [
-        {
-          "apiName": "DA_Alune19"
-        }
-      ],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ECON",
-        "ITEMS",
-        "EMBLEM"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_GlassCannon_Gold",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Staffsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CasterApprentice",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CyberneticUplink_Gold",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CommerceCore",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_WandOverflow",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CryMeARiver",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HoldTheLine",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Yone is often fake on this board, so it's okay to drop Viego for strong 5 costs. Make sure to hold Neekos early and unlock Alune before your rolldown.",
-      "carousel": [
-        {
-          "apiName": "DA_JeweledGauntlet"
-        },
-        {
-          "apiName": "DA_GargoyleStoneplate"
-        },
-        {
-          "apiName": "DA_Component_TearOfTheGoddess"
-        },
-        {
-          "apiName": "DA_Component_NeedlesslyLargeRod"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-ahri-alune",
-      "created": "2026-12-01 23:09:12.578Z",
-      "difficulty": "EASY",
-      "displayIndex": 1001,
-      "earlyComp": [
-        {
-          "apiName": "DA_Lux19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_JeweledGauntlet"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Elise19",
-          "items": [],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Annie19",
-          "items": [],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Ekko19",
-          "items": [],
-          "stars": 2
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 22,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Malzahar19",
-          "boardIndex": 26,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Viego19",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "boardIndex": 19,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yone19",
-          "boardIndex": 24,
-          "items": [
-            "DA_ThiefsGloves"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_19_Ahri",
-          "boardIndex": 27,
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_RabadonsDeathcap",
-            "DA_JeweledGauntlet"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Alune19",
-          "boardIndex": 25,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_SpearOfShojin",
-            "DA_JeweledGauntlet"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Garen19",
-          "boardIndex": 4,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SteraksGage",
-            "DA_SteraksGage"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "id": "oofu4hlhvtqqj5d",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_19_Ahri",
-        "cost": 4
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Aphelios19",
-          "items": [],
-          "predecessors": [
-            "DA_Yone19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_DrMundo19",
-          "items": [],
-          "predecessors": [
-            "DA_Viego19"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Nidalee19",
-          "items": [],
-          "predecessors": [
-            "DA_Viego19"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "metaTitle": "K/DA Ahri Alune",
-      "metadata": {},
-      "overlayAugments": [],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "4-Cost Fast 8",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with any upgraded AP opener and slam items for Ahri / Mel. If good Ahri or Mel collab, it may be worth fielding for Sona later."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Add more Prodigies and frontline as you level up. This comp doesn't need any 1 or 2 costs end game so you can slam flexibly and sell them later."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner, and Alune 2. Once stable, push 9 for Mundo. Late game drop viego for Nidalee/Rakan."
-        }
-      ],
-      "title": "Ahri Alune",
-      "updated": "2026-12-16 16:57:15.849Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_DrMundo19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Nidalee19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Rakan19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ]
     },
     {
       "altBuilds": [
@@ -10741,7 +10946,7 @@
         }
       ],
       "title": "Swiftstriker Graves",
-      "updated": "2026-12-16 16:57:15.226Z",
+      "updated": "2026-12-18 03:33:51.592Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -10755,221 +10960,11 @@
     },
     {
       "altBuilds": [],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments": [
+      "anomaliedChampions": [
         {
-          "apiName": "DA_SpeedyDoubleKill",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Pentakill19_GatheringStorm",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ClutteredMind",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BodyguardTraining",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ComebackStory",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BaronsLair",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_ChoreographerCrown",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CalculatedLoss",
-          "disabled": false
+          "apiName": "DA_Alune19"
         }
       ],
-      "augmentsTip": "Shield tank items = Garen Maintank, Pure tank items = Yorick Tank. Hard prio rageblade +eon +healing as your morde build, best played from highroll to unlock rakan.",
-      "carousel": [
-        {
-          "apiName": "DA_GuinsoosRageblade"
-        },
-        {
-          "apiName": "DA_Component_NeedlesslyLargeRod"
-        },
-        {
-          "apiName": "DA_Component_RecurveBow"
-        },
-        {
-          "apiName": "DA_Component_BFSword"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-chordekaiser",
-      "created": "2026-12-16 20:05:57.700Z",
-      "difficulty": "HARD",
-      "displayIndex": 1001,
-      "earlyComp": [
-        {
-          "apiName": "DA_Olaf19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Gnar19",
-          "items": [
-            "DA_GuinsoosRageblade"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Annie19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Karthus19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Olaf19",
-          "boardIndex": 6,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Garen19",
-          "boardIndex": 2,
-          "items": [
-            "DA_Crownguard",
-            "DA_SteraksGage",
-            "DA_ProtectorsVow"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Mordekaiser19",
-          "boardIndex": 14,
-          "items": [
-            "DA_EdgeOfNight",
-            "DA_GuinsoosRageblade",
-            "DA_Bloodthirster"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Nidalee19",
-          "boardIndex": 21,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff",
-            "DA_JeweledGauntlet"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yorick19",
-          "boardIndex": 3,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Karthus19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Viego19",
-          "boardIndex": 4,
-          "items": [
-            "DA_ThiefsGloves"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Mel19",
-          "boardIndex": 27,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "id": "vng43ec6vnhisyz",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Mordekaiser19",
-        "cost": 5
-      },
-      "maxCap": [
-        {
-          "apiName": "DA_Rakan19",
-          "items": [],
-          "predecessors": [
-            "DA_Nidalee19"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Yone19",
-          "items": [],
-          "predecessors": [
-            "DA_Nidalee19"
-          ],
-          "stars": 2
-        }
-      ],
-      "metaTitle": "Pentakill Mordekaiser Nidalee",
-      "metadata": {},
-      "overlayAugments": [],
-      "rank": "",
-      "set": 19,
-      "sticker": 1,
-      "style": "4-Cost Fast 8",
-      "tier": "A",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with upgraded Pentakill and slam items on for Morde. Gnar  can hold rageblade and viego can hold melee items. Without rageblade opener you will be weak so consider losestreak without it."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Make sure you hold every copy up to 2star for the pentakill units, we need 9 star levels for Morde. "
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Mordekaiser unlock and 4 cost frontliners. Once stable, go 9 for 5 costs / Choreographers."
-        }
-      ],
-      "title": "Chordekaiser ",
-      "updated": "2026-12-16 20:54:37.121Z",
-      "levelUpUnits": []
-    },
-    {
-      "altBuilds": [],
-      "anomaliedChampions": [],
       "anomaliesOverride": [],
       "augmentTypes": [
         "ECON",
@@ -11010,7 +11005,7 @@
           "disabled": false
         }
       ],
-      "augmentsTip": "Play this board if you hit yuumi copies instead of Mel. Make sure to hold 1star Illaoi and Lucian. You can drop Smeech on 9 if you don't have good items for him after he farms his first emblem for Mundo or Nidalee/Rakan.",
+      "augmentsTip": "Yone is often fake on this board, so it's okay to drop Viego for strong 5 costs. Make sure to hold Neekos early and unlock Alune before your rolldown.",
       "carousel": [
         {
           "apiName": "DA_JeweledGauntlet"
@@ -11022,23 +11017,18 @@
           "apiName": "DA_Component_TearOfTheGoddess"
         },
         {
-          "apiName": "DA_Component_RecurveBow"
+          "apiName": "DA_Component_NeedlesslyLargeRod"
         }
       ],
       "collectionId": "1oe5lvmronvq850",
       "collectionName": "better_guides",
-      "compSlug": "set-19-ahri-yuumi",
-      "created": "2026-12-01 23:09:15.704Z",
+      "compSlug": "set-19-ahri-alune",
+      "created": "2026-12-01 23:09:12.578Z",
       "difficulty": "EASY",
       "displayIndex": 1002,
       "earlyComp": [
         {
-          "apiName": "DA_Taric19",
-          "items": [],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Zoe19",
+          "apiName": "DA_Lux19",
           "items": [
             "DA_SpearOfShojin",
             "DA_JeweledGauntlet"
@@ -11046,7 +11036,7 @@
           "stars": 2
         },
         {
-          "apiName": "DA_Renekton19",
+          "apiName": "DA_Elise19",
           "items": [],
           "stars": 2
         },
@@ -11054,50 +11044,47 @@
           "apiName": "DA_Annie19",
           "items": [],
           "stars": 2
+        },
+        {
+          "apiName": "DA_Ekko19",
+          "items": [],
+          "stars": 2
         }
       ],
       "finalComp": [
         {
-          "apiName": "DA_Illaoi19",
-          "boardIndex": 21,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lucian19",
+          "apiName": "DA_KSante19",
           "boardIndex": 22,
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Galio19",
+          "apiName": "DA_Malzahar19",
+          "boardIndex": 26,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Viego19",
           "boardIndex": 23,
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_KSante19",
-          "boardIndex": 24,
+          "apiName": "DA_Leona19",
+          "boardIndex": 19,
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Leona19",
-          "boardIndex": 20,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yuumi19",
-          "boardIndex": 26,
+          "apiName": "DA_Yone19",
+          "boardIndex": 24,
           "items": [
-            "DA_VoidStaff",
-            "DA_Morellonomicon"
+            "DA_ThiefsGloves"
           ],
           "stars": 2,
           "trait": null
@@ -11114,6 +11101,17 @@
           "trait": null
         },
         {
+          "apiName": "DA_Alune19",
+          "boardIndex": 25,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_SpearOfShojin",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Garen19",
           "boardIndex": 4,
           "items": [
@@ -11123,16 +11121,9 @@
           ],
           "stars": 2,
           "trait": null
-        },
-        {
-          "apiName": "DA_Smeech19",
-          "boardIndex": 25,
-          "items": [],
-          "stars": 2,
-          "trait": null
         }
       ],
-      "id": "kms42vp2wtwcp57",
+      "id": "oofu4hlhvtqqj5d",
       "isPublic": true,
       "mainChampion": {
         "apiName": "DA_19_Ahri",
@@ -11140,45 +11131,19 @@
       },
       "maxCap": [
         {
-          "apiName": "DA_DrMundo19",
+          "apiName": "DA_Aphelios19",
           "items": [],
           "predecessors": [
-            "DA_Smeech19"
+            "DA_Yone19"
           ],
           "stars": 2,
           "trait": null
-        }
-      ],
-      "metaTitle": "K/DA Ahri Yuumi",
-      "metadata": {},
-      "overlayAugments": [],
-      "rank": "",
-      "set": 19,
-      "sticker": 2,
-      "style": "4-Cost Fast 8",
-      "tier": "A",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with any upgraded AP opener and slam items for Ahri / Mel. If good Ahri or Mel collab, it may be worth fielding for Sona later."
         },
-        {
-          "stage": "Stage 3",
-          "tip": "Add more Arcanists and frontline as you level up. This comp doesn't need any 1 or 2 costs end game so you can slam flexibly and sell them later."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner and Yuumi 2. Once stable, push 9 for Smeech. "
-        }
-      ],
-      "title": "Ahri Yuumi",
-      "updated": "2026-12-16 19:02:19.934Z",
-      "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
           "items": [],
           "predecessors": [
-            "TFT_Flex_Lv10"
+            "DA_Viego19"
           ],
           "stars": 2,
           "trait": null
@@ -11187,7 +11152,51 @@
           "apiName": "DA_Nidalee19",
           "items": [],
           "predecessors": [
-            "TFT_Flex_Lv10"
+            "DA_Viego19"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "metaTitle": "K/DA Ahri Alune",
+      "metadata": {},
+      "overlayAugments": [],
+      "rank": "",
+      "set": 19,
+      "sticker": 0,
+      "style": "4-Cost Fast 8",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with any upgraded AP opener and slam items for Ahri / Mel. If good Ahri or Mel collab, it may be worth fielding for Sona later."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add more Prodigies and frontline as you level up. This comp doesn't need any 1 or 2 costs end game so you can slam flexibly and sell them later."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner, and Alune 2. Once stable, push 9 for Mundo. Late game drop viego for Nidalee/Rakan."
+        }
+      ],
+      "title": "Ahri Alune",
+      "updated": "2026-12-17 16:41:26.630Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_DrMundo19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nidalee19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
           ],
           "stars": 2,
           "trait": null
@@ -11196,7 +11205,7 @@
           "apiName": "DA_Rakan19",
           "items": [],
           "predecessors": [
-            "TFT_Flex_Lv10"
+            "TFT_Flex_Lv9"
           ],
           "stars": 2,
           "trait": null
@@ -11462,7 +11471,7 @@
         }
       ],
       "title": "Jazz Vayne",
-      "updated": "2026-12-16 16:57:40.609Z",
+      "updated": "2026-12-18 03:33:48.140Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Lucian19",
@@ -11746,7 +11755,7 @@
         }
       ],
       "title": "ReneGraves",
-      "updated": "2026-12-16 16:57:13.441Z",
+      "updated": "2026-12-18 03:33:48.171Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Qiyana19",
