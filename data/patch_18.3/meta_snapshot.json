@@ -236,7 +236,7 @@
         }
       ],
       "title": "JAXDD",
-      "updated": "2026-12-18 03:33:48.118Z",
+      "updated": "2026-12-18 21:03:06.155Z",
       "levelUpUnits": []
     },
     {
@@ -504,7 +504,7 @@
         }
       ],
       "title": "Swiftstriker Kayle",
-      "updated": "2026-12-18 03:33:48.142Z",
+      "updated": "2026-12-18 21:03:06.155Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -793,7 +793,7 @@
         }
       ],
       "title": "Vayne Graves",
-      "updated": "2026-12-18 03:33:48.143Z",
+      "updated": "2026-12-18 21:03:06.199Z",
       "levelUpUnits": [
         {
           "apiName": "DA_TwistedFate19",
@@ -1119,7 +1119,7 @@
         }
       ],
       "title": "Backstage Access",
-      "updated": "2026-12-17 16:41:26.633Z",
+      "updated": "2026-12-18 21:03:06.158Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1337,7 +1337,7 @@
         }
       ],
       "title": "Ahri Yuumi",
-      "updated": "2026-12-18 03:33:48.144Z",
+      "updated": "2026-12-18 21:03:06.156Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -1608,7 +1608,7 @@
         }
       ],
       "title": "Renegade Reroll",
-      "updated": "2026-12-17 16:40:06.509Z",
+      "updated": "2026-12-18 21:03:06.178Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -1689,13 +1689,13 @@
           "apiName": "DA_GargoyleStoneplate"
         },
         {
-          "apiName": "DA_LastWhisper"
+          "apiName": "DA_SpearOfShojin"
+        },
+        {
+          "apiName": "DA_Component_TearOfTheGoddess"
         },
         {
           "apiName": "DA_Component_BFSword"
-        },
-        {
-          "apiName": "DA_Component_SparringGloves"
         }
       ],
       "collectionId": "1oe5lvmronvq850",
@@ -1706,28 +1706,32 @@
       "displayIndex": 6,
       "earlyComp": [
         {
+          "apiName": "DA_Ziggs19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lulu19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Annie19",
           "items": [
             "DA_GargoyleStoneplate"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Ashe19",
           "items": [
             "DA_LastWhisper"
           ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Lulu19",
-          "items": [],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Ziggs19",
-          "items": [],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "finalComp": [
@@ -1824,7 +1828,7 @@
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "You can unlock Kobuko / Ashe in Stage 1 PvE. Prioritize Tank items + Ashe items. "
+          "tip": "You can unlock Kobuko / Ashe in Stage 1 PvE. Prioritize Tank items + Lulu items because Lulu items = more Annie tank + Ashe DPS."
         },
         {
           "stage": "Stage 3",
@@ -1836,7 +1840,7 @@
         }
       ],
       "title": "Ashe Lulu",
-      "updated": "2026-12-18 03:33:51.752Z",
+      "updated": "2026-12-19 07:24:14.850Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yorick19",
@@ -2122,7 +2126,7 @@
         }
       ],
       "title": "Draven Kai'Sa",
-      "updated": "2026-12-18 06:48:48.153Z",
+      "updated": "2026-12-18 21:03:06.185Z",
       "levelUpUnits": []
     },
     {
@@ -2336,7 +2340,7 @@
         }
       ],
       "title": "Chordekaiser ",
-      "updated": "2026-12-18 03:33:51.275Z",
+      "updated": "2026-12-18 21:03:06.201Z",
       "levelUpUnits": []
     },
     {
@@ -2578,7 +2582,7 @@
         }
       ],
       "title": "Goth Baddie",
-      "updated": "2026-12-18 03:33:48.159Z",
+      "updated": "2026-12-18 21:03:06.166Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -2876,7 +2880,7 @@
         }
       ],
       "title": "Beach Beats",
-      "updated": "2026-12-18 03:33:51.752Z",
+      "updated": "2026-12-18 21:03:06.823Z",
       "levelUpUnits": []
     },
     {
@@ -3087,7 +3091,7 @@
         }
       ],
       "title": "Jazz Jhin",
-      "updated": "2026-12-18 03:33:48.161Z",
+      "updated": "2026-12-18 21:03:06.182Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -3292,7 +3296,7 @@
         }
       ],
       "title": "Hyperpop Reroll",
-      "updated": "2026-12-18 03:33:54.266Z",
+      "updated": "2026-12-18 21:03:08.099Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -3552,7 +3556,7 @@
         }
       ],
       "title": "K/DA RE/ROLL",
-      "updated": "2026-12-18 03:33:48.151Z",
+      "updated": "2026-12-18 21:03:23.907Z",
       "levelUpUnits": [
         {
           "apiName": "DA_AkaliKDA19",
@@ -3852,7 +3856,7 @@
         }
       ],
       "title": "Ionic Spark",
-      "updated": "2026-12-18 03:33:48.168Z",
+      "updated": "2026-12-18 21:03:06.189Z",
       "levelUpUnits": []
     },
     {
@@ -4112,7 +4116,7 @@
         }
       ],
       "title": "Jazz Jinx Yuumi",
-      "updated": "2026-12-18 03:33:32.144Z",
+      "updated": "2026-12-18 16:51:28.740Z",
       "levelUpUnits": []
     },
     {
@@ -4397,7 +4401,7 @@
         }
       ],
       "title": "Malzahar Prodigy",
-      "updated": "2026-12-18 03:34:03.680Z",
+      "updated": "2026-12-18 21:03:08.101Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yuumi19",
@@ -4677,7 +4681,7 @@
         }
       ],
       "title": "Xayah Flex",
-      "updated": "2026-12-18 03:33:57.828Z",
+      "updated": "2026-12-18 21:03:12.701Z",
       "levelUpUnits": []
     },
     {
@@ -4917,7 +4921,7 @@
         }
       ],
       "title": "Sad Senna",
-      "updated": "2026-12-18 03:33:48.159Z",
+      "updated": "2026-12-18 21:03:19.265Z",
       "levelUpUnits": [
         {
           "apiName": "DA_KSante19",
@@ -5206,7 +5210,7 @@
         }
       ],
       "title": "Slayer Viego",
-      "updated": "2026-12-18 03:33:55.548Z",
+      "updated": "2026-12-18 21:03:06.820Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -5304,7 +5308,7 @@
       "compSlug": "set-19-sad-sax",
       "created": "2026-11-27 22:13:44.555Z",
       "difficulty": "EASY",
-      "displayIndex": 24,
+      "displayIndex": 23,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -5442,7 +5446,7 @@
         }
       ],
       "title": "Sad Sax",
-      "updated": "2026-12-18 03:34:02.399Z",
+      "updated": "2026-12-18 21:03:40.187Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -5525,7 +5529,7 @@
       "compSlug": "set-19-gu-damage",
       "created": "2026-11-19 00:13:21.514Z",
       "difficulty": "HARD",
-      "displayIndex": 26,
+      "displayIndex": 25,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -5672,7 +5676,7 @@
         }
       ],
       "title": "True Damage Cashout",
-      "updated": "2026-12-18 03:33:50.039Z",
+      "updated": "2026-12-18 21:03:38.905Z",
       "levelUpUnits": []
     },
     {
@@ -5753,7 +5757,7 @@
       "compSlug": "set-19-lucian-ez",
       "created": "2026-11-21 01:57:00.096Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 27,
+      "displayIndex": 26,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -5916,7 +5920,7 @@
         }
       ],
       "title": "Encore Ezreal",
-      "updated": "2026-12-18 03:34:15.841Z",
+      "updated": "2026-12-18 21:03:38.589Z",
       "levelUpUnits": [
         {
           "apiName": "DA_MissFortune19",
@@ -6001,7 +6005,7 @@
       "compSlug": "set-19-firestarter",
       "created": "2026-11-19 00:26:04.102Z",
       "difficulty": "EASY",
-      "displayIndex": 28,
+      "displayIndex": 27,
       "earlyComp": [
         {
           "apiName": "DA_Lillia19",
@@ -6198,7 +6202,7 @@
         }
       ],
       "title": "FIRE/STARTER",
-      "updated": "2026-12-18 03:34:15.522Z",
+      "updated": "2026-12-18 21:03:26.194Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -6320,7 +6324,7 @@
       "compSlug": "set-19-kaynarina",
       "created": "2026-11-19 02:41:41.281Z",
       "difficulty": "EASY",
-      "displayIndex": 29,
+      "displayIndex": 28,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -6486,7 +6490,7 @@
         }
       ],
       "title": "Kaynarina",
-      "updated": "2026-12-18 03:34:17.766Z",
+      "updated": "2026-12-18 21:03:23.912Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Aphelios19",
@@ -6571,7 +6575,7 @@
       "compSlug": "set-19-rock-idol",
       "created": "2026-11-19 00:55:24.756Z",
       "difficulty": "EASY",
-      "displayIndex": 30,
+      "displayIndex": 29,
       "earlyComp": [
         {
           "apiName": "DA_Olaf19",
@@ -6769,7 +6773,7 @@
         }
       ],
       "title": "Rock Idol",
-      "updated": "2026-12-18 03:34:31.053Z",
+      "updated": "2026-12-18 21:03:41.465Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nunu19",
@@ -6858,7 +6862,7 @@
       "compSlug": "set-19-jugg-karthus",
       "created": "2026-11-26 01:25:20.080Z",
       "difficulty": "EASY",
-      "displayIndex": 31,
+      "displayIndex": 30,
       "earlyComp": [
         {
           "apiName": "DA_Gnar19",
@@ -7009,7 +7013,7 @@
         }
       ],
       "title": "Karthus Juggs",
-      "updated": "2026-12-18 03:34:00.108Z",
+      "updated": "2026-12-18 21:03:37.949Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Graves19",
@@ -7084,7 +7088,7 @@
       "compSlug": "set-19-gu-feng",
       "created": "2026-11-18 23:54:24.936Z",
       "difficulty": "HARD",
-      "displayIndex": 32,
+      "displayIndex": 31,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -7266,8 +7270,229 @@
         }
       ],
       "title": "BEAST Gu Feng",
-      "updated": "2026-12-18 03:34:04.316Z",
+      "updated": "2026-12-18 21:03:31.230Z",
       "levelUpUnits": []
+    },
+    {
+      "altBuilds": [
+        {
+          "apiName": "DA_Lucian19",
+          "items": [
+            "DA_Artifact_GoldCollector"
+          ],
+          "stars": 2
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "COMBAT",
+        "ECON",
+        "ITEMS"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_Jazz19_DigOnThis",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_JazzCirclet",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Staffsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SmallGrabBag",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_RadiantRelic",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CommerceCore",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Play with Dig on This augment only. Do NOT equip Bard's horn because he will do no damage with his ability. Any R&B can unlock Smeech on 9. Miss Fortune can cap the board over Tristana end game.",
+      "carousel": [
+        {
+          "apiName": "DA_SpearOfShojin"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Component_BFSword"
+        },
+        {
+          "apiName": "DA_Component_NeedlesslyLargeRod"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-dig-on-this-jazz",
+      "created": "2026-12-18 03:32:06.838Z",
+      "difficulty": "MEDIUM",
+      "displayIndex": 32,
+      "earlyComp": [
+        {
+          "apiName": "DA_Ziggs19",
+          "items": [],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Kobuko19",
+          "items": [
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "items": [
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Galio19",
+          "items": [],
+          "stars": 2
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Ziggs19",
+          "boardIndex": 25,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Tristana19",
+          "boardIndex": 24,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "boardIndex": 21,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_LastWhisper",
+            "DA_InfinityEdge"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Swain19",
+          "boardIndex": 9,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Bard19",
+          "boardIndex": 22,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 3,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 3,
+          "trait": null
+        }
+      ],
+      "id": "3ft1k716d0surzq",
+      "isPublic": true,
+      "mainAugment": {
+        "apiName": "DA_Jazz19_DigOnThis",
+        "disabled": false
+      },
+      "mainChampion": {
+        "apiName": "DA_Galio19",
+        "cost": 3
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_MissFortune19",
+          "items": [],
+          "predecessors": [
+            "DA_Tristana19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Dig on This Jazz Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_TradeSectorPlus",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 9,
+      "style": "3-Cost Reroll",
+      "tier": "X",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Ideally play around a Ziggs 2 + Bard opener that can win streak. Unlock Kobuko + Tristana to farm early Hyperpop rewards."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add Jazz and frontline as you go. You often need econ or item augment by now. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 7 and roll until you have Bard, Galio, and Lucian all 2*. Then econ up and slow roll for 3*. Once you finish, push levels for Smeech."
+        }
+      ],
+      "title": "Dig On This Jazz",
+      "updated": "2026-12-19 03:31:11.904Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_Smeech19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2
+        }
+      ]
     },
     {
       "altBuilds": [],
@@ -7312,7 +7537,7 @@
           "disabled": false
         }
       ],
-      "augmentsTip": "Play on heavy resource encounters like Scuttle Party or Prismatic Party. K/DA Sona to unlock Smeech then convert to Heartsteel Sona. Manager spots are flexible. Use Heartsteel and R&B for easy Smeech unlocks on 10.",
+      "augmentsTip": "Sona converts all AD and AS into AP. Play on heavy resource encounters like Scuttle Party or Prismatic Party. Look for K/DA Sona for the mana discount. Manager spots are flexible. Use Heartsteel and R&B for easy Smeech unlocks on 10.",
       "carousel": [
         {
           "apiName": "DA_Component_TearOfTheGoddess"
@@ -7342,16 +7567,16 @@
         },
         {
           "apiName": "DA_Ziggs19",
-          "items": [],
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_VoidStaff"
+          ],
           "stars": 2,
           "trait": null
         },
         {
           "apiName": "DA_Zoe19",
-          "items": [
-            "DA_ArchangelsStaff",
-            "DA_AdaptiveHelm"
-          ],
+          "items": [],
           "stars": 2,
           "trait": null
         },
@@ -7462,9 +7687,9 @@
           "apiName": "DA_Sona19",
           "boardIndex": 27,
           "items": [
-            "DA_AdaptiveHelm",
             "DA_BlueBuff",
-            "DA_ArchangelsStaff"
+            "DA_AdaptiveHelm",
+            "DA_GuinsoosRageblade"
           ],
           "stars": 2,
           "trait": null
@@ -7477,6 +7702,15 @@
         "cost": 7
       },
       "maxCap": [
+        {
+          "apiName": "DA_19_Ahri",
+          "items": [],
+          "predecessors": [
+            "DA_Mel19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
         {
           "apiName": "DA_Nidalee19",
           "items": [],
@@ -7492,9 +7726,9 @@
       "overlayAugments": [],
       "rank": "",
       "set": 19,
-      "sticker": 10,
+      "sticker": 0,
       "style": "Fast 9",
-      "tier": "X",
+      "tier": "B",
       "tips": [
         {
           "stage": "Stage 2",
@@ -7510,99 +7744,109 @@
         }
       ],
       "title": "Sona Max Cap",
-      "updated": "2026-12-18 03:34:32.330Z",
+      "updated": "2026-12-19 04:09:51.238Z",
       "levelUpUnits": []
     },
     {
-      "altBuilds": [],
+      "altBuilds": [
+        {
+          "apiName": "DA_Kaisa19",
+          "items": [
+            "DA_Artifact_GamblersBlade",
+            "DA_Artifact_TitanicHydra"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
       "anomaliedChampions": [],
       "anomaliesOverride": [],
       "augmentTypes": [
-        "HERO",
         "ITEMS",
-        "ECON"
+        "ECON",
+        "COMBAT"
       ],
       "augments": [
         {
-          "apiName": "DA_Renekton19_HeroAugment",
+          "apiName": "DA_SpeedyDoubleKill",
           "disabled": false
         },
         {
-          "apiName": "DA_Swordsmith",
+          "apiName": "DA_BuriedTreasuresIII",
           "disabled": false
         },
         {
-          "apiName": "DA_SwordSmith1",
+          "apiName": "DA_WandOverflow",
           "disabled": false
         },
         {
-          "apiName": "DA_SwordOverflow",
+          "apiName": "DA_ThatsThatEspresso",
           "disabled": false
         },
         {
-          "apiName": "DA_SoloPlate",
+          "apiName": "DA_SoloLeveling",
           "disabled": false
         },
         {
-          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "apiName": "DA_KDA19_StarPower",
           "disabled": false
         },
         {
-          "apiName": "DA_MarksmanApprentice",
+          "apiName": "DA_BackupBows",
           "disabled": false
         },
         {
-          "apiName": "DA_RadiantRelic",
+          "apiName": "DA_AllThatShimmers",
           "disabled": false
         }
       ],
-      "augmentsTip": "Renekton items > Tank items > Ashe items. Jax 3 is luxury so only chase if you have lots of resources / high rolling. Build true tank items (avoid Sunfire / Evenshroud if possible) because the longer your tank stalls, the more AD Renekton ramps.",
+      "augmentsTip": "Play with the Evelynn / Kai'Sa Team Up augment only. Comp is very item and econ intensive so play it with win streak and a resource encounter. Akali with utility items caps your board.",
       "carousel": [
         {
-          "apiName": "DA_SteraksGage"
+          "apiName": "DA_GuinsoosRageblade"
         },
         {
           "apiName": "DA_GargoyleStoneplate"
         },
         {
-          "apiName": "DA_Crownguard"
+          "apiName": "DA_Component_BFSword"
         },
         {
-          "apiName": "DA_InfinityEdge"
+          "apiName": "DA_Component_RecurveBow"
         }
       ],
       "collectionId": "1oe5lvmronvq850",
       "collectionName": "better_guides",
-      "compSlug": "set-19-lifeguard-on-duty-renekton",
-      "created": "2026-11-23 02:17:14.009Z",
+      "compSlug": "set-19-kda-eve-kaisa",
+      "created": "2026-11-22 15:53:14.364Z",
       "difficulty": "EASY",
-      "displayIndex": 35,
+      "displayIndex": 34,
       "earlyComp": [
         {
-          "apiName": "DA_Sett19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Taric19",
+          "apiName": "DA_Lillia19",
           "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard"
+            "DA_GargoyleStoneplate"
           ],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Ashe19",
+          "apiName": "DA_Nasus19",
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Renekton19",
+          "apiName": "DA_Samira19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Kaisa19",
           "items": [
-            "DA_SteraksGage"
+            "DA_GuinsoosRageblade",
+            "DA_LastWhisper"
           ],
           "stars": 2,
           "trait": null
@@ -7610,126 +7854,149 @@
       ],
       "finalComp": [
         {
-          "apiName": "DA_Ashe19",
-          "boardIndex": 21,
-          "items": [
-            "DA_LastWhisper",
-            "DA_RedBuff",
-            "DA_GuinsoosRageblade"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Jax19",
-          "boardIndex": 22,
+          "apiName": "DA_Lillia19",
+          "boardIndex": 4,
           "items": [],
-          "stars": 2,
+          "stars": 1,
           "trait": null
         },
         {
-          "apiName": "DA_Renekton19",
-          "boardIndex": 14,
-          "items": [
-            "DA_SteraksGage",
-            "DA_InfinityEdge",
-            "DA_HandOfJustice"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Bard19",
+          "apiName": "DA_Neeko19",
           "boardIndex": 27,
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Taric19",
-          "boardIndex": 8,
+          "apiName": "DA_Samira19",
+          "boardIndex": 22,
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_KSante19",
-          "boardIndex": 3,
+          "apiName": "DA_Gragas19",
+          "boardIndex": 2,
           "items": [
-            "DA_Crownguard",
+            "DA_ProtectorsVow",
             "DA_WarmogsArmor",
             "DA_GargoyleStoneplate"
           ],
-          "stars": 2,
+          "stars": 3,
           "trait": null
         },
         {
-          "apiName": "DA_Vi19",
-          "boardIndex": 16,
+          "apiName": "DA_Ekko19",
+          "boardIndex": 3,
           "items": [],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Galio19",
-          "boardIndex": 7,
-          "items": [],
-          "stars": 2,
+          "apiName": "DA_Evelynn19",
+          "boardIndex": 0,
+          "items": [
+            "DA_HandOfJustice",
+            "DA_JeweledGauntlet",
+            "DA_NashorsTooth"
+          ],
+          "stars": 3,
           "trait": null
         },
         {
-          "apiName": "TFT19_Maracas",
-          "boardIndex": 15,
+          "apiName": "DA_Kaisa19",
+          "boardIndex": 21,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge",
+            "DA_LastWhisper"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "boardIndex": 5,
           "items": [],
-          "stars": 2,
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_AkaliKDA19",
+          "boardIndex": 14,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_RedBuff"
+          ],
+          "stars": 1,
           "trait": null
         }
       ],
-      "id": "xbzd7sl43v5xw35",
+      "id": "gfzrb3emfm4ow5h",
       "isPublic": true,
       "mainAugment": {
-        "apiName": "DA_Renekton19_HeroAugment",
+        "apiName": "DA_19_HundredPercentChanceOfSlay",
         "disabled": false
       },
       "mainChampion": {
-        "apiName": "DA_Renekton19",
-        "cost": 2
+        "apiName": "DA_Kaisa19",
+        "cost": 3
       },
       "maxCap": [
         {
-          "apiName": "DA_Zac19",
+          "apiName": "DA_TwistedFate19",
           "items": [],
           "predecessors": [
-            "DA_Taric19"
+            "DA_Neeko19"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
-      "metaTitle": "Lifeguard on Duty Renekton Reroll",
+      "metaTitle": "Kai'Sa Evelynn 100% Chance of Slay",
       "metadata": {},
       "overlayAugments": [],
       "rank": "",
       "set": 19,
       "sticker": 10,
-      "style": "2-Cost Reroll",
+      "style": "3-Cost Reroll",
       "tier": "X",
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "You can unlock Ashe on Stage 1 PvE. Slam items for Renekton and your tank and try to win streak if possible. "
+          "tip": "You can unlock Evelynn during Stage 1 PvE. Ideally play around a K/DA Kai'Sa win streak and slam your items. "
         },
         {
           "stage": "Stage 3",
-          "tip": "Level to 6 and roll for 2* Renekton with 3 Beach Pop + Frontman + Swiftstriker. Econ back up to 50g and slow roll for 3*."
+          "tip": "Add more K/DA and frontline as you go. You can tank whichever of Gragas or Ekko you upgrade first. Take an item augment if you haven't already."
         },
         {
           "stage": "Stage 4",
-          "tip": "Finish your 3* then push levels for more Jazz value. Make sure to unlock Zac on 7 with Beach Pop + Juggernauts. Cap with Vi / 5 costs."
+          "tip": "Aim to have Kai'Sa 2 and Evelynn 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 15 K/DA + Akali."
         }
       ],
-      "title": "Lifeguard on Duty Renekton",
-      "updated": "2026-12-18 03:34:16.481Z",
-      "levelUpUnits": []
+      "title": "100% Chance of Slay",
+      "updated": "2026-12-19 03:32:03.438Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_Alune19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv10"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_DrMundo19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv10"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ]
     },
     {
       "altBuilds": [
@@ -7804,7 +8071,7 @@
       "compSlug": "set-19-hes-electric-kennen",
       "created": "2026-11-21 00:19:07.655Z",
       "difficulty": "EASY",
-      "displayIndex": 36,
+      "displayIndex": 35,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -7996,7 +8263,225 @@
         }
       ],
       "title": "He's Electric Kennen",
-      "updated": "2026-12-18 03:34:08.240Z",
+      "updated": "2026-12-18 21:03:21.546Z",
+      "levelUpUnits": []
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_Renekton19_HeroAugment",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Swordsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordSmith1",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SwordOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SoloPlate",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_MarksmanApprentice",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_RadiantRelic",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Renekton items > Tank items > Ashe items. Jax 3 is luxury so only chase if you have lots of resources / high rolling. Build true tank items (avoid Sunfire / Evenshroud if possible) because the longer your tank stalls, the more AD Renekton ramps.",
+      "carousel": [
+        {
+          "apiName": "DA_SteraksGage"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Crownguard"
+        },
+        {
+          "apiName": "DA_InfinityEdge"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-lifeguard-on-duty-renekton",
+      "created": "2026-11-23 02:17:14.009Z",
+      "difficulty": "EASY",
+      "displayIndex": 36,
+      "earlyComp": [
+        {
+          "apiName": "DA_Sett19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Taric19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ashe19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Renekton19",
+          "items": [
+            "DA_SteraksGage"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Ashe19",
+          "boardIndex": 21,
+          "items": [
+            "DA_LastWhisper",
+            "DA_RedBuff",
+            "DA_GuinsoosRageblade"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Jax19",
+          "boardIndex": 22,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Renekton19",
+          "boardIndex": 14,
+          "items": [
+            "DA_SteraksGage",
+            "DA_InfinityEdge",
+            "DA_HandOfJustice"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Bard19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Taric19",
+          "boardIndex": 8,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 3,
+          "items": [
+            "DA_Crownguard",
+            "DA_WarmogsArmor",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Vi19",
+          "boardIndex": 16,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 7,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "TFT19_Maracas",
+          "boardIndex": 15,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "xbzd7sl43v5xw35",
+      "isPublic": true,
+      "mainAugment": {
+        "apiName": "DA_Renekton19_HeroAugment",
+        "disabled": false
+      },
+      "mainChampion": {
+        "apiName": "DA_Renekton19",
+        "cost": 2
+      },
+      "maxCap": [
+        {
+          "apiName": "DA_Zac19",
+          "items": [],
+          "predecessors": [
+            "DA_Taric19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Lifeguard on Duty Renekton Reroll",
+      "metadata": {},
+      "overlayAugments": [],
+      "rank": "",
+      "set": 19,
+      "sticker": 10,
+      "style": "2-Cost Reroll",
+      "tier": "X",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "You can unlock Ashe on Stage 1 PvE. Slam items for Renekton and your tank and try to win streak if possible. "
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Level to 6 and roll for 2* Renekton with 3 Beach Pop + Frontman + Swiftstriker. Econ back up to 50g and slow roll for 3*."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Finish your 3* then push levels for more Jazz value. Make sure to unlock Zac on 7 with Beach Pop + Juggernauts. Cap with Vi / 5 costs."
+        }
+      ],
+      "title": "Lifeguard on Duty Renekton",
+      "updated": "2026-12-18 21:03:35.512Z",
       "levelUpUnits": []
     },
     {
@@ -8224,7 +8709,7 @@
         }
       ],
       "title": "Dancin N Prancin Lillia",
-      "updated": "2026-12-18 03:34:32.333Z",
+      "updated": "2026-12-18 21:03:31.230Z",
       "levelUpUnits": []
     },
     {
@@ -8422,7 +8907,7 @@
         }
       ],
       "title": "Axe Crescendo Olaf",
-      "updated": "2026-12-18 03:34:31.052Z",
+      "updated": "2026-12-18 21:03:35.672Z",
       "levelUpUnits": []
     },
     {
@@ -8652,7 +9137,7 @@
         }
       ],
       "title": "Punch Line Sett",
-      "updated": "2026-12-18 03:34:32.334Z",
+      "updated": "2026-12-18 21:03:28.476Z",
       "levelUpUnits": []
     },
     {
@@ -8884,7 +9369,7 @@
         }
       ],
       "title": "Bite Marks Elise",
-      "updated": "2026-12-18 03:34:17.763Z",
+      "updated": "2026-12-18 21:03:23.914Z",
       "levelUpUnits": []
     },
     {
@@ -8960,7 +9445,7 @@
       "compSlug": "set-19-tibbers-i-cant-see-the-stage-annie",
       "created": "2026-11-23 02:26:30.461Z",
       "difficulty": "EASY",
-      "displayIndex": 40,
+      "displayIndex": 41,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -9117,7 +9602,7 @@
         }
       ],
       "title": "Tibbers, I Can't See the Stage Annie",
-      "updated": "2026-12-17 16:41:26.633Z",
+      "updated": "2026-12-18 21:03:38.909Z",
       "levelUpUnits": []
     },
     {
@@ -9385,7 +9870,7 @@
         }
       ],
       "title": "PentaKayle",
-      "updated": "2026-12-17 16:41:26.630Z",
+      "updated": "2026-12-18 21:03:06.164Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -9410,19 +9895,20 @@
     {
       "altBuilds": [
         {
+          "apiName": "DA_Leona19",
+          "items": [
+            "DA_Frontman19_Emblem"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Aphelios19",
           "items": [
             "DA_Artifact_GoldCollector"
           ],
           "stars": 2,
           "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "items": [
-            "DA_Frontman19_Emblem"
-          ],
-          "stars": 2
         }
       ],
       "anomaliedChampions": [
@@ -9449,10 +9935,6 @@
           "disabled": false
         },
         {
-          "apiName": "DA_VerticalityI",
-          "disabled": false
-        },
-        {
           "apiName": "DA_Augment19_Heartsteel_BigSolo",
           "disabled": false
         },
@@ -9469,23 +9951,27 @@
           "disabled": false
         },
         {
-          "apiName": "DA_ZZRotAugment",
+          "apiName": "DA_SpreadingRoots",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheTraitTree",
           "disabled": false
         }
       ],
-      "augmentsTip": "Only Recommended with Hearthsteel Emblem. Bias Alune + Yone. Swap Yone Bias to Aphelios 2 lategame if you have items for him.",
+      "augmentsTip": "Bias Aphelios + Yone / Alune. End game you can drop down to 5 Heartsteel and cap with 5 costs (Rell, Mundo, Nunu are the most common). ",
       "carousel": [
         {
-          "apiName": "DA_InfinityEdge"
+          "apiName": "DA_GuinsoosRageblade"
         },
         {
           "apiName": "DA_GargoyleStoneplate"
         },
         {
-          "apiName": "DA_Component_SparringGloves"
+          "apiName": "DA_Component_BFSword"
         },
         {
-          "apiName": "DA_Component_BFSword"
+          "apiName": "DA_Component_SparringGloves"
         }
       ],
       "collectionId": "1oe5lvmronvq850",
@@ -9539,13 +10025,6 @@
           "trait": null
         },
         {
-          "apiName": "DA_Neeko19",
-          "boardIndex": 22,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
           "apiName": "DA_KSante19",
           "boardIndex": 20,
           "items": [],
@@ -9553,12 +10032,12 @@
           "trait": null
         },
         {
-          "apiName": "DA_Yone19",
-          "boardIndex": 26,
+          "apiName": "DA_Alune19",
+          "boardIndex": 25,
           "items": [
-            "DA_InfinityEdge",
-            "DA_HandOfJustice",
-            "DA_EdgeOfNight"
+            "DA_BlueBuff",
+            "DA_VoidStaff",
+            "DA_Morellonomicon"
           ],
           "stars": 1,
           "trait": null
@@ -9575,6 +10054,24 @@
           "trait": null
         },
         {
+          "apiName": "DA_Yone19",
+          "boardIndex": 26,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_HandOfJustice",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Nunu19",
+          "boardIndex": 22,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Aphelios19",
           "boardIndex": 27,
           "items": [
@@ -9584,31 +10081,13 @@
           ],
           "stars": 1,
           "trait": null
-        },
-        {
-          "apiName": "DA_DrMundo19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Alune19",
-          "boardIndex": 25,
-          "items": [
-            "DA_BlueBuff",
-            "DA_VoidStaff",
-            "DA_Morellonomicon"
-          ],
-          "stars": 1,
-          "trait": null
         }
       ],
       "id": "tm70nrm5i2stb2d",
       "isPublic": true,
       "mainChampion": {
-        "apiName": "DA_Yone19",
-        "cost": 4
+        "apiName": "DA_Aphelios19",
+        "cost": 5
       },
       "mainItem": {
         "apiName": "DA_Heartsteel19_Emblem"
@@ -9622,9 +10101,18 @@
           ],
           "stars": 2,
           "trait": null
+        },
+        {
+          "apiName": "DA_Shyvana19",
+          "items": [],
+          "predecessors": [
+            "DA_Nunu19"
+          ],
+          "stars": 2,
+          "trait": null
         }
       ],
-      "metaTitle": "Heartsteel Aphelios Alune",
+      "metaTitle": "Heartsteel Aphelios",
       "metadata": {},
       "overlayAugments": [
         {
@@ -9656,10 +10144,6 @@
           "disabled": false
         },
         {
-          "apiName": "DA_TheTraitTree",
-          "disabled": false
-        },
-        {
           "apiName": "DA_TheTraitTreePlus",
           "disabled": false
         },
@@ -9672,7 +10156,7 @@
           "disabled": false
         },
         {
-          "apiName": "DA_Omelas",
+          "apiName": "DA_VerticalityI",
           "disabled": false
         }
       ],
@@ -9692,15 +10176,14 @@
         },
         {
           "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. "
+          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. Aphelios 1 can carry if you have good enough frontline. Once stable, push levels to 9 for 5 costs."
         }
       ],
-      "title": "Heartsteel",
-      "updated": "2026-12-18 03:34:15.845Z",
+      "title": "Heartsteel Aphelios",
+      "updated": "2026-12-19 04:05:49.581Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
-          "boardIndex": 24,
           "items": [],
           "predecessors": [
             "TFT_Flex_Lv9"
@@ -9953,7 +10436,7 @@
         }
       ],
       "title": "Ashe Strikers",
-      "updated": "2026-12-17 16:41:26.625Z",
+      "updated": "2026-12-18 21:03:06.198Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -10218,7 +10701,7 @@
         }
       ],
       "title": "DIEGO",
-      "updated": "2026-12-18 03:33:51.909Z",
+      "updated": "2026-12-18 21:03:06.176Z",
       "levelUpUnits": [
         {
           "apiName": "DA_19_Ahri",
@@ -10480,7 +10963,7 @@
         }
       ],
       "title": "Trickshot Juggs",
-      "updated": "2026-12-17 16:41:26.625Z",
+      "updated": "2026-12-18 21:03:06.200Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -10727,7 +11210,7 @@
         }
       ],
       "title": "Goth Vladdies",
-      "updated": "2026-12-18 03:33:48.163Z",
+      "updated": "2026-12-18 21:03:06.174Z",
       "levelUpUnits": []
     },
     {
@@ -10946,7 +11429,7 @@
         }
       ],
       "title": "Swiftstriker Graves",
-      "updated": "2026-12-18 03:33:51.592Z",
+      "updated": "2026-12-18 21:03:06.188Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -11181,7 +11664,7 @@
         }
       ],
       "title": "Ahri Alune",
-      "updated": "2026-12-17 16:41:26.630Z",
+      "updated": "2026-12-18 21:03:06.201Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -11471,7 +11954,7 @@
         }
       ],
       "title": "Jazz Vayne",
-      "updated": "2026-12-18 03:33:48.140Z",
+      "updated": "2026-12-18 21:03:06.156Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Lucian19",
@@ -11755,7 +12238,7 @@
         }
       ],
       "title": "ReneGraves",
-      "updated": "2026-12-18 03:33:48.171Z",
+      "updated": "2026-12-18 21:03:06.188Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Qiyana19",
