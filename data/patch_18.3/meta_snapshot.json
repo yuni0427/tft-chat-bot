@@ -294,7 +294,7 @@
         }
       ],
       "title": "Renegade Reroll",
-      "updated": "2026-12-23 07:43:36.283Z",
+      "updated": "2026-12-23 15:24:52.600Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -572,7 +572,7 @@
       "set": 19,
       "sticker": 2,
       "style": "3-Cost Reroll",
-      "tier": "A",
+      "tier": "S",
       "tips": [
         {
           "stage": "Stage 2",
@@ -588,7 +588,7 @@
         }
       ],
       "title": "Draven Kai'Sa",
-      "updated": "2026-12-23 07:43:36.352Z",
+      "updated": "2026-12-24 12:11:26.577Z",
       "levelUpUnits": []
     },
     {
@@ -1414,7 +1414,7 @@
         }
       ],
       "title": "Vayne Graves",
-      "updated": "2026-12-23 07:43:36.617Z",
+      "updated": "2026-12-23 15:24:52.598Z",
       "levelUpUnits": [
         {
           "apiName": "DA_TwistedFate19",
@@ -2301,31 +2301,31 @@
           "disabled": false
         },
         {
-          "apiName": "DA_AdvancedLoanPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AdvancedLoan",
-          "disabled": false
-        },
-        {
           "apiName": "DA_Slammin",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BeltOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_18_FOURcing",
           "disabled": false
         }
       ],
-      "augmentsTip": "Bias Aphelios + K'Sante. Main tank K'sante over Leona but having 2 tanks is strong. Heartsteel emblem is nice, but not that good because we want the Ezreal crit bonus. Play Nunu on 9 or Mundo if you have Frontman emblem.",
+      "augmentsTip": "Bias Aphelios + K'Sante. Prioritize building only Aphelios items and 2 full set of tank items. Best emblem = Frontman emblem, NOT Heartsteel. Frontman emblem is very good on Mundo / tank. If you get Heartsteel emblem, drop Alune. ",
       "carousel": [
         {
           "apiName": "DA_GuinsoosRageblade"
-        },
-        {
-          "apiName": "DA_Component_BFSword"
         },
         {
           "apiName": "DA_Component_SparringGloves"
         },
         {
           "apiName": "DA_Component_GiantsBelt"
+        },
+        {
+          "apiName": "DA_Component_ChainVest"
         }
       ],
       "collectionId": "1oe5lvmronvq850",
@@ -2387,11 +2387,11 @@
         },
         {
           "apiName": "DA_KSante19",
-          "boardIndex": 4,
+          "boardIndex": 5,
           "items": [
-            "DA_WarmogsArmor",
             "DA_ProtectorsVow",
-            "DA_SpiritVisage"
+            "DA_Evenshroud",
+            "DA_SunfireCape"
           ],
           "stars": 1,
           "trait": null
@@ -2407,15 +2407,14 @@
           "apiName": "DA_Yone19",
           "boardIndex": 26,
           "items": [
-            "DA_Morellonomicon",
-            "DA_LastWhisper"
+            "DA_ThiefsGloves"
           ],
           "stars": 1,
           "trait": null
         },
         {
           "apiName": "DA_Leona19",
-          "boardIndex": 3,
+          "boardIndex": 4,
           "items": [
             "DA_SpiritVisage",
             "DA_Crownguard",
@@ -2442,19 +2441,8 @@
         "apiName": "DA_Aphelios19",
         "cost": 5
       },
-      "mainItem": {
-        "apiName": "DA_Heartsteel19_Emblem"
-      },
       "mainTrait": "",
-      "maxCap": [
-        {
-          "apiName": "DA_Shyvana19",
-          "items": [],
-          "predecessors": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
+      "maxCap": [],
       "metaTitle": "Heartsteel Aphelios",
       "metadata": {},
       "overlayAugments": [
@@ -2495,11 +2483,31 @@
           "disabled": false
         },
         {
+          "apiName": "DA_TwinGuardians",
+          "disabled": false
+        },
+        {
           "apiName": "DA_BranchingOutPlus",
           "disabled": false
         },
         {
           "apiName": "DA_VerticalityI",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AdvancedLoan",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AdvancedLoanPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CookingPot",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ZZRotAugment",
           "disabled": false
         }
       ],
@@ -2511,7 +2519,7 @@
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Try not to overgreed damage items because we want 2x tank item sets."
+          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Try not to overgreed carry items because we want 2 full tank item sets."
         },
         {
           "stage": "Stage 3",
@@ -2523,7 +2531,7 @@
         }
       ],
       "title": "Heartsteel Aphelios",
-      "updated": "2026-12-23 07:43:36.672Z",
+      "updated": "2026-12-23 15:31:06.830Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -3572,7 +3580,7 @@
         }
       ],
       "title": "Jazz Jhin",
-      "updated": "2026-12-23 07:43:36.669Z",
+      "updated": "2026-12-23 15:24:52.604Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -4139,6 +4147,301 @@
     {
       "altBuilds": [
         {
+          "apiName": "DA_Amumu19",
+          "items": [
+            "TFT_Emblem_CHANGEME"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Malzahar19",
+          "items": [
+            "DA_Artifact_EternalPact"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_StaffSmith1",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Staffsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_CookingPot",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_DeadlierCaps",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_WandOverflow",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ChaliceOfPowerAugment",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SoloPlate",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Malzahar provides free Shred so Void Staff / Ionic Spark is lower priority. Prodigy emblem is +1 tier in strength. True max cap of the board is Baron Nashor but many games you will end on Managers. You can tank Ekko 3 if Amumu is contested.",
+      "carousel": [
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_RabadonsDeathcap"
+        },
+        {
+          "apiName": "DA_JeweledGauntlet"
+        },
+        {
+          "apiName": "DA_Component_NeedlesslyLargeRod"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-malzahar-prodigy",
+      "created": "2026-11-18 23:39:25.602Z",
+      "difficulty": "MEDIUM",
+      "displayIndex": 15,
+      "earlyComp": [
+        {
+          "apiName": "DA_Kennen19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Neeko19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lillia19",
+          "items": [
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Malzahar19",
+          "items": [
+            "DA_RabadonsDeathcap",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Neeko19",
+          "boardIndex": 24,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Lux19",
+          "boardIndex": 25,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Braum19",
+          "boardIndex": 18,
+          "items": [],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ekko19",
+          "boardIndex": 17,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Amumu19",
+          "boardIndex": 3,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Malzahar19",
+          "boardIndex": 27,
+          "items": [
+            "DA_RabadonsDeathcap",
+            "DA_JeweledGauntlet",
+            "DA_StrikersFlail"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Alune19",
+          "boardIndex": 26,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_BlueBuff"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_DrMundo19",
+          "boardIndex": 16,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "y4ncjiiotx2gpcv",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Malzahar19",
+        "cost": 3
+      },
+      "mainItem": {
+        "apiName": "TFT_Emblem_CHANGEME"
+      },
+      "mainTrait": "",
+      "maxCap": [
+        {
+          "apiName": "DA_BaronNashor19",
+          "boardIndex": 11,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SteraksGage",
+            "DA_Bloodthirster"
+          ],
+          "predecessors": [
+            "DA_DrMundo19"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "items": [],
+          "predecessors": [
+            "DA_DrMundo19"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Leona19",
+          "items": [],
+          "predecessors": [
+            "DA_Lux19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Prodigy Malzahar Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_BacklineBlueprint",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_GlassCannon_Gold",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_LegionOfThrees",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Replication",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_GlassCannon_Silver",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBag",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers+",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 0,
+      "style": "3-Cost Reroll",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Ideally play around a Malzahar opener that can win streak. This composition is very Rod hungry so take Rod augments / carousels."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add more Prodigy and frontline as you go. Finish Malzahar items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Malazahar 2 and upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for Managers or Baron Nashor."
+        }
+      ],
+      "title": "Malzahar Prodigy",
+      "updated": "2026-12-23 15:24:52.665Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_Yuumi19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "altBuilds": [
+        {
           "apiName": "DA_Seraphine19_Indie",
           "items": [
             "DA_KDA19_Emblem"
@@ -4351,7 +4654,7 @@
       "set": 19,
       "sticker": 3,
       "style": "1-Cost Reroll",
-      "tier": "B",
+      "tier": "C",
       "tips": [
         {
           "stage": "Stage 2",
@@ -4367,7 +4670,7 @@
         }
       ],
       "title": "K/DA RE/ROLL",
-      "updated": "2026-12-23 07:43:36.677Z",
+      "updated": "2026-12-23 15:23:54.459Z",
       "levelUpUnits": [
         {
           "apiName": "DA_AkaliKDA19",
@@ -4377,301 +4680,6 @@
           ],
           "stars": 1,
           "trait": null
-        }
-      ]
-    },
-    {
-      "altBuilds": [
-        {
-          "apiName": "DA_Amumu19",
-          "items": [
-            "TFT_Emblem_CHANGEME"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Malzahar19",
-          "items": [
-            "DA_Artifact_EternalPact"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_StaffSmith1",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Staffsmith",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_CookingPot",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_DeadlierCaps",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_WandOverflow",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ChaliceOfPowerAugment",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SoloPlate",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlusPlus",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Malzahar provides free Shred so Void Staff / Ionic Spark is lower priority. Prodigy emblem is +1 tier in strength. True max cap of the board is Baron Nashor but many games you will end on Managers. You can tank Ekko 3 if Amumu is contested.",
-      "carousel": [
-        {
-          "apiName": "DA_GargoyleStoneplate"
-        },
-        {
-          "apiName": "DA_RabadonsDeathcap"
-        },
-        {
-          "apiName": "DA_JeweledGauntlet"
-        },
-        {
-          "apiName": "DA_Component_NeedlesslyLargeRod"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-malzahar-prodigy",
-      "created": "2026-11-18 23:39:25.602Z",
-      "difficulty": "MEDIUM",
-      "displayIndex": 16,
-      "earlyComp": [
-        {
-          "apiName": "DA_Kennen19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Neeko19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lillia19",
-          "items": [
-            "DA_GargoyleStoneplate"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Malzahar19",
-          "items": [
-            "DA_RabadonsDeathcap",
-            "DA_JeweledGauntlet"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Neeko19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lux19",
-          "boardIndex": 25,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Braum19",
-          "boardIndex": 18,
-          "items": [],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ekko19",
-          "boardIndex": 17,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Amumu19",
-          "boardIndex": 3,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Malzahar19",
-          "boardIndex": 27,
-          "items": [
-            "DA_RabadonsDeathcap",
-            "DA_JeweledGauntlet",
-            "DA_StrikersFlail"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Alune19",
-          "boardIndex": 26,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_BlueBuff"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_DrMundo19",
-          "boardIndex": 16,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "id": "y4ncjiiotx2gpcv",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Malzahar19",
-        "cost": 3
-      },
-      "mainItem": {
-        "apiName": "TFT_Emblem_CHANGEME"
-      },
-      "mainTrait": "",
-      "maxCap": [
-        {
-          "apiName": "DA_BaronNashor19",
-          "boardIndex": 11,
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SteraksGage",
-            "DA_Bloodthirster"
-          ],
-          "predecessors": [
-            "DA_DrMundo19"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "items": [],
-          "predecessors": [
-            "DA_DrMundo19"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Leona19",
-          "items": [],
-          "predecessors": [
-            "DA_Lux19"
-          ],
-          "stars": 2
-        }
-      ],
-      "metaTitle": "Prodigy Malzahar Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_BacklineBlueprint",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_GlassCannon_Gold",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_LegionOfThrees",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Replication",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_GlassCannon_Silver",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBag",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers+",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "3-Cost Reroll",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Ideally play around a Malzahar opener that can win streak. This composition is very Rod hungry so take Rod augments / carousels."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Add more Prodigy and frontline as you go. Finish Malzahar items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Aim to have Malazahar 2 and upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for Managers or Baron Nashor."
-        }
-      ],
-      "title": "Malzahar Prodigy",
-      "updated": "2026-12-23 07:43:36.713Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_Yuumi19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2
         }
       ]
     },
@@ -5310,17 +5318,17 @@
           "trait": null
         },
         {
+          "apiName": "DA_Zoe19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Ziggs19",
           "items": [
             "DA_GuinsoosRageblade",
             "DA_VoidStaff"
           ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Zoe19",
-          "items": [],
           "stars": 2,
           "trait": null
         },
@@ -5445,7 +5453,7 @@
         "apiName": "DA_Sona19",
         "cost": 7
       },
-      "mainTrait": "",
+      "mainTrait": "phylx2dj22279ic",
       "maxCap": [
         {
           "apiName": "DA_19_Ahri",
@@ -5489,7 +5497,7 @@
         }
       ],
       "title": "Sona Max Cap",
-      "updated": "2026-12-23 07:43:36.722Z",
+      "updated": "2026-12-23 21:21:43.074Z",
       "levelUpUnits": []
     },
     {
@@ -6037,7 +6045,7 @@
       "compSlug": "set-19-chordekaiser",
       "created": "2026-12-16 20:05:57.700Z",
       "difficulty": "HARD",
-      "displayIndex": 23,
+      "displayIndex": 22,
       "earlyComp": [
         {
           "apiName": "DA_Olaf19",
@@ -6168,7 +6176,7 @@
       "overlayAugments": [],
       "rank": "",
       "set": 19,
-      "sticker": 3,
+      "sticker": 1,
       "style": "4-Cost Fast 8",
       "tier": "C",
       "tips": [
@@ -6186,7 +6194,7 @@
         }
       ],
       "title": "Chordekaiser ",
-      "updated": "2026-12-23 07:43:36.625Z",
+      "updated": "2026-12-23 15:24:52.543Z",
       "levelUpUnits": []
     },
     {
@@ -6373,7 +6381,7 @@
         }
       ],
       "title": "Hyperpop Reroll",
-      "updated": "2026-12-23 07:43:36.729Z",
+      "updated": "2026-12-23 15:24:52.681Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -7715,7 +7723,7 @@
         }
       ],
       "title": "Rock Idol",
-      "updated": "2026-12-23 07:43:36.392Z",
+      "updated": "2026-12-23 15:24:52.703Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nunu19",
@@ -8214,7 +8222,7 @@
         }
       ],
       "title": "BEAST Gu Feng",
-      "updated": "2026-12-23 07:43:36.722Z",
+      "updated": "2026-12-23 15:24:52.696Z",
       "levelUpUnits": []
     },
     {
@@ -8472,23 +8480,23 @@
           "disabled": false
         },
         {
-          "apiName": "DA_ThatsThatEspresso",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SoloLeveling",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_KDA19_StarPower",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BackupBows",
-          "disabled": false
-        },
-        {
           "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ChampDeliveryPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Staffsmith",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_PortableForge",
           "disabled": false
         }
       ],
@@ -8648,7 +8656,20 @@
       ],
       "metaTitle": "Kai'Sa Evelynn 100% Chance of Slay",
       "metadata": {},
-      "overlayAugments": [],
+      "overlayAugments": [
+        {
+          "apiName": "DA_VerticalityI",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityIII",
+          "disabled": false
+        }
+      ],
       "rank": "",
       "set": 19,
       "sticker": 10,
@@ -8669,7 +8690,7 @@
         }
       ],
       "title": "100% Chance of Slay",
-      "updated": "2026-12-23 07:43:36.672Z",
+      "updated": "2026-12-24 01:05:56.993Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Alune19",
@@ -9176,7 +9197,7 @@
         }
       ],
       "title": "Lifeguard on Duty Renekton",
-      "updated": "2026-12-23 07:43:36.674Z",
+      "updated": "2026-12-23 15:24:52.675Z",
       "levelUpUnits": []
     },
     {
@@ -9604,7 +9625,7 @@
         }
       ],
       "title": "Axe Crescendo Olaf",
-      "updated": "2026-12-23 07:43:36.625Z",
+      "updated": "2026-12-23 15:24:52.701Z",
       "levelUpUnits": []
     },
     {
@@ -10068,7 +10089,7 @@
         }
       ],
       "title": "Bite Marks Elise",
-      "updated": "2026-12-23 07:43:36.676Z",
+      "updated": "2026-12-23 15:24:52.702Z",
       "levelUpUnits": []
     },
     {
@@ -10571,7 +10592,7 @@
         }
       ],
       "title": "PentaKayle",
-      "updated": "2026-12-23 07:43:36.346Z",
+      "updated": "2026-12-23 15:24:52.602Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -11109,7 +11130,7 @@
         }
       ],
       "title": "Trickshot Juggs",
-      "updated": "2026-12-23 07:43:36.595Z",
+      "updated": "2026-12-23 15:24:52.599Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
