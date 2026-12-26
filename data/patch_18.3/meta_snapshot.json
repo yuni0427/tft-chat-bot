@@ -2309,14 +2309,12 @@
           "trait": null
         },
         {
-          "apiName": "DA_Ashe19",
+          "apiName": "DA_Lulu19",
           "items": [
-            "DA_Artifact_GoldCollector",
-            "DA_Artifact_GamblersBlade",
-            "DA_Artifact_NavoriFlickerblade"
+            "DA_Artifact_Dawncore",
+            "DA_Artifact_EternalPact"
           ],
-          "stars": 2,
-          "trait": null
+          "stars": 2
         }
       ],
       "anomaliedChampions": [],
@@ -2360,7 +2358,7 @@
           "disabled": false
         }
       ],
-      "augmentsTip": "Play when you have Ziggs 2 opener with tank items because you want to prioritize Annie items. Ashe items are best with Crit and AD -- NOT rageblade / attack speed. Lulu takes all mana gain items because her buff = more Ashe DPS.",
+      "augmentsTip": "Prioritize Lulu > Annie > Ashe items. Best played when you have Ziggs 2 opener with Vest / Tear opener. Ashe items are best with Crit and AD -- NOT rageblade / attack speed. Lulu takes all mana gain items because her buff = more Ashe DPS.",
       "carousel": [
         {
           "apiName": "DA_GargoyleStoneplate"
@@ -2369,10 +2367,10 @@
           "apiName": "DA_SpearOfShojin"
         },
         {
-          "apiName": "DA_Component_TearOfTheGoddess"
+          "apiName": "DA_Component_ChainVest"
         },
         {
-          "apiName": "DA_Component_BFSword"
+          "apiName": "DA_Component_TearOfTheGoddess"
         }
       ],
       "collectionId": "1oe5lvmronvq850",
@@ -2390,23 +2388,24 @@
         },
         {
           "apiName": "DA_Lulu19",
-          "items": [],
+          "items": [
+            "DA_SpearOfShojin"
+          ],
           "stars": 2,
           "trait": null
         },
         {
           "apiName": "DA_Annie19",
           "items": [
-            "DA_GargoyleStoneplate"
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard"
           ],
           "stars": 2,
           "trait": null
         },
         {
           "apiName": "DA_Ashe19",
-          "items": [
-            "DA_LastWhisper"
-          ],
+          "items": [],
           "stars": 2,
           "trait": null
         }
@@ -2439,7 +2438,7 @@
           "items": [
             "DA_GargoyleStoneplate",
             "DA_Crownguard",
-            "DA_GargoyleStoneplate"
+            "DA_TitansResolve"
           ],
           "stars": 3,
           "trait": null
@@ -2477,7 +2476,7 @@
       "id": "mszjxty8z8hp4zx",
       "isPublic": true,
       "mainChampion": {
-        "apiName": "DA_Ashe19",
+        "apiName": "DA_Lulu19",
         "cost": 2
       },
       "mainTrait": "",
@@ -2490,7 +2489,7 @@
           "trait": null
         }
       ],
-      "metaTitle": "Lulu Ashe Reroll",
+      "metaTitle": "Lulu Annie Ashe Reroll",
       "metadata": {},
       "overlayAugments": [
         {
@@ -2521,8 +2520,8 @@
           "tip": "Finish your 3* units then push for more Juggernauts. Take an item augment so you can have 3x Ashe, 3x Annie, 3x Lulu items by end of stage."
         }
       ],
-      "title": "Ashe Lulu",
-      "updated": "2026-12-25 04:02:57.492Z",
+      "title": "Lulu Annie",
+      "updated": "2026-12-25 19:39:37.756Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yorick19",
