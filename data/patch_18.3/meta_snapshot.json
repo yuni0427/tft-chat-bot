@@ -7,20 +7,21 @@
         {
           "apiName": "DA_Qiyana19",
           "items": [
+            "DA_Artifact_GoldCollector",
+            "DA_Artifact_SilvermereDawn",
             "DA_KDA19_Emblem"
           ],
           "stars": 2,
           "trait": null
         },
         {
-          "apiName": "DA_Qiyana19",
+          "apiName": "DA_Evelynn19",
           "items": [
-            "DA_Artifact_GoldCollector",
-            "DA_Artifact_Fishbones",
-            "DA_Artifact_SilvermereDawn"
+            "DA_Artifact_Dawncore",
+            "DA_Artifact_Manazane",
+            "DA_Artifact_LichBane"
           ],
-          "stars": 2,
-          "trait": null
+          "stars": 2
         }
       ],
       "anomaliedChampions": [],
@@ -198,7 +199,7 @@
         "apiName": "DA_Qiyana19",
         "cost": 2
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_KSante19",
@@ -294,7 +295,7 @@
         }
       ],
       "title": "Renegade Reroll",
-      "updated": "2026-12-25 04:02:57.195Z",
+      "updated": "2026-12-27 05:41:13.886Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -506,7 +507,7 @@
       "mainItem": {
         "apiName": "DA_IllBeats19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Gnar19",
@@ -588,7 +589,7 @@
         }
       ],
       "title": "Draven Kai'Sa",
-      "updated": "2026-12-25 04:02:57.214Z",
+      "updated": "2026-12-27 04:13:18.129Z",
       "levelUpUnits": []
     },
     {
@@ -776,7 +777,7 @@
       "mainItem": {
         "apiName": "DA_Bodyguard19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Tibbers19",
@@ -855,7 +856,7 @@
         }
       ],
       "title": "JAXDD",
-      "updated": "2026-12-25 04:02:57.214Z",
+      "updated": "2026-12-27 04:13:18.210Z",
       "levelUpUnits": []
     },
     {
@@ -863,10 +864,20 @@
         {
           "apiName": "DA_Kayle19",
           "items": [
-            "DA_Artifact_StatikkShiv"
+            "DA_Artifact_StatikkShiv",
+            "DA_Artifact_NavoriFlickerblade"
           ],
           "stars": 2,
           "trait": null
+        },
+        {
+          "apiName": "DA_Locke19",
+          "items": [
+            "DA_Artifact_LichBane",
+            "DA_Artifact_SeekersArmguard",
+            "DA_Artifact_ZhonyasParadox"
+          ],
+          "stars": 2
         }
       ],
       "anomaliedChampions": [],
@@ -1044,7 +1055,7 @@
         "apiName": "DA_Kayle19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Ziggs19",
@@ -1124,7 +1135,7 @@
         }
       ],
       "title": "Swiftstriker Kayle",
-      "updated": "2026-12-25 04:02:57.218Z",
+      "updated": "2026-12-27 05:42:15.845Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1359,7 +1370,7 @@
         "apiName": "DA_Aurora19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Elise19",
@@ -1475,7 +1486,7 @@
         }
       ],
       "title": "Backstage Access",
-      "updated": "2026-12-25 04:02:57.218Z",
+      "updated": "2026-12-27 04:13:18.290Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1691,7 +1702,7 @@
         "apiName": "DA_Vayne19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Braum19",
@@ -1742,7 +1753,7 @@
         }
       ],
       "title": "Vayne Graves",
-      "updated": "2026-12-25 04:02:57.222Z",
+      "updated": "2026-12-27 04:13:18.274Z",
       "levelUpUnits": [
         {
           "apiName": "DA_TwistedFate19",
@@ -1925,7 +1936,7 @@
         "apiName": "DA_19_Ahri",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_DrMundo19",
@@ -1960,7 +1971,7 @@
         }
       ],
       "title": "Ahri Yuumi",
-      "updated": "2026-12-25 04:02:57.305Z",
+      "updated": "2026-12-27 04:13:18.591Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -2186,7 +2197,7 @@
         "apiName": "DA_Aphelios19",
         "cost": 5
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "Heartsteel Aphelios",
       "metadata": {},
@@ -2276,7 +2287,7 @@
         }
       ],
       "title": "Heartsteel Aphelios",
-      "updated": "2026-12-25 04:02:57.475Z",
+      "updated": "2026-12-27 04:13:18.280Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -2303,7 +2314,8 @@
         {
           "apiName": "DA_Ashe19",
           "items": [
-            "DA_Choreographer19_Emblem"
+            "DA_Choreographer19_Emblem",
+            "DA_Artifact_TitanicHydra"
           ],
           "stars": 2,
           "trait": null
@@ -2314,7 +2326,8 @@
             "DA_Artifact_Dawncore",
             "DA_Artifact_EternalPact"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "anomaliedChampions": [],
@@ -2387,6 +2400,12 @@
           "trait": null
         },
         {
+          "apiName": "DA_Ashe19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
           "apiName": "DA_Lulu19",
           "items": [
             "DA_SpearOfShojin"
@@ -2400,12 +2419,6 @@
             "DA_GargoyleStoneplate",
             "DA_Crownguard"
           ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ashe19",
-          "items": [],
           "stars": 2,
           "trait": null
         }
@@ -2479,7 +2492,7 @@
         "apiName": "DA_Lulu19",
         "cost": 2
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Braum19",
@@ -2521,7 +2534,7 @@
         }
       ],
       "title": "Lulu Annie",
-      "updated": "2026-12-25 19:39:37.756Z",
+      "updated": "2026-12-27 04:13:18.244Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yorick19",
@@ -2551,6 +2564,297 @@
           "trait": null
         }
       ]
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_IonicSpark19_LightUpTheSky",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_BuriedTreasuresIII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SpreadingRootsPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SpiritOfRedemption",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_IonicSpark19_OurHeartsAligned",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_IonicSparkCrown",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Use 7 Ionic Spark as a resource generator and cheap stats to get to level 9 -> Transition to 5 Ionic Spark + 5 cost value. Annie, Elise, Aurora, and Tibbers are the flexible slots. Annie provides free anti-heal, but its not very reliable late game.",
+      "carousel": [
+        {
+          "apiName": "DA_GuinsoosRageblade"
+        },
+        {
+          "apiName": "DA_Component_BFSword"
+        },
+        {
+          "apiName": "DA_Component_SparringGloves"
+        },
+        {
+          "apiName": "DA_Component_GiantsBelt"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-ionic-spark",
+      "created": "2026-11-18 23:49:51.521Z",
+      "difficulty": "MEDIUM",
+      "displayIndex": 9,
+      "earlyComp": [
+        {
+          "apiName": "DA_Sett19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Elise19",
+          "items": [
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yunara19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Annie19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Jinx19",
+          "boardIndex": 21,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_LastWhisper",
+            "DA_InfinityEdge"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_MissFortune19",
+          "boardIndex": 23,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Shyvana19",
+          "boardIndex": 3,
+          "items": [
+            "DA_SpiritVisage",
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Gwen19",
+          "boardIndex": 17,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_JeweledGauntlet",
+            "DA_HandOfJustice"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 10,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Aurora19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Annie19",
+          "boardIndex": 18,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Elise19",
+          "boardIndex": 16,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Tibbers19",
+          "boardIndex": 9,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        }
+      ],
+      "id": "7zacdjrgxccemhg",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Gwen19",
+        "cost": 5
+      },
+      "mainItem": {
+        "apiName": "DA_IonicSpark19_Emblem"
+      },
+      "mainTrait": null,
+      "maxCap": [
+        {
+          "apiName": "DA_Rell19",
+          "items": [],
+          "predecessors": [
+            "DA_Annie19"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Nunu19",
+          "items": [],
+          "predecessors": [
+            "DA_Elise19"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Vi19",
+          "items": [],
+          "predecessors": [
+            "DA_Aurora19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Ionic Spark Jinx Gwen",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_19_IonicSparkPrismaticTour",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_IonicSparkPrismaticTourPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SpeedyDoubleKill",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityI",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_VerticalityIII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_GroupHugI",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_GroupHugII",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_AllThatShimmers+",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheDrop",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheDropGold",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SpreadingRoots",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheTraitTree",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_TheTraitTreePlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_IonicSparkCirclet",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 2,
+      "style": "4-Cost Fast 8",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with upgraded Ionic Spark and slam items on Yunara for Jinx.  If you have Rageblade, prioritize 2 Frontman on 4 -> 2 Swiftstriker on 5."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "If you are far ahead, you can level to 7 early to unlock Jinx. You can also go for 7 Ionic Spark on level 7 to get consumables."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and look for Jinx 2 and Shyvana 2. Aurora holds items until you unlock Gwen. Once 9, drop down to 5 Ionic Spark for 5 cost value."
+        }
+      ],
+      "title": "Ionic Spark",
+      "updated": "2026-12-27 04:13:18.211Z",
+      "levelUpUnits": []
     },
     {
       "altBuilds": [],
@@ -2615,7 +2919,7 @@
       "compSlug": "set-19-ionic-spazz",
       "created": "2026-11-26 01:05:15.948Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 9,
+      "displayIndex": 10,
       "earlyComp": [
         {
           "apiName": "DA_Taric19",
@@ -2737,7 +3041,7 @@
       "mainItem": {
         "apiName": "DA_Jazz19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Alistar19",
@@ -2813,298 +3117,7 @@
         }
       ],
       "title": "Jazz Jinx Yuumi",
-      "updated": "2026-12-25 04:02:57.507Z",
-      "levelUpUnits": []
-    },
-    {
-      "altBuilds": [],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_IonicSpark19_LightUpTheSky",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_BuriedTreasuresIII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SpreadingRootsPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SpiritOfRedemption",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_IonicSpark19_OurHeartsAligned",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_IonicSparkCrown",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Use 7 Ionic Spark as a resource generator and cheap stats to get to level 9 -> Transition to 5 Ionic Spark + 5 cost value. Annie, Elise, Aurora, and Tibbers are the flexible slots. Annie provides free anti-heal, but its not very reliable late game.",
-      "carousel": [
-        {
-          "apiName": "DA_GuinsoosRageblade"
-        },
-        {
-          "apiName": "DA_Component_BFSword"
-        },
-        {
-          "apiName": "DA_Component_SparringGloves"
-        },
-        {
-          "apiName": "DA_Component_GiantsBelt"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-ionic-spark",
-      "created": "2026-11-18 23:49:51.521Z",
-      "difficulty": "MEDIUM",
-      "displayIndex": 10,
-      "earlyComp": [
-        {
-          "apiName": "DA_Sett19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Elise19",
-          "items": [
-            "DA_GargoyleStoneplate"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yunara19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_InfinityEdge"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Annie19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Jinx19",
-          "boardIndex": 21,
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_LastWhisper",
-            "DA_InfinityEdge"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_MissFortune19",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Shyvana19",
-          "boardIndex": 3,
-          "items": [
-            "DA_SpiritVisage",
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Gwen19",
-          "boardIndex": 17,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_JeweledGauntlet",
-            "DA_HandOfJustice"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 10,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Aurora19",
-          "boardIndex": 27,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Annie19",
-          "boardIndex": 18,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Elise19",
-          "boardIndex": 16,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Tibbers19",
-          "boardIndex": 9,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        }
-      ],
-      "id": "7zacdjrgxccemhg",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Gwen19",
-        "cost": 5
-      },
-      "mainItem": {
-        "apiName": "DA_IonicSpark19_Emblem"
-      },
-      "mainTrait": "",
-      "maxCap": [
-        {
-          "apiName": "DA_Rell19",
-          "items": [],
-          "predecessors": [
-            "DA_Annie19"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Nunu19",
-          "items": [],
-          "predecessors": [
-            "DA_Elise19"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Vi19",
-          "items": [],
-          "predecessors": [
-            "DA_Aurora19"
-          ],
-          "stars": 2
-        }
-      ],
-      "metaTitle": "Ionic Spark Jinx Gwen",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_19_IonicSparkPrismaticTour",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_IonicSparkPrismaticTourPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SpeedyDoubleKill",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityI",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_VerticalityIII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_GroupHugI",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_GroupHugII",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_AllThatShimmers+",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_TheDrop",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_TheDropGold",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SpreadingRoots",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_TheTraitTree",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_TheTraitTreePlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_IonicSparkCirclet",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 2,
-      "style": "4-Cost Fast 8",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with upgraded Ionic Spark and slam items on Yunara for Jinx.  If you have Rageblade, prioritize 2 Frontman on 4 -> 2 Swiftstriker on 5."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "If you are far ahead, you can level to 7 early to unlock Jinx. You can also go for 7 Ionic Spark on level 7 to get consumables."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and look for Jinx 2 and Shyvana 2. Aurora holds items until you unlock Gwen. Once 9, drop down to 5 Ionic Spark for 5 cost value."
-        }
-      ],
-      "title": "Ionic Spark",
-      "updated": "2026-12-25 04:02:57.295Z",
+      "updated": "2026-12-27 04:13:18.265Z",
       "levelUpUnits": []
     },
     {
@@ -3296,7 +3309,7 @@
         "apiName": "DA_Xayah19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Jinx19",
@@ -3367,7 +3380,7 @@
         }
       ],
       "title": "Xayah Flex",
-      "updated": "2026-12-25 04:02:57.515Z",
+      "updated": "2026-12-27 04:13:18.464Z",
       "levelUpUnits": []
     },
     {
@@ -3492,20 +3505,6 @@
           "trait": null
         },
         {
-          "apiName": "DA_Galio19",
-          "boardIndex": 18,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 15,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
           "apiName": "DA_Mel19",
           "boardIndex": 21,
           "items": [],
@@ -3539,8 +3538,23 @@
           "boardIndex": 17,
           "items": [
             "DA_BlueBuff",
-            "DA_Morellonomicon"
+            "DA_Morellonomicon",
+            "DA_VoidStaff"
           ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 10,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 15,
+          "items": [],
           "stars": 1,
           "trait": null
         }
@@ -3554,7 +3568,7 @@
       "mainItem": {
         "apiName": "DA_Virtuosos19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "Classical Jazz Jhin",
       "metadata": {},
@@ -3579,7 +3593,7 @@
         }
       ],
       "title": "Jazz Jhin",
-      "updated": "2026-12-25 04:02:57.455Z",
+      "updated": "2026-12-27 04:28:46.566Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -3791,7 +3805,7 @@
         "apiName": "DA_Zeri19",
         "cost": 5
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Gragas19",
@@ -3841,7 +3855,7 @@
         }
       ],
       "title": "Goth Baddie",
-      "updated": "2026-12-25 04:02:57.518Z",
+      "updated": "2026-12-27 04:13:18.282Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -4075,7 +4089,7 @@
       "mainItem": {
         "apiName": "DA_Oceansong19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Lucian19",
@@ -4140,7 +4154,7 @@
         }
       ],
       "title": "Beach Beats",
-      "updated": "2026-12-25 04:02:57.530Z",
+      "updated": "2026-12-27 04:13:18.591Z",
       "levelUpUnits": []
     },
     {
@@ -4148,7 +4162,8 @@
         {
           "apiName": "DA_Amumu19",
           "items": [
-            "TFT_Emblem_CHANGEME"
+            "TFT_Emblem_CHANGEME",
+            "DA_Artifact_HorizonFocus"
           ],
           "stars": 2,
           "trait": null
@@ -4271,17 +4286,17 @@
           "trait": null
         },
         {
-          "apiName": "DA_Braum19",
-          "boardIndex": 18,
-          "items": [],
-          "stars": 3,
-          "trait": null
-        },
-        {
           "apiName": "DA_Ekko19",
           "boardIndex": 17,
           "items": [],
           "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Braum19",
+          "boardIndex": 18,
+          "items": [],
+          "stars": 3,
           "trait": null
         },
         {
@@ -4333,8 +4348,26 @@
       "mainItem": {
         "apiName": "TFT_Emblem_CHANGEME"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
+        {
+          "apiName": "DA_Leona19",
+          "items": [],
+          "predecessors": [
+            "DA_DrMundo19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
+          "items": [],
+          "predecessors": [
+            "DA_Lux19"
+          ],
+          "stars": 2,
+          "trait": null
+        },
         {
           "apiName": "DA_BaronNashor19",
           "boardIndex": 11,
@@ -4348,22 +4381,6 @@
           ],
           "stars": 1,
           "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "items": [],
-          "predecessors": [
-            "DA_DrMundo19"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Leona19",
-          "items": [],
-          "predecessors": [
-            "DA_Lux19"
-          ],
-          "stars": 2
         }
       ],
       "metaTitle": "Prodigy Malzahar Reroll",
@@ -4426,7 +4443,7 @@
         }
       ],
       "title": "Malzahar Prodigy",
-      "updated": "2026-12-25 04:02:57.509Z",
+      "updated": "2026-12-27 05:43:48.982Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yuumi19",
@@ -4434,7 +4451,8 @@
           "predecessors": [
             "TFT_Flex_Lv9"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ]
     },
@@ -4449,6 +4467,13 @@
           ],
           "stars": 2,
           "trait": null
+        },
+        {
+          "apiName": "DA_Amumu19",
+          "items": [
+            "DA_Artifact_HorizonFocus"
+          ],
+          "stars": 2
         }
       ],
       "anomaliedChampions": [],
@@ -4623,7 +4648,7 @@
         "apiName": "DA_Senna19",
         "cost": 3
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Qiyana19",
@@ -4676,7 +4701,7 @@
         }
       ],
       "title": "Sad Senna",
-      "updated": "2026-12-25 04:02:57.517Z",
+      "updated": "2026-12-27 05:43:29.025Z",
       "levelUpUnits": [
         {
           "apiName": "DA_KSante19",
@@ -4888,7 +4913,7 @@
         "apiName": "DA_Viego19",
         "cost": 3
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Nidalee19",
@@ -4966,7 +4991,7 @@
         }
       ],
       "title": "Slayer Viego",
-      "updated": "2026-12-25 04:02:57.518Z",
+      "updated": "2026-12-27 04:13:18.590Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -5192,14 +5217,14 @@
         },
         {
           "apiName": "DA_Sona19",
+          "assignedTrait": "DA_KDA19",
           "boardIndex": 27,
           "items": [
             "DA_BlueBuff",
             "DA_AdaptiveHelm",
             "DA_GuinsoosRageblade"
           ],
-          "stars": 2,
-          "trait": null
+          "stars": 2
         }
       ],
       "id": "6g8topdnk9jc8qv",
@@ -5208,7 +5233,9 @@
         "apiName": "DA_Sona19",
         "cost": 7
       },
-      "mainTrait": "phylx2dj22279ic",
+      "mainTrait": {
+        "apiName": "DA_Collab19"
+      },
       "maxCap": [
         {
           "apiName": "DA_19_Ahri",
@@ -5252,7 +5279,7 @@
         }
       ],
       "title": "Sona Max Cap",
-      "updated": "2026-12-25 04:02:57.515Z",
+      "updated": "2026-12-27 04:13:18.525Z",
       "levelUpUnits": []
     },
     {
@@ -5418,7 +5445,7 @@
         "apiName": "DA_Bard19",
         "cost": 3
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Vi19",
@@ -5457,7 +5484,7 @@
         }
       ],
       "title": "Sad Sax",
-      "updated": "2026-12-25 04:02:57.515Z",
+      "updated": "2026-12-27 04:13:18.621Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -5658,7 +5685,7 @@
       "mainItem": {
         "apiName": "DA_KDA19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "K/DA Reroll",
       "metadata": {},
@@ -5708,7 +5735,7 @@
         }
       ],
       "title": "K/DA RE/ROLL",
-      "updated": "2026-12-25 04:02:57.307Z",
+      "updated": "2026-12-27 04:13:18.574Z",
       "levelUpUnits": [
         {
           "apiName": "DA_AkaliKDA19",
@@ -5907,7 +5934,7 @@
         "apiName": "DA_Yuumi19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Mel19",
@@ -5968,7 +5995,7 @@
         }
       ],
       "title": "AP Juggs",
-      "updated": "2026-12-25 04:02:57.302Z",
+      "updated": "2026-12-27 04:13:18.593Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Vladimir19",
@@ -6151,7 +6178,7 @@
         "apiName": "DA_Mordekaiser19",
         "cost": 5
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Rakan19",
@@ -6193,7 +6220,7 @@
         }
       ],
       "title": "Chordekaiser ",
-      "updated": "2026-12-25 04:02:57.302Z",
+      "updated": "2026-12-27 04:13:18.469Z",
       "levelUpUnits": []
     },
     {
@@ -6355,7 +6382,7 @@
         "apiName": "DA_Ziggs19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "Hyperpop Ziggs Reroll",
       "metadata": {},
@@ -6380,7 +6407,7 @@
         }
       ],
       "title": "Hyperpop Reroll",
-      "updated": "2026-12-25 04:02:57.424Z",
+      "updated": "2026-12-27 04:13:18.590Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -6579,7 +6606,7 @@
       "mainItem": {
         "apiName": "DA_TrueDamage19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "True Damage Akali Yasuo",
       "metadata": {},
@@ -6621,7 +6648,7 @@
         }
       ],
       "title": "True Damage Cashout",
-      "updated": "2026-12-25 04:02:57.309Z",
+      "updated": "2026-12-27 04:13:18.580Z",
       "levelUpUnits": []
     },
     {
@@ -6808,7 +6835,7 @@
         "apiName": "DA_Ezreal19",
         "cost": 2
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Neeko19",
@@ -6866,7 +6893,7 @@
         }
       ],
       "title": "Encore Ezreal",
-      "updated": "2026-12-25 04:02:57.467Z",
+      "updated": "2026-12-27 04:13:18.486Z",
       "levelUpUnits": [
         {
           "apiName": "DA_MissFortune19",
@@ -7075,7 +7102,7 @@
       "mainItem": {
         "apiName": "DA_KDA19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "K/DA Ahri Akali Kai'sa",
       "metadata": {},
@@ -7149,7 +7176,7 @@
         }
       ],
       "title": "FIRE/STARTER",
-      "updated": "2026-12-25 04:02:57.488Z",
+      "updated": "2026-12-27 04:13:18.617Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -7381,7 +7408,7 @@
         "apiName": "DA_Kayn19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Shyvana19",
@@ -7438,7 +7465,7 @@
         }
       ],
       "title": "Kaynarina",
-      "updated": "2026-12-25 04:02:57.503Z",
+      "updated": "2026-12-27 04:13:18.582Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Aphelios19",
@@ -7650,7 +7677,7 @@
       "mainItem": {
         "apiName": "DA_DemonVision19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Gnar19",
@@ -7722,7 +7749,7 @@
         }
       ],
       "title": "Rock Idol",
-      "updated": "2026-12-25 04:02:57.501Z",
+      "updated": "2026-12-27 04:13:18.572Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nunu19",
@@ -7914,7 +7941,7 @@
         "apiName": "DA_Karthus19",
         "cost": 2
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Mel19",
@@ -7963,7 +7990,7 @@
         }
       ],
       "title": "Karthus Juggs",
-      "updated": "2026-12-25 04:02:57.512Z",
+      "updated": "2026-12-27 04:13:18.586Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Graves19",
@@ -8038,7 +8065,7 @@
       "compSlug": "set-19-gu-feng",
       "created": "2026-11-18 23:54:24.936Z",
       "difficulty": "HARD",
-      "displayIndex": 33,
+      "displayIndex": 34,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -8157,7 +8184,7 @@
       "mainItem": {
         "apiName": "DA_Heavenscale19_DangerousItem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Malzahar19",
@@ -8221,7 +8248,7 @@
         }
       ],
       "title": "BEAST Gu Feng",
-      "updated": "2026-12-25 04:02:57.505Z",
+      "updated": "2026-12-27 04:13:18.588Z",
       "levelUpUnits": []
     },
     {
@@ -8231,7 +8258,8 @@
           "items": [
             "DA_Artifact_GoldCollector"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "anomaliedChampions": [],
@@ -8295,80 +8323,56 @@
       "compSlug": "set-19-dig-on-this-jazz",
       "created": "2026-12-18 03:32:06.838Z",
       "difficulty": "MEDIUM",
-      "displayIndex": 34,
+      "displayIndex": 35,
       "earlyComp": [
         {
           "apiName": "DA_Ziggs19",
           "items": [],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Kobuko19",
           "items": [
             "DA_GargoyleStoneplate"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Lucian19",
           "items": [
             "DA_SpearOfShojin"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Galio19",
           "items": [],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "finalComp": [
         {
-          "apiName": "DA_Ziggs19",
-          "boardIndex": 25,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Ezreal19",
-          "boardIndex": 23,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Tristana19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Lucian19",
+          "apiName": "DA_Bard19",
           "boardIndex": 21,
           "items": [
+            "DA_JeweledGauntlet",
             "DA_SpearOfShojin",
-            "DA_LastWhisper",
-            "DA_InfinityEdge"
+            "DA_VoidStaff"
           ],
           "stars": 3,
           "trait": null
         },
         {
-          "apiName": "DA_Swain19",
-          "boardIndex": 9,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Bard19",
+          "apiName": "DA_Lucian19",
           "boardIndex": 22,
           "items": [
-            "DA_JeweledGauntlet",
             "DA_SpearOfShojin",
-            "DA_Morellonomicon"
+            "DA_LastWhisper",
+            "DA_InfinityEdge"
           ],
           "stars": 3,
           "trait": null
@@ -8383,6 +8387,36 @@
           ],
           "stars": 3,
           "trait": null
+        },
+        {
+          "apiName": "DA_Swain19",
+          "boardIndex": 10,
+          "items": [
+            "DA_SunfireCape"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ziggs19",
+          "boardIndex": 27,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Tristana19",
+          "boardIndex": 26,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "boardIndex": 24,
+          "items": [],
+          "stars": 2,
+          "trait": null
         }
       ],
       "id": "3ft1k716d0surzq",
@@ -8395,7 +8429,7 @@
         "apiName": "DA_Galio19",
         "cost": 3
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_MissFortune19",
@@ -8403,7 +8437,8 @@
           "predecessors": [
             "DA_Tristana19"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "metaTitle": "Dig on This Jazz Reroll",
@@ -8434,7 +8469,7 @@
         }
       ],
       "title": "Dig On This Jazz",
-      "updated": "2026-12-25 04:02:57.530Z",
+      "updated": "2026-12-27 04:13:18.552Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Smeech19",
@@ -8442,7 +8477,8 @@
           "predecessors": [
             "TFT_Flex_Lv9"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ]
     },
@@ -8519,7 +8555,7 @@
       "compSlug": "set-19-kda-eve-kaisa",
       "created": "2026-11-22 15:53:14.364Z",
       "difficulty": "EASY",
-      "displayIndex": 35,
+      "displayIndex": 36,
       "earlyComp": [
         {
           "apiName": "DA_Lillia19",
@@ -8641,7 +8677,7 @@
         "apiName": "DA_Kaisa19",
         "cost": 3
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_TwistedFate19",
@@ -8689,7 +8725,7 @@
         }
       ],
       "title": "100% Chance of Slay",
-      "updated": "2026-12-25 04:02:57.523Z",
+      "updated": "2026-12-27 04:13:18.550Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Alune19",
@@ -8784,7 +8820,7 @@
       "compSlug": "set-19-hes-electric-kennen",
       "created": "2026-11-21 00:19:07.655Z",
       "difficulty": "EASY",
-      "displayIndex": 36,
+      "displayIndex": 37,
       "earlyComp": [
         {
           "apiName": "DA_Kennen19",
@@ -8890,7 +8926,7 @@
         "apiName": "DA_Kennen19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Vi19",
@@ -8977,7 +9013,7 @@
         }
       ],
       "title": "He's Electric Kennen",
-      "updated": "2026-12-25 04:02:57.441Z",
+      "updated": "2026-12-27 04:13:18.528Z",
       "levelUpUnits": []
     },
     {
@@ -9043,7 +9079,7 @@
       "compSlug": "set-19-lifeguard-on-duty-renekton",
       "created": "2026-11-23 02:17:14.009Z",
       "difficulty": "EASY",
-      "displayIndex": 37,
+      "displayIndex": 38,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -9162,7 +9198,7 @@
         "apiName": "DA_Renekton19",
         "cost": 2
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Zac19",
@@ -9196,7 +9232,7 @@
         }
       ],
       "title": "Lifeguard on Duty Renekton",
-      "updated": "2026-12-25 04:02:57.302Z",
+      "updated": "2026-12-27 04:13:18.590Z",
       "levelUpUnits": []
     },
     {
@@ -9262,7 +9298,7 @@
       "compSlug": "set-19-dancin-n-prancin-lillia",
       "created": "2026-11-21 00:37:43.159Z",
       "difficulty": "EASY",
-      "displayIndex": 38,
+      "displayIndex": 39,
       "earlyComp": [
         {
           "apiName": "DA_Lillia19",
@@ -9372,7 +9408,7 @@
         "apiName": "DA_Lillia19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_AkaliKDA19",
@@ -9425,7 +9461,7 @@
         }
       ],
       "title": "Dancin N Prancin Lillia",
-      "updated": "2026-12-25 04:02:57.514Z",
+      "updated": "2026-12-27 04:13:18.560Z",
       "levelUpUnits": []
     },
     {
@@ -9491,7 +9527,7 @@
       "compSlug": "set-19-axe-crescendo-olaf",
       "created": "2026-11-21 00:24:55.973Z",
       "difficulty": "EASY",
-      "displayIndex": 39,
+      "displayIndex": 40,
       "earlyComp": [
         {
           "apiName": "DA_Gnar19",
@@ -9587,7 +9623,7 @@
         "apiName": "DA_Olaf19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Graves19",
@@ -9624,7 +9660,7 @@
         }
       ],
       "title": "Axe Crescendo Olaf",
-      "updated": "2026-12-25 04:02:57.493Z",
+      "updated": "2026-12-27 04:13:18.580Z",
       "levelUpUnits": []
     },
     {
@@ -9707,7 +9743,7 @@
       "compSlug": "set-19-punch-line-sett",
       "created": "2026-11-21 00:35:27.284Z",
       "difficulty": "EASY",
-      "displayIndex": 40,
+      "displayIndex": 41,
       "earlyComp": [
         {
           "apiName": "DA_Kayn19",
@@ -9813,7 +9849,7 @@
         "apiName": "DA_Sett19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_DrMundo19",
@@ -9855,7 +9891,7 @@
         }
       ],
       "title": "Punch Line Sett",
-      "updated": "2026-12-25 04:02:57.312Z",
+      "updated": "2026-12-27 04:13:18.461Z",
       "levelUpUnits": []
     },
     {
@@ -9921,7 +9957,7 @@
       "compSlug": "set-19-bite-marks-elise",
       "created": "2026-11-21 00:32:05.193Z",
       "difficulty": "EASY",
-      "displayIndex": 41,
+      "displayIndex": 42,
       "earlyComp": [
         {
           "apiName": "DA_Sett19",
@@ -10037,7 +10073,7 @@
         "apiName": "DA_Elise19",
         "cost": 1
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Nunu19",
@@ -10088,7 +10124,7 @@
         }
       ],
       "title": "Bite Marks Elise",
-      "updated": "2026-12-25 04:02:57.472Z",
+      "updated": "2026-12-27 04:13:18.485Z",
       "levelUpUnits": []
     },
     {
@@ -10164,7 +10200,7 @@
       "compSlug": "set-19-tibbers-i-cant-see-the-stage-annie",
       "created": "2026-11-23 02:26:30.461Z",
       "difficulty": "EASY",
-      "displayIndex": 42,
+      "displayIndex": 43,
       "earlyComp": [
         {
           "apiName": "DA_Elise19",
@@ -10276,7 +10312,7 @@
         "apiName": "DA_Annie19",
         "cost": 2
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Ekko19",
@@ -10322,7 +10358,7 @@
         }
       ],
       "title": "Tibbers, I Can't See the Stage Annie",
-      "updated": "2026-12-25 04:02:57.505Z",
+      "updated": "2026-12-27 04:13:18.586Z",
       "levelUpUnits": []
     },
     {
@@ -10507,7 +10543,7 @@
       "mainItem": {
         "apiName": "DA_Pentakill19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Zeri19",
@@ -10591,7 +10627,7 @@
         }
       ],
       "title": "PentaKayle",
-      "updated": "2026-12-25 04:02:57.220Z",
+      "updated": "2026-12-27 04:13:18.210Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -10805,7 +10841,7 @@
       "mainItem": {
         "apiName": "DA_IllBeats19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_19_Ahri",
@@ -10866,7 +10902,7 @@
         }
       ],
       "title": "DIEGO",
-      "updated": "2026-12-25 04:02:57.218Z",
+      "updated": "2026-12-27 04:13:18.201Z",
       "levelUpUnits": [
         {
           "apiName": "DA_19_Ahri",
@@ -11072,7 +11108,7 @@
         "apiName": "DA_Vayne19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Samira19",
@@ -11129,7 +11165,7 @@
         }
       ],
       "title": "Trickshot Juggs",
-      "updated": "2026-12-25 04:02:57.263Z",
+      "updated": "2026-12-27 04:13:18.283Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -11333,7 +11369,7 @@
         "apiName": "DA_Zeri19",
         "cost": 5
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Mel19",
@@ -11377,7 +11413,7 @@
         }
       ],
       "title": "Goth Vladdies",
-      "updated": "2026-12-25 04:02:57.451Z",
+      "updated": "2026-12-27 04:13:18.267Z",
       "levelUpUnits": []
     },
     {
@@ -11551,7 +11587,7 @@
         "apiName": "DA_19_Ahri",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Aphelios19",
@@ -11604,7 +11640,7 @@
         }
       ],
       "title": "Ahri Alune",
-      "updated": "2026-12-25 04:02:57.508Z",
+      "updated": "2026-12-27 04:13:18.267Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -11827,7 +11863,7 @@
       "mainItem": {
         "apiName": "DA_Swiftstriker19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [],
       "metaTitle": "Swifstriker Graves",
       "metadata": {},
@@ -11852,7 +11888,7 @@
         }
       ],
       "title": "Swiftstriker Graves",
-      "updated": "2026-12-25 04:02:57.461Z",
+      "updated": "2026-12-27 04:13:18.595Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -12068,7 +12104,7 @@
       "mainItem": {
         "apiName": "DA_Heartsteel19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Rakan19",
@@ -12101,7 +12137,7 @@
         }
       ],
       "title": "Max Cap Aphelios",
-      "updated": "2026-12-25 04:02:57.515Z",
+      "updated": "2026-12-27 04:13:18.279Z",
       "levelUpUnits": []
     },
     {
@@ -12279,7 +12315,7 @@
         "apiName": "DA_19_Ahri",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Syndra19",
@@ -12354,7 +12390,7 @@
         }
       ],
       "title": "Foxtrot Ahri",
-      "updated": "2026-12-25 04:02:57.439Z",
+      "updated": "2026-12-27 04:13:18.254Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nidalee19",
@@ -12564,7 +12600,7 @@
         "apiName": "DA_Vayne19",
         "cost": 4
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Alistar19",
@@ -12627,7 +12663,7 @@
         }
       ],
       "title": "Jazz Vayne",
-      "updated": "2026-12-25 04:02:57.480Z",
+      "updated": "2026-12-27 04:13:18.267Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Lucian19",
@@ -12846,7 +12882,7 @@
       "mainItem": {
         "apiName": "DA_Renegade19_Emblem"
       },
-      "mainTrait": "",
+      "mainTrait": null,
       "maxCap": [
         {
           "apiName": "DA_Braum19",
@@ -12912,7 +12948,7 @@
         }
       ],
       "title": "ReneGraves",
-      "updated": "2026-12-25 04:02:57.508Z",
+      "updated": "2026-12-27 04:13:18.518Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Qiyana19",
