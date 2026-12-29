@@ -295,7 +295,7 @@
         }
       ],
       "title": "Renegade Reroll",
-      "updated": "2026-12-27 05:41:13.886Z",
+      "updated": "2026-12-28 16:16:29.042Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -589,7 +589,7 @@
         }
       ],
       "title": "Draven Kai'Sa",
-      "updated": "2026-12-27 04:13:18.129Z",
+      "updated": "2026-12-28 16:16:29.101Z",
       "levelUpUnits": []
     },
     {
@@ -856,7 +856,7 @@
         }
       ],
       "title": "JAXDD",
-      "updated": "2026-12-27 04:13:18.210Z",
+      "updated": "2026-12-28 16:16:29.077Z",
       "levelUpUnits": []
     },
     {
@@ -877,7 +877,8 @@
             "DA_Artifact_SeekersArmguard",
             "DA_Artifact_ZhonyasParadox"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "anomaliedChampions": [],
@@ -917,7 +918,7 @@
           "disabled": false
         },
         {
-          "apiName": "DA_TacticiansKitchen",
+          "apiName": "DA_Swiftstriker19_DeathByAThousandCuts",
           "disabled": false
         }
       ],
@@ -1113,6 +1114,10 @@
         {
           "apiName": "DA_CheatCode",
           "disabled": false
+        },
+        {
+          "apiName": "DA_Swiftstriker19_DeathByAThousandCuts",
+          "disabled": false
         }
       ],
       "rank": "",
@@ -1135,7 +1140,7 @@
         }
       ],
       "title": "Swiftstriker Kayle",
-      "updated": "2026-12-27 05:42:15.845Z",
+      "updated": "2026-12-29 12:26:46.175Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1486,7 +1491,7 @@
         }
       ],
       "title": "Backstage Access",
-      "updated": "2026-12-27 04:13:18.290Z",
+      "updated": "2026-12-28 16:16:29.089Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -1753,7 +1758,7 @@
         }
       ],
       "title": "Vayne Graves",
-      "updated": "2026-12-27 04:13:18.274Z",
+      "updated": "2026-12-28 16:16:29.096Z",
       "levelUpUnits": [
         {
           "apiName": "DA_TwistedFate19",
@@ -1766,7 +1771,24 @@
       ]
     },
     {
-      "altBuilds": [],
+      "altBuilds": [
+        {
+          "apiName": "DA_19_Ahri",
+          "items": [
+            "DA_Artifact_Dawncore",
+            "DA_Artifact_EternalPact",
+            "DA_Artifact_Manazane"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Yuumi19",
+          "items": [
+            "DA_Artifact_LichBane"
+          ],
+          "stars": 2
+        }
+      ],
       "anomaliedChampions": [],
       "anomaliesOverride": [],
       "augmentTypes": [
@@ -1833,7 +1855,8 @@
         {
           "apiName": "DA_Taric19",
           "items": [],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Zoe19",
@@ -1841,17 +1864,20 @@
             "DA_SpearOfShojin",
             "DA_JeweledGauntlet"
           ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Renekton19",
-          "items": [],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Annie19",
           "items": [],
-          "stars": 2
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Renekton19",
+          "items": [],
+          "stars": 2,
+          "trait": null
         }
       ],
       "finalComp": [
@@ -1895,7 +1921,8 @@
           "boardIndex": 26,
           "items": [
             "DA_VoidStaff",
-            "DA_Morellonomicon"
+            "DA_Morellonomicon",
+            "DA_SpearOfShojin"
           ],
           "stars": 2,
           "trait": null
@@ -1971,7 +1998,7 @@
         }
       ],
       "title": "Ahri Yuumi",
-      "updated": "2026-12-27 04:13:18.591Z",
+      "updated": "2026-12-28 19:20:23.616Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -2015,7 +2042,8 @@
         {
           "apiName": "DA_Aphelios19",
           "items": [
-            "DA_Artifact_GoldCollector"
+            "DA_Artifact_GoldCollector",
+            "DA_Mosher19_Emblem"
           ],
           "stars": 2,
           "trait": null
@@ -2198,7 +2226,16 @@
         "cost": 5
       },
       "mainTrait": null,
-      "maxCap": [],
+      "maxCap": [
+        {
+          "apiName": "DA_Shyvana19",
+          "items": [],
+          "predecessors": [
+            "DA_Leona19"
+          ],
+          "stars": 2
+        }
+      ],
       "metaTitle": "Heartsteel Aphelios",
       "metadata": {},
       "overlayAugments": [
@@ -2287,7 +2324,7 @@
         }
       ],
       "title": "Heartsteel Aphelios",
-      "updated": "2026-12-27 04:13:18.280Z",
+      "updated": "2026-12-28 19:26:33.573Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -2534,7 +2571,7 @@
         }
       ],
       "title": "Lulu Annie",
-      "updated": "2026-12-27 04:13:18.244Z",
+      "updated": "2026-12-28 16:16:29.406Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yorick19",
@@ -2853,7 +2890,7 @@
         }
       ],
       "title": "Ionic Spark",
-      "updated": "2026-12-27 04:13:18.211Z",
+      "updated": "2026-12-28 16:16:29.330Z",
       "levelUpUnits": []
     },
     {
@@ -3117,7 +3154,7 @@
         }
       ],
       "title": "Jazz Jinx Yuumi",
-      "updated": "2026-12-27 04:13:18.265Z",
+      "updated": "2026-12-28 16:16:29.425Z",
       "levelUpUnits": []
     },
     {
@@ -3380,7 +3417,7 @@
         }
       ],
       "title": "Xayah Flex",
-      "updated": "2026-12-27 04:13:18.464Z",
+      "updated": "2026-12-28 16:16:29.403Z",
       "levelUpUnits": []
     },
     {
@@ -3593,7 +3630,7 @@
         }
       ],
       "title": "Jazz Jhin",
-      "updated": "2026-12-27 04:28:46.566Z",
+      "updated": "2026-12-28 16:16:29.356Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -3855,7 +3892,7 @@
         }
       ],
       "title": "Goth Baddie",
-      "updated": "2026-12-27 04:13:18.282Z",
+      "updated": "2026-12-28 16:16:29.405Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Rell19",
@@ -4154,7 +4191,7 @@
         }
       ],
       "title": "Beach Beats",
-      "updated": "2026-12-27 04:13:18.591Z",
+      "updated": "2026-12-28 16:16:29.409Z",
       "levelUpUnits": []
     },
     {
@@ -4443,7 +4480,7 @@
         }
       ],
       "title": "Malzahar Prodigy",
-      "updated": "2026-12-27 05:43:48.982Z",
+      "updated": "2026-12-28 16:16:29.442Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Yuumi19",
@@ -4701,7 +4738,7 @@
         }
       ],
       "title": "Sad Senna",
-      "updated": "2026-12-27 05:43:29.025Z",
+      "updated": "2026-12-28 16:16:29.287Z",
       "levelUpUnits": [
         {
           "apiName": "DA_KSante19",
@@ -4991,7 +5028,7 @@
         }
       ],
       "title": "Slayer Viego",
-      "updated": "2026-12-27 04:13:18.590Z",
+      "updated": "2026-12-28 16:16:29.342Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -5023,6 +5060,228 @@
           ],
           "stars": 2,
           "trait": null
+        }
+      ]
+    },
+    {
+      "altBuilds": [],
+      "anomaliedChampions": [],
+      "anomaliesOverride": [],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments": [
+        {
+          "apiName": "DA_LegionOfThrees",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_Jazz19_DigOnThis",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_19_JazzCirclet",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_SoloPlate",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_FighterApprentice",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_HeroicGrabBagPlusPlus",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_PrismaticTicket",
+          "disabled": false
+        },
+        {
+          "apiName": "DA_ChampDeliveryPlus",
+          "disabled": false
+        }
+      ],
+      "augmentsTip": "Do NOT equip Bard's horn because he will do no damage with his ability. If very rich with resources, you can also go for other 3 cost 3* tanks. If you have extra flex spots, go for more Swiftstrikers or add in 5 costs.",
+      "carousel": [
+        {
+          "apiName": "DA_JeweledGauntlet"
+        },
+        {
+          "apiName": "DA_NashorsTooth"
+        },
+        {
+          "apiName": "DA_GargoyleStoneplate"
+        },
+        {
+          "apiName": "DA_Component_GiantsBelt"
+        }
+      ],
+      "collectionId": "1oe5lvmronvq850",
+      "collectionName": "better_guides",
+      "compSlug": "set-19-sad-sax",
+      "created": "2026-11-27 22:13:44.555Z",
+      "difficulty": "EASY",
+      "displayIndex": 19,
+      "earlyComp": [
+        {
+          "apiName": "DA_Sett19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yunara19",
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Elise19",
+          "items": [
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Bard19",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_NashorsTooth"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "finalComp": [
+        {
+          "apiName": "DA_Jax19",
+          "boardIndex": 18,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Galio19",
+          "boardIndex": 16,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 15,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Swain19",
+          "boardIndex": 17,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Amumu19",
+          "boardIndex": 3,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_SpiritVisage"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Bard19",
+          "boardIndex": 21,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_StrikersFlail",
+            "DA_NashorsTooth"
+          ],
+          "stars": 3,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Mel19",
+          "boardIndex": 23,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff"
+          ],
+          "stars": 2,
+          "trait": null
+        }
+      ],
+      "id": "aefiavgsjnys810",
+      "isPublic": true,
+      "mainChampion": {
+        "apiName": "DA_Bard19",
+        "cost": 3
+      },
+      "mainTrait": null,
+      "maxCap": [
+        {
+          "apiName": "DA_Vi19",
+          "items": [],
+          "predecessors": [
+            "DA_Amumu19"
+          ],
+          "stars": 2
+        }
+      ],
+      "metaTitle": "Amumu Bard Reroll",
+      "metadata": {},
+      "overlayAugments": [
+        {
+          "apiName": "DA_19_JazzCrown",
+          "disabled": false
+        }
+      ],
+      "rank": "",
+      "set": 19,
+      "sticker": 0,
+      "style": "3-Cost Reroll",
+      "tier": "B",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Ideally play around a Bard opener that can win streak. Tank any upgraded unit in the front until you find Amumu. "
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add Jazz and frontline as you go. Finish Bard items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
+        }
+      ],
+      "title": "Sad Sax",
+      "updated": "2026-12-28 16:16:29.349Z",
+      "levelUpUnits": [
+        {
+          "apiName": "DA_Zeri19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv8"
+          ],
+          "stars": 2
+        },
+        {
+          "apiName": "DA_Rell19",
+          "items": [],
+          "predecessors": [
+            "TFT_Flex_Lv9"
+          ],
+          "stars": 2
         }
       ]
     },
@@ -5089,7 +5348,7 @@
       "compSlug": "set-19-sona-max-cap",
       "created": "2026-12-03 04:36:48.014Z",
       "difficulty": "HARD",
-      "displayIndex": 19,
+      "displayIndex": 20,
       "earlyComp": [
         {
           "apiName": "DA_Kobuko19",
@@ -5279,230 +5538,8 @@
         }
       ],
       "title": "Sona Max Cap",
-      "updated": "2026-12-27 04:13:18.525Z",
+      "updated": "2026-12-28 16:16:29.409Z",
       "levelUpUnits": []
-    },
-    {
-      "altBuilds": [],
-      "anomaliedChampions": [],
-      "anomaliesOverride": [],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments": [
-        {
-          "apiName": "DA_LegionOfThrees",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_Jazz19_DigOnThis",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_19_JazzCirclet",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_SoloPlate",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_FighterApprentice",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_HeroicGrabBagPlusPlus",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_PrismaticTicket",
-          "disabled": false
-        },
-        {
-          "apiName": "DA_ChampDeliveryPlus",
-          "disabled": false
-        }
-      ],
-      "augmentsTip": "Do NOT equip Bard's horn because he will do no damage with his ability. If very rich with resources, you can also go for other 3 cost 3* tanks. If you have extra flex spots, go for more Swiftstrikers or add in 5 costs.",
-      "carousel": [
-        {
-          "apiName": "DA_JeweledGauntlet"
-        },
-        {
-          "apiName": "DA_NashorsTooth"
-        },
-        {
-          "apiName": "DA_GargoyleStoneplate"
-        },
-        {
-          "apiName": "DA_Component_GiantsBelt"
-        }
-      ],
-      "collectionId": "1oe5lvmronvq850",
-      "collectionName": "better_guides",
-      "compSlug": "set-19-sad-sax",
-      "created": "2026-11-27 22:13:44.555Z",
-      "difficulty": "EASY",
-      "displayIndex": 20,
-      "earlyComp": [
-        {
-          "apiName": "DA_Sett19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Yunara19",
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Elise19",
-          "items": [
-            "DA_GargoyleStoneplate"
-          ],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Bard19",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_NashorsTooth"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "finalComp": [
-        {
-          "apiName": "DA_Jax19",
-          "boardIndex": 18,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Galio19",
-          "boardIndex": 16,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 15,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Swain19",
-          "boardIndex": 17,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Amumu19",
-          "boardIndex": 3,
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_SpiritVisage"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Bard19",
-          "boardIndex": 21,
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_StrikersFlail",
-            "DA_NashorsTooth"
-          ],
-          "stars": 3,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Mel19",
-          "boardIndex": 23,
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff"
-          ],
-          "stars": 2,
-          "trait": null
-        }
-      ],
-      "id": "aefiavgsjnys810",
-      "isPublic": true,
-      "mainChampion": {
-        "apiName": "DA_Bard19",
-        "cost": 3
-      },
-      "mainTrait": null,
-      "maxCap": [
-        {
-          "apiName": "DA_Vi19",
-          "items": [],
-          "predecessors": [
-            "DA_Amumu19"
-          ],
-          "stars": 2
-        }
-      ],
-      "metaTitle": "Amumu Bard Reroll",
-      "metadata": {},
-      "overlayAugments": [
-        {
-          "apiName": "DA_19_JazzCrown",
-          "disabled": false
-        }
-      ],
-      "rank": "",
-      "set": 19,
-      "sticker": 0,
-      "style": "3-Cost Reroll",
-      "tier": "B",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Ideally play around a Bard opener that can win streak. Tank any upgraded unit in the front until you find Amumu. "
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Add Jazz and frontline as you go. Finish Bard items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
-        }
-      ],
-      "title": "Sad Sax",
-      "updated": "2026-12-27 04:13:18.621Z",
-      "levelUpUnits": [
-        {
-          "apiName": "DA_Zeri19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv8"
-          ],
-          "stars": 2
-        },
-        {
-          "apiName": "DA_Rell19",
-          "items": [],
-          "predecessors": [
-            "TFT_Flex_Lv9"
-          ],
-          "stars": 2
-        }
-      ]
     },
     {
       "altBuilds": [
@@ -5735,7 +5772,7 @@
         }
       ],
       "title": "K/DA RE/ROLL",
-      "updated": "2026-12-27 04:13:18.574Z",
+      "updated": "2026-12-28 16:16:29.436Z",
       "levelUpUnits": [
         {
           "apiName": "DA_AkaliKDA19",
@@ -5995,7 +6032,7 @@
         }
       ],
       "title": "AP Juggs",
-      "updated": "2026-12-27 04:13:18.593Z",
+      "updated": "2026-12-28 16:16:29.409Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Vladimir19",
@@ -6220,7 +6257,7 @@
         }
       ],
       "title": "Chordekaiser ",
-      "updated": "2026-12-27 04:13:18.469Z",
+      "updated": "2026-12-28 16:16:29.413Z",
       "levelUpUnits": []
     },
     {
@@ -6407,7 +6444,7 @@
         }
       ],
       "title": "Hyperpop Reroll",
-      "updated": "2026-12-27 04:13:18.590Z",
+      "updated": "2026-12-28 16:16:29.370Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -6648,7 +6685,7 @@
         }
       ],
       "title": "True Damage Cashout",
-      "updated": "2026-12-27 04:13:18.580Z",
+      "updated": "2026-12-28 16:16:29.423Z",
       "levelUpUnits": []
     },
     {
@@ -6893,7 +6930,7 @@
         }
       ],
       "title": "Encore Ezreal",
-      "updated": "2026-12-27 04:13:18.486Z",
+      "updated": "2026-12-28 16:16:29.409Z",
       "levelUpUnits": [
         {
           "apiName": "DA_MissFortune19",
@@ -7176,7 +7213,7 @@
         }
       ],
       "title": "FIRE/STARTER",
-      "updated": "2026-12-27 04:13:18.617Z",
+      "updated": "2026-12-28 16:16:29.391Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -7465,7 +7502,7 @@
         }
       ],
       "title": "Kaynarina",
-      "updated": "2026-12-27 04:13:18.582Z",
+      "updated": "2026-12-28 16:16:29.361Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Aphelios19",
@@ -7749,7 +7786,7 @@
         }
       ],
       "title": "Rock Idol",
-      "updated": "2026-12-27 04:13:18.572Z",
+      "updated": "2026-12-28 16:16:29.443Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nunu19",
@@ -7990,7 +8027,7 @@
         }
       ],
       "title": "Karthus Juggs",
-      "updated": "2026-12-27 04:13:18.586Z",
+      "updated": "2026-12-28 16:16:29.434Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Graves19",
@@ -8248,7 +8285,7 @@
         }
       ],
       "title": "BEAST Gu Feng",
-      "updated": "2026-12-27 04:13:18.588Z",
+      "updated": "2026-12-28 16:16:29.406Z",
       "levelUpUnits": []
     },
     {
@@ -8469,7 +8506,7 @@
         }
       ],
       "title": "Dig On This Jazz",
-      "updated": "2026-12-27 04:13:18.552Z",
+      "updated": "2026-12-28 16:16:29.471Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Smeech19",
@@ -8725,7 +8762,7 @@
         }
       ],
       "title": "100% Chance of Slay",
-      "updated": "2026-12-27 04:13:18.550Z",
+      "updated": "2026-12-28 16:16:29.410Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Alune19",
@@ -9013,7 +9050,7 @@
         }
       ],
       "title": "He's Electric Kennen",
-      "updated": "2026-12-27 04:13:18.528Z",
+      "updated": "2026-12-28 16:16:29.394Z",
       "levelUpUnits": []
     },
     {
@@ -9232,7 +9269,7 @@
         }
       ],
       "title": "Lifeguard on Duty Renekton",
-      "updated": "2026-12-27 04:13:18.590Z",
+      "updated": "2026-12-28 16:16:29.405Z",
       "levelUpUnits": []
     },
     {
@@ -9461,7 +9498,7 @@
         }
       ],
       "title": "Dancin N Prancin Lillia",
-      "updated": "2026-12-27 04:13:18.560Z",
+      "updated": "2026-12-28 16:16:29.412Z",
       "levelUpUnits": []
     },
     {
@@ -9660,7 +9697,7 @@
         }
       ],
       "title": "Axe Crescendo Olaf",
-      "updated": "2026-12-27 04:13:18.580Z",
+      "updated": "2026-12-28 16:16:29.405Z",
       "levelUpUnits": []
     },
     {
@@ -9891,7 +9928,7 @@
         }
       ],
       "title": "Punch Line Sett",
-      "updated": "2026-12-27 04:13:18.461Z",
+      "updated": "2026-12-28 16:16:29.434Z",
       "levelUpUnits": []
     },
     {
@@ -10124,7 +10161,7 @@
         }
       ],
       "title": "Bite Marks Elise",
-      "updated": "2026-12-27 04:13:18.485Z",
+      "updated": "2026-12-28 16:16:29.136Z",
       "levelUpUnits": []
     },
     {
@@ -10358,7 +10395,7 @@
         }
       ],
       "title": "Tibbers, I Can't See the Stage Annie",
-      "updated": "2026-12-27 04:13:18.586Z",
+      "updated": "2026-12-28 16:16:29.437Z",
       "levelUpUnits": []
     },
     {
@@ -10627,7 +10664,7 @@
         }
       ],
       "title": "PentaKayle",
-      "updated": "2026-12-27 04:13:18.210Z",
+      "updated": "2026-12-28 16:16:29.365Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Garen19",
@@ -10902,7 +10939,7 @@
         }
       ],
       "title": "DIEGO",
-      "updated": "2026-12-27 04:13:18.201Z",
+      "updated": "2026-12-28 16:16:29.095Z",
       "levelUpUnits": [
         {
           "apiName": "DA_19_Ahri",
@@ -11165,7 +11202,7 @@
         }
       ],
       "title": "Trickshot Juggs",
-      "updated": "2026-12-27 04:13:18.283Z",
+      "updated": "2026-12-28 16:16:29.114Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Pyke19",
@@ -11413,7 +11450,7 @@
         }
       ],
       "title": "Goth Vladdies",
-      "updated": "2026-12-27 04:13:18.267Z",
+      "updated": "2026-12-28 16:16:29.356Z",
       "levelUpUnits": []
     },
     {
@@ -11640,7 +11677,7 @@
         }
       ],
       "title": "Ahri Alune",
-      "updated": "2026-12-27 04:13:18.267Z",
+      "updated": "2026-12-28 16:16:29.295Z",
       "levelUpUnits": [
         {
           "apiName": "DA_DrMundo19",
@@ -11888,7 +11925,7 @@
         }
       ],
       "title": "Swiftstriker Graves",
-      "updated": "2026-12-27 04:13:18.595Z",
+      "updated": "2026-12-28 16:16:29.446Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Zeri19",
@@ -12137,7 +12174,7 @@
         }
       ],
       "title": "Max Cap Aphelios",
-      "updated": "2026-12-27 04:13:18.279Z",
+      "updated": "2026-12-28 16:16:29.290Z",
       "levelUpUnits": []
     },
     {
@@ -12390,7 +12427,7 @@
         }
       ],
       "title": "Foxtrot Ahri",
-      "updated": "2026-12-27 04:13:18.254Z",
+      "updated": "2026-12-28 16:16:29.324Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Nidalee19",
@@ -12663,7 +12700,7 @@
         }
       ],
       "title": "Jazz Vayne",
-      "updated": "2026-12-27 04:13:18.267Z",
+      "updated": "2026-12-28 16:16:29.248Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Lucian19",
@@ -12948,7 +12985,7 @@
         }
       ],
       "title": "ReneGraves",
-      "updated": "2026-12-27 04:13:18.518Z",
+      "updated": "2026-12-28 16:16:29.398Z",
       "levelUpUnits": [
         {
           "apiName": "DA_Qiyana19",
