@@ -4818,7 +4818,8 @@
             "DA_Artifact_Mittens",
             "DA_Artifact_GoldCollector"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         },
         {
           "apiName": "DA_Yone19",
@@ -4826,7 +4827,8 @@
             "DA_Artifact_RapidFireCannon",
             "DA_Artifact_Fishbones"
           ],
-          "stars": 2
+          "stars": 2,
+          "trait": null
         }
       ],
       "anomaliedChampions": [
@@ -4926,47 +4928,8 @@
       ],
       "finalComp": [
         {
-          "apiName": "DA_Kayn19",
-          "boardIndex": 22,
-          "items": [],
-          "stars": 1,
-          "trait": null
-        },
-        {
-          "apiName": "DA_KSante19",
-          "boardIndex": 10,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Viego19",
-          "boardIndex": 24,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Leona19",
-          "boardIndex": 21,
-          "items": [],
-          "stars": 2,
-          "trait": null
-        },
-        {
-          "apiName": "DA_Garen19",
-          "boardIndex": 4,
-          "items": [
-            "DA_SteraksGage",
-            "DA_Crownguard",
-            "DA_GargoyleStoneplate"
-          ],
-          "stars": 1,
-          "trait": null
-        },
-        {
           "apiName": "DA_Yone19",
-          "boardIndex": 26,
+          "boardIndex": 22,
           "items": [
             "DA_Bloodthirster",
             "DA_TitansResolve",
@@ -4976,13 +4939,52 @@
           "trait": null
         },
         {
-          "apiName": "DA_Yasuo19",
+          "apiName": "DA_Kayn19",
+          "boardIndex": 21,
+          "items": [],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Viego19",
+          "boardIndex": 26,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Leona19",
           "boardIndex": 27,
+          "items": [],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Garen19",
+          "boardIndex": 3,
+          "items": [
+            "DA_SteraksGage",
+            "DA_Crownguard",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 1,
+          "trait": null
+        },
+        {
+          "apiName": "DA_Yasuo19",
+          "boardIndex": 23,
           "items": [
             "DA_InfinityEdge",
             "DA_HandOfJustice",
             "DA_SteraksGage"
           ],
+          "stars": 2,
+          "trait": null
+        },
+        {
+          "apiName": "DA_KSante19",
+          "boardIndex": 16,
+          "items": [],
           "stars": 2,
           "trait": null
         }
@@ -5044,7 +5046,7 @@
         }
       ],
       "title": "Slash Bros",
-      "updated": "2026-12-31 05:12:09.725Z",
+      "updated": "2027-01-01 04:07:50.896Z",
       "levelUpUnits": []
     },
     {
